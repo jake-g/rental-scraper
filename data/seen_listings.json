@@ -1,0 +1,5066 @@
+{
+  "https://www.craigslist.org/view/d/seattle-small-house-for-rent/cRcx1HqL4Np3W3Zw4vA9oq": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2450
+      }
+    ],
+    "title": "Small house for rent",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1000,
+    "score": 51,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-2br-yard-deck-furnished-or-not/dxaEE9jynauxXh38QuDyU9": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3000
+      }
+    ],
+    "title": "2BR W/ YARD & DECK FURNISHED OR NOT ALL UTILITIES INCL PET FRIENDLY!!!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-northgate-bedroom-townhouse-in/4oVEUNgpZmcQGVMxm1cqcd": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2595
+      }
+    ],
+    "title": "Northgate 3 Bedroom Townhouse in the Perfect Location!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-elegant-3br-225ba-townhome-in/ojD4fH9UMNTSbMJb7Zo1pg": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2795
+      }
+    ],
+    "title": "Elegant 3BR/2.25BA Townhome in a Great Location!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1385,
+    "score": 57,
+    "excluded": true,
+    "address": "11318 8th Ave NE #C"
+  },
+  "https://www.craigslist.org/view/d/puyallup-weeks-free-look-lease-save/dq2ZiseHVvc2bKPvBDX3Zm": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2680
+      }
+    ],
+    "title": "\ud83d\udcb26 WEEKS FREE! \ud83d\udcb2LOOK! \ud83d\udc40LEASE! \ud83d\udddd\ufe0fSAVE! \ud83e\udd11",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/redmond-remodeled-bed-adu-near/kKrek3stayNRpQSdmVWvQy": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2800
+      }
+    ],
+    "title": "Remodeled 1-Bed ADU Near Microsoft & Redmond Town Center",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-rental-bd-25-ba/ghm8YcRFrse2MVVrqPizxj": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ],
+    "title": "rental 2 bd \u2022 2.5 ba",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 42,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-bed-bath-sq-ft-partially/mfKPYSvo9sRyiDzDQRJfPR": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3490
+      }
+    ],
+    "title": "6 Bed / 2 Bath | 1,930 sq ft | Partially Renovated Single-Family Home",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 1930,
+    "score": 42,
+    "excluded": true,
+    "address": "6247 35th Ave NE"
+  },
+  "https://www.craigslist.org/view/d/seattle-rent-to-own-north-hill-des/5npaQ2T1GHB5ea4tmT5vRT": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3050
+      }
+    ],
+    "title": "RENT TO OWN \u2013 North Hill, Des Moines | 3 BED / 2 BATH",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3275
+      }
+    ],
+    "title": "Sweet house along the canal in Fremont",
+    "source": "craigslist",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 620,
+    "score": 72,
+    "excluded": false,
+    "address": "3509 1st ave nw"
+  },
+  "https://www.craigslist.org/view/d/seattle-room-to-live-work-relax/bTZ6aRRUskrAiZNv3kBpJc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3495
+      }
+    ],
+    "title": "Room to Live, Work  Relax | Spacious 3-Bed Highland Park Townhome",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 3.0,
+    "sqft": 1835,
+    "score": 61,
+    "excluded": true,
+    "address": "9231A 16th Ave Sw"
+  },
+  "https://www.craigslist.org/view/d/seattle-recently-remodeled-townhome-in/pHxyZ4JtXeFfErnJpM7EQu": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2550
+      }
+    ],
+    "title": "Recently Remodeled Townhome in Wedgewood with Fenced Yard!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2995
+      }
+    ],
+    "title": "New Construction | Contemporary Townhome in Eastlake",
+    "source": "craigslist",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1140,
+    "score": 65,
+    "excluded": false,
+    "address": "2378 Franklin Ave E"
+  },
+  "https://www.craigslist.org/view/d/seattle-light-and-bright-greenwood/3YxRyKvS7EtXZUEZjZLZcZ": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2995
+      }
+    ],
+    "title": "Light and bright Greenwood townhome",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3495
+      }
+    ],
+    "title": "Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck",
+    "source": "craigslist",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1509,
+    "score": 67,
+    "excluded": false,
+    "address": "255 E Louisa St"
+  },
+  "https://www.craigslist.org/view/d/seattle-private-end-unit-3br-25ba/i9Gog8rzRp21Y2djpd3Uey": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2999
+      }
+    ],
+    "title": "Private end unit 3BR, 2.5Ba townhouse with gated/fenced yard",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1606,
+    "score": 70,
+    "excluded": true,
+    "address": "NE 125th St."
+  },
+  "https://www.craigslist.org/view/d/seattle-th-ave-7-seattle-wa-98178/8XrniLFc7ntmYdA6nFH1Tc": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3099
+      }
+    ],
+    "title": "12672 60th Ave S #7, Seattle, WA 98178",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1330,
+    "score": 58,
+    "excluded": true,
+    "address": "12672 60th Ave S (6014)"
+  },
+  "https://www.craigslist.org/view/d/seattle-light-filled-vintage-home-fully/bnrJdreSa2aWA4s5pe3b45": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2525
+      }
+    ],
+    "title": "Light-filled vintage home, fully furnished & equipped Jan-June",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-2br-15ba-2023-built-townhouse/je7HVcgfH2Qu4Zfm5AMUhM": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ],
+    "title": "2BR/1.5BA 2023 built townhouse in Northgate, in-unit W/D, heat pump",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/federal-way-modern-spacious-4br-2ba/ayUcgyPS44cKi9DAySWYWp": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2850
+      }
+    ],
+    "title": "\ud83d\udcab Modern & Spacious 4BR/2BA Townhome \u2013 1,480 SF!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-modern-bedroom-townhome-with/upARQUEsHzPENinmfiEyoD": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3150
+      }
+    ],
+    "title": "Modern 4-Bedroom Townhome with Panoramic Mt. Rainier Views & 2-Car Gar",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 4.0,
+    "baths": 3.5,
+    "sqft": 1830,
+    "score": 44,
+    "excluded": true,
+    "address": "13126 83rd Ln S"
+  },
+  "https://www.craigslist.org/view/d/seattle-never-lived-in-brand-new-bed/ruN9qJZpFWiYYxvvbubLuT": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3000
+      }
+    ],
+    "title": "Never Lived In! Brand-New 3 Bed / 3 Bath",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1000,
+    "score": 61,
+    "excluded": true,
+    "address": "3265 31st Ave SW Unit 2"
+  },
+  "https://www.craigslist.org/view/d/seattle-central-district-house-private/6ed8DpAWCjSbePEYBvcnAP": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3395
+      }
+    ],
+    "title": "Central District House, Private Yard, W/D, Off-Street Parking, Pets OK",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-bd-1ba-large-backyard-15-min/4V7SU6ztTRYTRC14FGpra5": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ],
+    "title": "2 BD/1BA, Large Backyard, 15 min walk to Beach",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-charming-3bd-175ba-rambler-in/rdU2Xu9jK5b8s5SbeGQx3y": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3750
+      }
+    ],
+    "title": "Charming 3bd/1.75ba Rambler in Central Magnolia",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": 1.75,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-modern-prairie-style-house/6QJpH4zNWQJHFg4zAe2pya": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ],
+    "title": "Modern Prairie Style House (Utilities Included)",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-modern-prairie-style-house-bed/oAEZRuS1qTjjJSbSFVyoLD": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ],
+    "title": "Modern Prairie Style House 3 bed 2 bath  (Utilities Included)",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-green-lake-townhouse-bedroom/519kvye8Kgd8EDKhupMWhL": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2495
+      }
+    ],
+    "title": "Green Lake Townhouse 2 bedroom/2 bath; parking for 1 car; 2 blocks to Green Lake",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 50,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-spacious-remodeled-4br-home/aAYiBWByL5y2ZTsDCUQ7oq": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2995
+      }
+    ],
+    "title": "Spacious Remodeled 4BR Home | Flexible Lease Terms | Furnished Option",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 58,
+    "excluded": true,
+    "address": "8542 S 121st St"
+  },
+  "https://www.craigslist.org/view/d/seattle-lease-takeover-feb-2027-pet/pSHmaUUvuEgd3MK4gVX7VD": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2745
+      }
+    ],
+    "title": "Lease Takeover Feb 2027 Pet Friendly Greenwood Townhouse Yard & Garage",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/galvin-rochester-country-living/6PR8bp1ie17XoaGsJ5bTTT": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2500
+      }
+    ],
+    "title": "Rochester-Country Living",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 44,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-house-in-magnolia/9asb1666gFbArVnvCrY7CS": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ],
+    "title": "House in Magnolia",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-2600-cute-bed-1bath-house/bxaLv1Nkrby2DyaAGKXiBD": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2600
+      }
+    ],
+    "title": "$2600 Cute 2 Bed 1bath house",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 620,
+    "score": 63,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-bed-bath-home-in-sandpoint/5jVfWyDuumD8yuFoH7VrBz": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2800
+      }
+    ],
+    "title": "2 bed 2 bath home in Sandpoint/Viewridge neighborhood",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1160,
+    "score": 53,
+    "excluded": true,
+    "address": "6507 58th Ave NE"
+  },
+  "https://www.craigslist.org/view/d/seattle-bed-15-bath-single-family-home/6bNH6c7X8RdxAhsFFWXarQ": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2999
+      }
+    ],
+    "title": "2 bed, 1.5 bath single-family home with rooftop deck in Seattle",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1300,
+    "score": 65,
+    "excluded": true,
+    "address": "12672 60th Ave S (6006)"
+  },
+  "https://www.craigslist.org/view/d/renton-bedrooms-15-bath-with-convenient/HiVnU1778RGJ27eYeH-nRg": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3000
+      }
+    ],
+    "title": "3-bedrooms, 1.5-bath with Convenient Location",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-the-lyric-townhome-bed-den-now/bwRkZdvhizqkvVoHkXQDQg": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3656
+      }
+    ],
+    "title": "The Lyric - #003 - Townhome (1 bed +den) - now offering 8 WEEKS FREE!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": 1022,
+    "score": 42,
+    "excluded": true,
+    "address": "215 10th Ave E"
+  },
+  "https://www.craigslist.org/view/d/seattle-furnished-charming-bed-bath/Ukn0dBf68RG3qbkXrbMfwg": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2600
+      }
+    ],
+    "title": "Furnished Charming 1 Bed/1 Bath Home near  SeaTac Airport",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 44,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-beautiful-modern-loft-recently/qz8NEYGpCu1a4VWu36Kjqe": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2500
+      }
+    ],
+    "title": "Beautiful modern loft recently built",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": 800,
+    "score": 62,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-beautifully-updated-bedroom/i76Xx4NctXr74e3ZiM7GvP": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2550
+      }
+    ],
+    "title": "Beautifully updated 3 bedroom",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 1500,
+    "score": 60,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-updated-bed-bath-house-in-lake/a6552JER3d6iH9f5JaenoR": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3195
+      }
+    ],
+    "title": "Updated 3-Bed / 2-Bath House in Lake City/Cedar Park",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-brand-new-spacious-bed-15-bath/hhEhHmPrgZDR8iRMR6BXbk": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ],
+    "title": "Brand New Spacious 2 bed/1.5 Bath Modern House",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1000,
+    "score": 61,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-the-lyric-townhome-bed-den-now/jus8pJ6TexQy16pjyH9pzK": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3600
+      }
+    ],
+    "title": "The Lyric - #001 - Townhome (1 bed +den) - now offering 8 WEEKS FREE!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": 1022,
+    "score": 43,
+    "excluded": true,
+    "address": "215 10th Ave E"
+  },
+  "https://www.craigslist.org/view/d/seattle-br-2ba-sqft-near-west-seattle/jZENQ2CDQF54uCQKGNQhNG": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3750
+      },
+      {
+        "date": "2026-12-30",
+        "price": 3700
+      }
+    ],
+    "title": "$3700/ 4br 2ba - 1200sqft (near West Seattle)",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": 1200,
+    "score": 39,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-bedroom-bathroom-rambler-home/d5sikRVyLJQd3V6rPVeHTv": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3450
+      }
+    ],
+    "title": "3 Bedroom 2 Bathroom Rambler Home with huge backyard",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-3br-farmhouse-large-quaint-nice/81Nyj7HiRmQipeT7zuzmXy": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ],
+    "title": "3BR Farmhouse - Large, Quaint, Nice Location",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.5,
+    "sqft": 2000,
+    "score": 52,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/puyallup-weeks-free-look-lease-save/w7gw3Y7ajMBEjiV7EpFZYU": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2680
+      }
+    ],
+    "title": "\ud83d\udcb26 WEEKS FREE! \ud83d\udcb2 LOOK! \ud83d\udc40LEASE! \ud83d\udddd\ufe0fSAVE! \ud83e\udd11",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-west-seattle-alki-beach-dr/kJhLt3mFsft8G1NzAhF5R5": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ],
+    "title": "West Seattle/Alki/Beach DR",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 27,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-spacious-remodeled-townhouse/rPKVLMVwGdzgdwCAbSBnx4": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2950
+      }
+    ],
+    "title": "Spacious Remodeled Townhouse for Rent",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 40,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-the-lyric-townhome-bed-den-now/uAFEoCMJZHbbEX3CTmaguE": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3600
+      }
+    ],
+    "title": "The Lyric #001 - Townhome (1 bed + den) - now offering 8 WEEKS FREE!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": 1022,
+    "score": 43,
+    "excluded": true,
+    "address": "215 10th Ave E"
+  },
+  "https://www.craigslist.org/view/d/seahurst-br-ft2-charming-bedroom-bath/ilLEcGvz8RGmS5NWVf2DWA": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ],
+    "title": "$3,100 / 3br - 2222ft2 - Charming 3-Bedroom, 2-Bath Home in Beautiful",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": 2222,
+    "score": 48,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/puyallup-rent-free-until-jan-1st-2027/nvCD9MfyPhDUN8go6srTS9": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2680
+      }
+    ],
+    "title": "\ud83d\udcb2\ud83d\udcb0RENT FREE UNTIL JAN. 1ST 2027! \ud83d\udcb0\ud83d\udcb2LOOK&LEASE! \ud83d\udc40\ud83d\udddd\ufe0fSAVE BIG!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-secluded-wooded-and-quaint/UATUhNzw8RGQ1-s6vLEO7g": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ],
+    "title": "Secluded, wooded, and quaint, 3 Bedroom Farmhouse Near South Park and",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.5,
+    "sqft": 2000,
+    "score": 65,
+    "excluded": true,
+    "address": "10145 15th Ave S"
+  },
+  "https://www.craigslist.org/view/d/nordland-beach-cottage/iVYSRohq3tfYv6XoZGyRyw": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3150
+      }
+    ],
+    "title": "Beach Cottage",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/renton-modern-rambler-by-the-landing/Wvga-s7u8RGyJ4mn1bErgA": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2950
+      }
+    ],
+    "title": "Modern Rambler by The Landing & Coulon Beach Park",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 42,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-ballard-townhome-4bedrooms-bath/a6J6S3vsrQtpYhQkXxYNnv": {
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3400
+      }
+    ],
+    "title": "Ballard- townhome 4bedrooms/3 bath with AC & roof patio",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 4.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null
+  },
+  "https://www.craigslist.org/view/d/seattle-bedroom-open-house-sunday-pm/au6H6zQxjyt4hnJ15JEdEj": {
+    "title": "3 bedroom, Open House Sunday 4 pm",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 1100,
+    "score": 63,
+    "excluded": true,
+    "address": "11720 12th Ave S",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2295
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-nice-and-good-looking-home/fqhcjwtnQRUyzVb3ay7xd2": {
+    "title": "Nice and good looking home available in Seattle for rent, looking for who can be",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.5,
+    "sqft": 1205,
+    "score": 61,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2080
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-lovely-two-bedroom-one-bathroom/fciavRRruq6vxk7LCgHLex": {
+    "title": "Lovely two-bedroom, one-bathroom SE corner unit in Queen Anne",
+    "source": "craigslist",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 798,
+    "score": 60,
+    "excluded": true,
+    "address": "1800 Taylor Ave N #102",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2475
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-home-for-rent-duplex/edy27pvjThfQW1V7V1BAdt": {
+    "title": "home for rent (duplex)",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 1000,
+    "score": 59,
+    "excluded": true,
+    "address": "12214 #B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2050
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-nicely-remodeled-duplex/FH_f3WLv8RGkls9__8AyqA": {
+    "title": "Nicely remodeled duplex",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 720,
+    "score": 59,
+    "excluded": true,
+    "address": "10603 12th Ave SW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2250
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-cabin-rental/bZtPFzXLBmhRoY68xfgnP3": {
+    "title": "CABIN RENTAL",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 2800,
+    "score": 56,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2500
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-2br-with-space-needle-view/7dP8qvNwK54sncb2K2sEdM": {
+    "title": "2BR with Space Needle\nView, Parking, In-Unit Laundry\nQueen Anne",
+    "source": "craigslist",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 800,
+    "score": 53,
+    "excluded": true,
+    "address": "Prospect St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2350
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-sophisticated-northwest/8AhUYDw3DeH8eRiKWCgwKL": {
+    "title": "Sophisticated Northwest contemporary living  in Pinehurst residence",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1095,
+    "score": 51,
+    "excluded": true,
+    "address": "12534 5th Ave NE #C",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3795
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-gorgeous-top-floor-room-unit-in/uwaVoFZVHx5WtZwk8XzuuM": {
+    "title": "Gorgeous Top-Floor 3 Room Unit in Capitol Hill",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 880,
+    "score": 51,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2900
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-sunny-capital-hill-condo-unit/jQjioDu7tXqY3JXYB5dKME": {
+    "title": "Sunny Capital Hill condo unit with 180\u00b0 city views wt indoor parking",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 900,
+    "score": 45,
+    "excluded": true,
+    "address": "E Denny Way",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3179
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-sunny-capital-hill-condo-unit/1r4ZQQmfRU9X1EiTkj6jra": {
+    "title": "Sunny Capital Hill condo unit with 180\u00b0 city views wt indoor parking",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 900,
+    "score": 45,
+    "excluded": true,
+    "address": "E Denny Way",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3179
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-large-greenwood-2br-2ba/eBopDYjSiEokg27sYQWGVt": {
+    "title": "Large Greenwood 2Br 2Ba",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 52,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2100
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/kent-modern-bed-bath-condo-in-kent/efrzQDhPWFoky9WD8w8svQ": {
+    "title": "Modern 2 Bed/2 Bath Condo in Kent | Available 07/10 | $2100/mo",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 52,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2100
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/puyallup-beautiful-bed-25-bath-layout/tSy1yZWB4R1khCVkK6uWu6": {
+    "title": "Beautiful 2 Bed / 2.5 Bath Layout, Tons of Light. Call for a Tour!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 52,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2235
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/renton-cozy-2br-home-with-fireplace/auDPhnTsX7VPiTXfcwQRFp": {
+    "title": "\ud83c\udfe1 Cozy 2BR Home with Fireplace, Hardwood Floors & W/D!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2295
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/renton-beautifully-renovated-2br-condo/uG37tBrjxuUzuTw2TnJSZT": {
+    "title": "\ud83c\udfe1 Beautifully Renovated 2BR Condo in Renton Highlands \u2013 Move In Now!",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2295
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/bellevue-beautiful-bed-in-the-heart-of/pFqUGZemwSWSCfhFc5UjEU": {
+    "title": "Beautiful 2 bed in the heart of Bellevue",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2500
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-gorgeous-home-locate-in-sought/gCF161GTwrbMThFidfFPAV": {
+    "title": "Gorgeous home locate in sought after Wedgwood",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 44,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2000
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-peaceful-courtyard-living-near/wkRq5yMdLJcQ9jYc3virVi": {
+    "title": "Peaceful Courtyard Living Near Northgate Station",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 44,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2300
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-highly-desired-vik-condo-in-the/jwYGeiYLgpPzs32FZnrCzE": {
+    "title": "Highly Desired Vik Condo in the Heart of Ballard",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 44,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2200
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/seattle-furnished-tudor-style-townhouse/pjMjgWTN32CSbWGbhCpN9Z": {
+    "title": "Furnished Tudor-style townhouse in Seattle's Central District,",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2300
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079": {
+    "title": "655 Crockett St",
+    "source": "redfin",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 524,
+    "score": 66,
+    "excluded": false,
+    "address": "655 Crockett St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2250
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/1730-N-Northlake-Way-98103/home/191461629": {
+    "title": "1730 N Northlake Way",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1169,
+    "score": 46,
+    "excluded": true,
+    "address": "1730 N Northlake Way",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3295
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/1806-E-Prospect-St-98112/home/136528": {
+    "title": "1806 E Prospect St",
+    "source": "redfin",
+    "neighborhood": "Volunteer Park (Capitol Hill North)",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 1200,
+    "score": 63,
+    "excluded": false,
+    "address": "1806 E Prospect St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3495
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723": {
+    "title": "710 N 41st St",
+    "source": "redfin",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 800,
+    "score": 58,
+    "excluded": false,
+    "address": "710 N 41st St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2450
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/601-Prospect-St-98109/unit-104/apartment/192462425": {
+    "title": "601 Prospect St Unit 104",
+    "source": "redfin",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 58,
+    "excluded": true,
+    "address": "601 Prospect St Unit 104",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2200
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/39-Etruria-St-APT-5-Seattle-WA-98109/2068129503_zpid/": {
+    "title": "39 Etruria St APT 5",
+    "source": "zillow",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 900,
+    "score": 42,
+    "excluded": true,
+    "address": "39 Etruria St APT 5",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468": {
+    "title": "3911 Corliss Ave N",
+    "source": "redfin",
+    "neighborhood": "Wallingford (South of 40th)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 1260,
+    "score": 52,
+    "excluded": false,
+    "address": "3911 Corliss Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3400
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/": {
+    "title": "315 NW 47th St",
+    "source": "zillow",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1360,
+    "score": 65,
+    "excluded": false,
+    "address": "315 NW 47th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3750
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/126-E-Edgar-St-98102/home/132063": {
+    "title": "126 E Edgar St",
+    "source": "redfin",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 990,
+    "score": 56,
+    "excluded": false,
+    "address": "126 E Edgar St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2495
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/": {
+    "title": "1918A N 46th St #1",
+    "source": "zillow",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1210,
+    "score": 63,
+    "excluded": false,
+    "address": "1918A N 46th St #1",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/1918A-N-46th-St-98103/home/207376017": {
+    "title": "1918A N 46th St",
+    "source": "redfin",
+    "neighborhood": "Wallingford (South of 40th)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1210,
+    "score": 58,
+    "excluded": false,
+    "address": "1918A N 46th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/": {
+    "title": "4848 Green Lake Way N #4848",
+    "source": "zillow",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1550,
+    "score": 55,
+    "excluded": false,
+    "address": "4848 Green Lake Way N #4848",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3050
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/214-W-Lee-St-98119/home/135088": {
+    "title": "214 W Lee St",
+    "source": "redfin",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 1000,
+    "score": 54,
+    "excluded": false,
+    "address": "214 W Lee St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/550-Aloha-St-98109/unit-301/home/28703": {
+    "title": "550 Aloha St #301",
+    "source": "redfin",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 712,
+    "score": 54,
+    "excluded": true,
+    "address": "550 Aloha St #301",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2300
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/166-Florentia-St-98109/unit-166A/home/205322976": {
+    "title": "166 Florentia St Unit 166A",
+    "source": "redfin",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1800,
+    "score": 38,
+    "excluded": false,
+    "address": "166 Florentia St Unit 166A",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3595
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/": {
+    "title": "4604 Phinney Ave N",
+    "source": "zillow",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1420,
+    "score": 53,
+    "excluded": false,
+    "address": "4604 Phinney Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/1601-Taylor-Ave-N-98109/unit-403/home/48779": {
+    "title": "1601 Taylor Ave N #403",
+    "source": "redfin",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 731,
+    "score": 53,
+    "excluded": true,
+    "address": "1601 Taylor Ave N #403",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2395
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/704-McGraw-St-98109/home/174153644": {
+    "title": "704 McGraw St",
+    "source": "redfin",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1023,
+    "score": 52,
+    "excluded": false,
+    "address": "704 McGraw St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3295
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/921-10th-Ave-E-98102/unit-B/home/171916462": {
+    "title": "921 10th Ave E Unit B",
+    "source": "redfin",
+    "neighborhood": "Volunteer Park (Capitol Hill North)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1350,
+    "score": 43,
+    "excluded": false,
+    "address": "921 10th Ave E Unit B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3600
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/166-Florentia-St-A-Seattle-WA-98109/2087673074_zpid/": {
+    "title": "166 Florentia St #A",
+    "source": "zillow",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1800,
+    "score": 38,
+    "excluded": false,
+    "address": "166 Florentia St #A",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3595
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/1317-N-44th-St-B-Seattle-WA-98103/2067249125_zpid/": {
+    "title": "1317 N 44th St #B",
+    "source": "zillow",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1180,
+    "score": 50,
+    "excluded": false,
+    "address": "1317 N 44th St #B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3550
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/2109-Aurora-Ave-N-98109/home/131961": {
+    "title": "2109 Aurora Ave N",
+    "source": "redfin",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": 2490,
+    "score": 49,
+    "excluded": false,
+    "address": "2109 Aurora Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3650
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/559-McGraw-St-98109/unit-403/home/25524": {
+    "title": "559 McGraw St #403",
+    "source": "redfin",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1190,
+    "score": 48,
+    "excluded": true,
+    "address": "559 McGraw St #403",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3395
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/2325-Franklin-Ave-E-A-Seattle-WA-98102/61766228_zpid/": {
+    "title": "2325 Franklin Ave E #A",
+    "source": "zillow",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 711,
+    "score": 47,
+    "excluded": false,
+    "address": "2325 Franklin Ave E #A",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2500
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/4507A-Linden-Ave-N-98103/home/207272519": {
+    "title": "4507A Linden Ave N",
+    "source": "redfin",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": 1450,
+    "score": 46,
+    "excluded": false,
+    "address": "4507A Linden Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3795
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/722-N-Allen-Pl-98103/home/188720694": {
+    "title": "722 N Allen Pl",
+    "source": "redfin",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1120,
+    "score": 44,
+    "excluded": false,
+    "address": "722 N Allen Pl",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/4028-5th-Ave-NE-Seattle-WA-98105/2052888063_zpid/": {
+    "title": "4028 5th Ave NE",
+    "source": "zillow",
+    "neighborhood": "Wallingford (South of 40th)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 959,
+    "score": 47,
+    "excluded": false,
+    "address": "4028 5th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2950
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/2344-Franklin-Ave-E-Seattle-WA-98102/454066098_zpid/": {
+    "title": "2344 Franklin Ave E",
+    "source": "zillow",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1440,
+    "score": 52,
+    "excluded": false,
+    "address": "2344 Franklin Ave E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3400
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/720-N-43rd-St-Seattle-WA-98103/337597547_zpid/": {
+    "title": "720 N 43rd St",
+    "source": "zillow",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1114,
+    "score": 52,
+    "excluded": false,
+    "address": "720 N 43rd St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3550
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/4249-9th-Ave-NE-98105/apartment/2078800": {
+    "title": "4249 9th Ave NE",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 0,
+    "score": 42,
+    "excluded": true,
+    "address": "4249 9th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2075
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/5006-11th-Ave-NE-98105/apartment/179452843": {
+    "title": "5006 11th Ave NE",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1290,
+    "score": 41,
+    "excluded": true,
+    "address": "5006 11th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3000
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/921-10th-Ave-E-B-Seattle-WA-98102/2068039118_zpid/": {
+    "title": "921 10th Ave E #B",
+    "source": "zillow",
+    "neighborhood": "Volunteer Park (Capitol Hill North)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1350,
+    "score": 43,
+    "excluded": false,
+    "address": "921 10th Ave E #B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3600
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/2617-Franklin-Ave-E-D-Seattle-WA-98102/2067580605_zpid/": {
+    "title": "2617 Franklin Ave E #D",
+    "source": "zillow",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 975,
+    "score": 47,
+    "excluded": false,
+    "address": "2617 Franklin Ave E #D",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/4311-Linden-Ave-N-98103/home/205080607": {
+    "title": "4311 Linden Ave N",
+    "source": "redfin",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1600,
+    "score": 37,
+    "excluded": false,
+    "address": "4311 Linden Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3650
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/711-Summit-Ave-E-98102/unit-A/home/197310694": {
+    "title": "711 Summit Ave E Unit A",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1059,
+    "score": 35,
+    "excluded": true,
+    "address": "711 Summit Ave E Unit A",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2550
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/4015-8th-Ave-NE-98105/home/12182651": {
+    "title": "4015 8th Ave NE",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1140,
+    "score": 34,
+    "excluded": true,
+    "address": "4015 8th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2350
+      }
+    ]
+  },
+  "https://www.redfin.com/WA/Seattle/728-3rd-Ave-N-98109/home/113179104": {
+    "title": "728 3rd Ave N",
+    "source": "redfin",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.25,
+    "sqft": 1233,
+    "score": 32,
+    "excluded": false,
+    "address": "728 3rd Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3750
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/2908-5th-Ave-W-Seattle-WA-98119/48698239_zpid/": {
+    "title": "2908 5th Ave W",
+    "source": "zillow",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1200,
+    "score": 36,
+    "excluded": false,
+    "address": "2908 5th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3650
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/3250-Portage-Bay-Pl-E-Seattle-WA-98102/48920487_zpid/": {
+    "title": "3250 Portage Bay Pl E",
+    "source": "zillow",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 833,
+    "score": 40,
+    "excluded": true,
+    "address": "3250 Portage Bay Pl E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3295
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/4224-Pasadena-Pl-NE-Seattle-WA-98105/455831994_zpid/": {
+    "title": "4224 Pasadena Pl NE",
+    "source": "zillow",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1350,
+    "score": 39,
+    "excluded": true,
+    "address": "4224 Pasadena Pl NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2499
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/610-Melrose-Ave-E-APT-B-Seattle-WA-98102/2079164789_zpid/": {
+    "title": "610 Melrose Ave E APT B",
+    "source": "zillow",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 3.0,
+    "sqft": 1750,
+    "score": 20,
+    "excluded": true,
+    "address": "610 Melrose Ave E APT B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/4024-Pasadena-Pl-NE-Seattle-WA-98105/48928110_zpid/": {
+    "title": "4024 Pasadena Pl NE",
+    "source": "zillow",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1100,
+    "score": 20,
+    "excluded": true,
+    "address": "4024 Pasadena Pl NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/1918a-n-46th-st-seattle-wa-98103-24u5hy4/1/pad": {
+    "title": "1918A N 46th St",
+    "source": "hotpads",
+    "neighborhood": "Wallingford (South of 40th)",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1210,
+    "score": 58,
+    "excluded": true,
+    "address": "1918A N 46th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://hotpads.com/4848-green-lake-way-n-seattle-wa-98103-tmq648/4848/pad": {
+    "title": "4848 Green Lake Way N",
+    "source": "hotpads",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1550,
+    "score": 57,
+    "excluded": true,
+    "address": "4848 Green Lake Way N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3050
+      }
+    ]
+  },
+  "https://hotpads.com/4604-phinney-ave-n-seattle-wa-98103-1ucpxur/pad": {
+    "title": "4604 Phinney Ave N",
+    "source": "hotpads",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "condo",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1420,
+    "score": 55,
+    "excluded": true,
+    "address": "4604 Phinney Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/214-w-lee-st-seattle-wa-98119-1n4m2ad/pad": {
+    "title": "214 W Lee St",
+    "source": "hotpads",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 1000,
+    "score": 54,
+    "excluded": false,
+    "address": "214 W Lee St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ]
+  },
+  "https://hotpads.com/1317-n-44th-st-seattle-wa-98103-vznf9k/b/pad": {
+    "title": "1317 N 44th St",
+    "source": "hotpads",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1180,
+    "score": 52,
+    "excluded": true,
+    "address": "1317 N 44th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3550
+      }
+    ]
+  },
+  "https://hotpads.com/1600-28th-ave-w-seattle-wa-98199-1n4q7f6/pad": {
+    "title": "1600 28th Ave W",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1300,
+    "score": 50,
+    "excluded": true,
+    "address": "1600 28th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2450
+      }
+    ]
+  },
+  "https://hotpads.com/2325-franklin-ave-e-seattle-wa-98102-ssy3gg/a/pad": {
+    "title": "2325 Franklin Ave E",
+    "source": "hotpads",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 711,
+    "score": 49,
+    "excluded": true,
+    "address": "2325 Franklin Ave E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2500
+      }
+    ]
+  },
+  "https://hotpads.com/3617-ne-65th-st-seattle-wa-98115-1n4ju6d/pad": {
+    "title": "3617 NE 65th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1070,
+    "score": 47,
+    "excluded": true,
+    "address": "3617 NE 65th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2800
+      }
+    ]
+  },
+  "https://hotpads.com/4028-5th-ave-ne-seattle-wa-98105-23kxpwr/pad": {
+    "title": "4028 5th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Wallingford (South of 40th)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": 959,
+    "score": 47,
+    "excluded": false,
+    "address": "4028 5th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2950
+      }
+    ]
+  },
+  "https://hotpads.com/4047-27th-ave-w-seattle-wa-98199-1n4qd4y/pad": {
+    "title": "4047 27th Ave W",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1100,
+    "score": 44,
+    "excluded": true,
+    "address": "4047 27th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ]
+  },
+  "https://hotpads.com/5033b-12th-ave-ne-seattle-wa-98105-1xtr2eu/pad": {
+    "title": "5033B 12th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1128,
+    "score": 48,
+    "excluded": true,
+    "address": "5033B 12th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2900
+      }
+    ]
+  },
+  "https://hotpads.com/1728-nw-61st-st-seattle-wa-98107-smq16m/pad": {
+    "title": "1728 NW 61st St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1100,
+    "score": 42,
+    "excluded": true,
+    "address": "1728 NW 61st St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3395
+      }
+    ]
+  },
+  "https://hotpads.com/1805-c-20th-ave-seattle-wa-98122-23u8xr3/c/pad": {
+    "title": "1805 C 20th Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1061,
+    "score": 47,
+    "excluded": true,
+    "address": "1805 C 20th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ]
+  },
+  "https://hotpads.com/3218-15th-ave-w-seattle-wa-98119-1n4m3ub/c/pad": {
+    "title": "3218 15th Ave W",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1410,
+    "score": 47,
+    "excluded": true,
+    "address": "3218 15th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2999
+      }
+    ]
+  },
+  "https://hotpads.com/1805-20th-ave-seattle-wa-98122-1ypxuht/pad": {
+    "title": "1805 20th Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1070,
+    "score": 46,
+    "excluded": true,
+    "address": "1805 20th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3195
+      }
+    ]
+  },
+  "https://hotpads.com/3804-25th-ave-w-seattle-wa-98199-1phqzjd/pad": {
+    "title": "3804 25th Ave W",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1448,
+    "score": 46,
+    "excluded": true,
+    "address": "3804 25th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ]
+  },
+  "https://hotpads.com/1131-nw-57th-st-seattle-wa-98107-1yxmdn1/c/pad": {
+    "title": "1131 NW 57th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1113,
+    "score": 46,
+    "excluded": true,
+    "address": "1131 NW 57th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ]
+  },
+  "https://hotpads.com/1407-martin-luther-king-jr-way-seattle-wa-98122-1v41vur/pad": {
+    "title": "1407 Martin Luther King Jr Way",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1050,
+    "score": 46,
+    "excluded": true,
+    "address": "1407 Martin Luther King Jr Way",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ]
+  },
+  "https://hotpads.com/3008-w-barrett-st-seattle-wa-98199-1uj2cpa/pad": {
+    "title": "3008 W Barrett St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1200,
+    "score": 45,
+    "excluded": true,
+    "address": "3008 W Barrett St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3000
+      }
+    ]
+  },
+  "https://hotpads.com/3905-ne-51st-st-seattle-wa-98105-trcq2z/pad": {
+    "title": "3905 NE 51st St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 720,
+    "score": 45,
+    "excluded": true,
+    "address": "3905 NE 51st St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2650
+      }
+    ]
+  },
+  "https://hotpads.com/121-29th-ave-e-seattle-wa-98112-vycbuq/pad": {
+    "title": "121 29th Ave E",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1600,
+    "score": 38,
+    "excluded": true,
+    "address": "121 29th Ave E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/2908-5th-ave-w-seattle-wa-98119-1n4m3eg/pad": {
+    "title": "2908 5th Ave W",
+    "source": "hotpads",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "condo",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1200,
+    "score": 38,
+    "excluded": true,
+    "address": "2908 5th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3650
+      }
+    ]
+  },
+  "https://hotpads.com/3412-34th-ave-seattle-wa-98199-23uafhq/d/pad": {
+    "title": "3412 34th Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": 950,
+    "score": 43,
+    "excluded": true,
+    "address": "3412 34th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2995
+      }
+    ]
+  },
+  "https://hotpads.com/945-nw-56th-st-seattle-wa-98107-1z0yhpg/pad": {
+    "title": "945 NW 56th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1218,
+    "score": 43,
+    "excluded": true,
+    "address": "945 NW 56th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://hotpads.com/1638-20th-ave-seattle-wa-98122-1v7zd3c/c/pad": {
+    "title": "1638 20th Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1323,
+    "score": 43,
+    "excluded": true,
+    "address": "1638 20th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://hotpads.com/6302-26th-ave-nw-seattle-wa-98107-1ya4304/pad": {
+    "title": "6302 26th Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1010,
+    "score": 37,
+    "excluded": true,
+    "address": "6302 26th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3580
+      }
+    ]
+  },
+  "https://hotpads.com/1126-14th-ave-seattle-wa-98122-sr8q1v/c/pad": {
+    "title": "1126 14th Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1310,
+    "score": 42,
+    "excluded": true,
+    "address": "1126 14th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3350
+      }
+    ]
+  },
+  "https://hotpads.com/1422-24th-ave-seattle-wa-98122-1za558e/a/pad": {
+    "title": "1422 24th Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1136,
+    "score": 42,
+    "excluded": true,
+    "address": "1422 24th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3395
+      }
+    ]
+  },
+  "https://hotpads.com/828-nw-58th-st-seattle-wa-98107-1pk2z91/pad": {
+    "title": "828 NW 58th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1720,
+    "score": 40,
+    "excluded": true,
+    "address": "828 NW 58th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/5007-8th-ave-nw-seattle-wa-98107-sw4wd8/pad": {
+    "title": "5007 8th Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1560,
+    "score": 40,
+    "excluded": true,
+    "address": "5007 8th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/5505-16th-ave-ne-seattle-wa-98105-1n4hj9z/pad": {
+    "title": "5505 16th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 5.0,
+    "baths": 2.0,
+    "sqft": 2000,
+    "score": 33,
+    "excluded": true,
+    "address": "5505 16th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ]
+  },
+  "https://hotpads.com/3453-21st-ave-w-seattle-wa-98199-vzjfme/pad": {
+    "title": "3453 21st Ave W",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1400,
+    "score": 37,
+    "excluded": true,
+    "address": "3453 21st Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3600
+      }
+    ]
+  },
+  "https://hotpads.com/728-3rd-ave-n-seattle-wa-98109-1s9rzej/pad": {
+    "title": "728 3rd Ave N",
+    "source": "hotpads",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": 1233,
+    "score": 32,
+    "excluded": false,
+    "address": "728 3rd Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3750
+      }
+    ]
+  },
+  "https://hotpads.com/5410-11th-ave-nw-seattle-wa-98107-25kqn6w/pad": {
+    "title": "5410 11th Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1363,
+    "score": 35,
+    "excluded": true,
+    "address": "5410 11th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3700
+      }
+    ]
+  },
+  "https://hotpads.com/1147-nw-59th-st-seattle-wa-98107-1n4ht9m/pad": {
+    "title": "1147 NW 59th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1134,
+    "score": 34,
+    "excluded": true,
+    "address": "1147 NW 59th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3750
+      }
+    ]
+  },
+  "https://hotpads.com/6511-phinney-ave-n-seattle-wa-98103-1n4h76q/e/pad": {
+    "title": "6511 Phinney Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1177,
+    "score": 33,
+    "excluded": true,
+    "address": "6511 Phinney Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ]
+  },
+  "https://hotpads.com/5707-26th-ave-nw-seattle-wa-98107-1n4hxex/pad": {
+    "title": "5707 26th Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1210,
+    "score": 33,
+    "excluded": true,
+    "address": "5707 26th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ]
+  },
+  "https://hotpads.com/3906-ne-50th-st-seattle-wa-98105-ssy3hp/pad": {
+    "title": "3906 NE 50th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1450,
+    "score": 33,
+    "excluded": true,
+    "address": "3906 NE 50th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3795
+      }
+    ]
+  },
+  "https://hotpads.com/610-melrose-ave-e-seattle-wa-98102-w2nqsa/b/pad": {
+    "title": "610 Melrose Ave E",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "condo",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1750,
+    "score": 22,
+    "excluded": true,
+    "address": "610 Melrose Ave E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/": {
+    "title": "1806 E Prospect St",
+    "source": "zillow",
+    "neighborhood": "Volunteer Park (Capitol Hill North)",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 1200,
+    "score": 63,
+    "excluded": false,
+    "address": "1806 E Prospect St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3495
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/": {
+    "title": "126 E Edgar St",
+    "source": "zillow",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 990,
+    "score": 56,
+    "excluded": false,
+    "address": "126 E Edgar St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2495
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/": {
+    "title": "214 W Lee St",
+    "source": "zillow",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 1000,
+    "score": 54,
+    "excluded": false,
+    "address": "214 W Lee St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/704-McGraw-St-Seattle-WA-98109/337597445_zpid/": {
+    "title": "704 McGraw St",
+    "source": "zillow",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1023,
+    "score": 52,
+    "excluded": false,
+    "address": "704 McGraw St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3295
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/728-3rd-Ave-N-Seattle-WA-98109/247770206_zpid/": {
+    "title": "728 3rd Ave N",
+    "source": "zillow",
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1233,
+    "score": 32,
+    "excluded": false,
+    "address": "728 3rd Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3750
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9246-phinney-ave-n-seattle-wa-98103-49135432": {
+    "title": "9246 Phinney Ave N",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 980,
+    "score": 51,
+    "excluded": true,
+    "address": "9246 Phinney Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2460
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9017-linden-ave-n-seattle-wa-98103-48847119": {
+    "title": "9017 Linden Ave N",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 700,
+    "score": 49,
+    "excluded": true,
+    "address": "9017 Linden Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2450
+      }
+    ]
+  },
+  "https://www.trulia.com/home/3617-ne-65th-st-seattle-wa-98115-49102455": {
+    "title": "3617 NE 65th St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1070,
+    "score": 49,
+    "excluded": true,
+    "address": "3617 NE 65th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2800
+      }
+    ]
+  },
+  "https://www.trulia.com/home/address-not-disclosed-seattle-wa-98107-49126043": {
+    "title": "Trulia 98107",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 700,
+    "score": 48,
+    "excluded": true,
+    "address": "",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3079
+      }
+    ]
+  },
+  "https://www.trulia.com/home/7511-44th-ave-ne-seattle-wa-98115-48993946": {
+    "title": "7511 44th Ave NE",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1260,
+    "score": 46,
+    "excluded": true,
+    "address": "7511 44th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9169-23rd-ave-ne-seattle-wa-98115-65229182": {
+    "title": "9169 23rd Ave NE",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 840,
+    "score": 44,
+    "excluded": true,
+    "address": "9169 23rd Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2050
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9239a-woodlawn-ave-n-a-seattle-wa-98103-465780849": {
+    "title": "9239A Woodlawn Ave N #A",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 960,
+    "score": 43,
+    "excluded": true,
+    "address": "9239A Woodlawn Ave N #A",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2900
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9019-stone-ave-n-seattle-wa-98103-2069606886": {
+    "title": "9019 Stone Ave  N",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": 1250,
+    "score": 43,
+    "excluded": true,
+    "address": "9019 Stone Ave  N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2950
+      }
+    ]
+  },
+  "https://www.trulia.com/home/8757b-12th-ave-nw-b-seattle-wa-98117-450287037": {
+    "title": "8757B 12th Ave NW #B",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 852,
+    "score": 43,
+    "excluded": true,
+    "address": "8757B 12th Ave NW #B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2950
+      }
+    ]
+  },
+  "https://www.trulia.com/home/5033b-12th-ave-ne-seattle-wa-98105-82366517": {
+    "title": "5033B 12th Ave NE",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1128,
+    "score": 43,
+    "excluded": true,
+    "address": "5033B 12th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2900
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9703-20th-ave-ne-seattle-wa-98115-48855480": {
+    "title": "9703 20th Ave NE",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1000,
+    "score": 42,
+    "excluded": true,
+    "address": "9703 20th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3550
+      }
+    ]
+  },
+  "https://www.trulia.com/home/636-nw-87th-st-seattle-wa-98117-48697331": {
+    "title": "636 NW 87th St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 2060,
+    "score": 42,
+    "excluded": true,
+    "address": "636 NW 87th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3345
+      }
+    ]
+  },
+  "https://www.trulia.com/home/937-n-80th-st-b-seattle-wa-98103-2059516558": {
+    "title": "937 N  80th St #B",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 950,
+    "score": 42,
+    "excluded": true,
+    "address": "937 N  80th St #B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3000
+      }
+    ]
+  },
+  "https://www.trulia.com/home/1805c-20th-ave-c-seattle-wa-98122-2069269358": {
+    "title": "1805C 20th Ave #C",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1061,
+    "score": 42,
+    "excluded": true,
+    "address": "1805C 20th Ave #C",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ]
+  },
+  "https://www.trulia.com/home/1131-nw-57th-st-c-seattle-wa-98107-2070563135": {
+    "title": "1131 NW 57th St #C",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1113,
+    "score": 42,
+    "excluded": true,
+    "address": "1131 NW 57th St #C",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ]
+  },
+  "https://www.trulia.com/home/7024-15th-ave-ne-seattle-wa-98115-49143226": {
+    "title": "7024 15th Ave NE",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 990,
+    "score": 41,
+    "excluded": true,
+    "address": "7024 15th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.trulia.com/home/121-29th-ave-e-seattle-wa-98112-49147254": {
+    "title": "121 29th Ave E",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1600,
+    "score": 41,
+    "excluded": true,
+    "address": "121 29th Ave E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.trulia.com/home/1805-20th-ave-seattle-wa-98122-2072145247": {
+    "title": "1805 20th Ave",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1070,
+    "score": 41,
+    "excluded": true,
+    "address": "1805 20th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3195
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9204-mary-ave-nw-seattle-wa-98117-2067879578": {
+    "title": "9204 Mary Ave  NW",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1164,
+    "score": 41,
+    "excluded": true,
+    "address": "9204 Mary Ave  NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3225
+      }
+    ]
+  },
+  "https://www.trulia.com/home/3905-ne-51st-st-seattle-wa-98105-48799280": {
+    "title": "3905 NE 51st St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 720,
+    "score": 41,
+    "excluded": true,
+    "address": "3905 NE 51st St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2650
+      }
+    ]
+  },
+  "https://www.trulia.com/home/827-ne-82nd-st-seattle-wa-98115-48889461": {
+    "title": "827 NE 82nd St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1500,
+    "score": 40,
+    "excluded": true,
+    "address": "827 NE 82nd St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3495
+      }
+    ]
+  },
+  "https://www.trulia.com/home/9211-c-densmore-ave-n-c-seattle-wa-98103-461378965": {
+    "title": "9211 C Densmore Ave N #C",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 662,
+    "score": 40,
+    "excluded": true,
+    "address": "9211 C Densmore Ave N #C",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3000
+      }
+    ]
+  },
+  "https://www.trulia.com/home/945-nw-56th-st-seattle-wa-98107-337597379": {
+    "title": "945 NW 56th St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1218,
+    "score": 38,
+    "excluded": true,
+    "address": "945 NW 56th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://www.trulia.com/home/1638-20th-ave-c-seattle-wa-98122-2082685977": {
+    "title": "1638 20th Ave #C",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1323,
+    "score": 38,
+    "excluded": true,
+    "address": "1638 20th Ave #C",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://www.trulia.com/home/605-nw-75th-st-seattle-wa-98117-70585179": {
+    "title": "605 NW 75th St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1180,
+    "score": 38,
+    "excluded": true,
+    "address": "605 NW 75th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://www.trulia.com/home/2113-ne-88th-st-seattle-wa-98115-332975634": {
+    "title": "2113 NE 88th St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": 1410,
+    "score": 38,
+    "excluded": true,
+    "address": "2113 NE 88th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://www.trulia.com/home/7519-26th-ave-ne-seattle-wa-98115-48944615": {
+    "title": "7519 26th Ave NE",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 700,
+    "score": 36,
+    "excluded": true,
+    "address": "7519 26th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.trulia.com/home/747-n-73rd-st-seattle-wa-98103-48868735": {
+    "title": "747 N  73rd St",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 2100,
+    "score": 33,
+    "excluded": true,
+    "address": "747 N  73rd St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ]
+  },
+  "https://www.trulia.com/home/5410-11th-ave-nw-seattle-wa-98107-467210354": {
+    "title": "5410 11th Ave NW",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 1363,
+    "score": 30,
+    "excluded": true,
+    "address": "5410 11th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3700
+      }
+    ]
+  },
+  "https://www.trulia.com/home/6511-phinney-ave-n-e-seattle-wa-98103-467249803": {
+    "title": "6511 Phinney Ave N #E",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1177,
+    "score": 28,
+    "excluded": true,
+    "address": "6511 Phinney Ave N #E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ]
+  },
+  "https://www.trulia.com/home/408-bellevue-ave-e-302-seattle-wa-98102-2119683924": {
+    "title": "408 Bellevue Ave  E #302",
+    "source": "trulia",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 700,
+    "score": 27,
+    "excluded": true,
+    "address": "408 Bellevue Ave  E #302",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2350
+      }
+    ]
+  },
+  "https://www.rent.com/r/3078-sw-avalon-way-seattle-wa-lv3340543388": {
+    "title": "3078 SW Avalon Way",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 52,
+    "excluded": true,
+    "address": "3078 SW Avalon Way unit C",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2495
+      }
+    ]
+  },
+  "https://www.rent.com/r/pre-leasing-fall-2026-brand-new-6b3b-townhouse-near-uw-899room-seattle-wa-197496787": {
+    "title": "5011- 5039 Ravenna Ave NE",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 6.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 51,
+    "excluded": true,
+    "address": "5011- 5039 Ravenna Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 899
+      }
+    ]
+  },
+  "https://www.rent.com/r/4883-terrace-dr-ne-seattle-wa-lv3316830780": {
+    "title": "4883 Terrace Dr NE",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 51,
+    "excluded": true,
+    "address": "4883 Terrace Dr NE unit # A",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2400
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/skyridge-townhouses-seattle-wa-lc6768049": {
+    "title": "Skyridge Townhouses",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "13250 65th Ave S",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3100
+      }
+    ]
+  },
+  "https://www.rent.com/r/14025-35th-ave-ne-seattle-wa-lv206851613": {
+    "title": "14025 35th Ave NE",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "14025 35th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2495
+      }
+    ]
+  },
+  "https://www.rent.com/r/11570-stone-ave-n-seattle-wa-lv2206769034": {
+    "title": "11570 Stone Ave N",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "11570 Stone Ave N unit 103",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2990
+      }
+    ]
+  },
+  "https://www.rent.com/r/13810-greenwood-ave-n-seattle-wa-lv2426937181": {
+    "title": "13810 Greenwood Ave N",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "13810 Greenwood Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2795
+      }
+    ]
+  },
+  "https://www.rent.com/r/2122-n-112th-st-seattle-wa-lv3362839147": {
+    "title": "2122 N 112th St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "2122 N 112th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2595
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/423-terry-apartment-seattle-wa-lc5891831": {
+    "title": "423 Terry Apartment",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "apartment",
+    "beds": 0.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "423 Terry Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 799
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/burke-gilman-place-seattle-wa-lc6424336": {
+    "title": "Burke Gilman Place",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "5100 40th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 1592
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/the-arbors-of-des-moines-seattle-wa-lc6828248": {
+    "title": "The Arbors of Des Moines",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "21403-21515 12th Ave S",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2995
+      }
+    ]
+  },
+  "https://www.rent.com/r/509-ne-71st-st-seattle-wa-lv207177388": {
+    "title": "509 NE 71st St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "509 NE 71st St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3150
+      }
+    ]
+  },
+  "https://www.rent.com/r/212-18th-ave-seattle-wa-lv2576838385": {
+    "title": "212 18th Ave",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "212 18th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3200
+      }
+    ]
+  },
+  "https://www.rent.com/r/1029-ne-123rd-st-seattle-wa-lv3279199737": {
+    "title": "1029 NE 123rd St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "1029 NE 123rd St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3095
+      }
+    ]
+  },
+  "https://www.rent.com/r/1042-s-donovan-st-seattle-wa-lv3398000556": {
+    "title": "1042 S Donovan St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "1042 S Donovan St unit 1",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2395
+      }
+    ]
+  },
+  "https://www.rent.com/r/1549-nw-61st-st-seattle-wa-108267843": {
+    "title": "1549 NW 61st St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "1549 NW 61st St unit B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3195
+      }
+    ]
+  },
+  "https://www.rent.com/r/6419-14th-ave-nw-seattle-wa-lv2464797115": {
+    "title": "6419 14th Ave NW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": "6419 14th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3300
+      }
+    ]
+  },
+  "https://www.rent.com/r/10214-1st-ave-nw-seattle-wa-100855": {
+    "title": "10214 1st Ave NW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 1.5,
+    "sqft": null,
+    "score": 42,
+    "excluded": true,
+    "address": "10214 1st Ave NW unit # B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3350
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/62ave-62nd-ave-townhomes-seattle-wa-lc6897004": {
+    "title": "62AVE 62nd Ave Townhomes",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 1.5,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": "1548-1546 NW 62nd St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3495
+      }
+    ]
+  },
+  "https://www.rent.com/r/1707-dexter-ave-n-seattle-wa-lv2489082936": {
+    "title": "1707 Dexter Ave N",
+    "source": "rent_com",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": "1707 Dexter Ave N unit # B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 7500
+      }
+    ]
+  },
+  "https://www.rent.com/r/1413-nw-61st-st-seattle-wa-lv1460196957": {
+    "title": "1413 NW 61st St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": null,
+    "score": 40,
+    "excluded": true,
+    "address": "1413 NW 61st St unit # B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.rent.com/r/2251c-14th-ave-w-seattle-wa-lv3371830817": {
+    "title": "2251C 14th Ave W",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "2251C 14th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3800
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/1213-townhomes-seattle-wa-lc6889031": {
+    "title": "1213 Townhomes",
+    "source": "rent_com",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "1213 6th Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3895
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/21st-ave-townhomes-seattle-wa-lc6889136": {
+    "title": "21st Ave Townhomes",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 4.0,
+    "baths": 3.5,
+    "sqft": null,
+    "score": 35,
+    "excluded": true,
+    "address": "3025-3027 21st Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3725
+      }
+    ]
+  },
+  "https://www.rent.com/r/806g-n-46th-st-seattle-wa-lv3412663212": {
+    "title": "806G N 46th St",
+    "source": "rent_com",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": null,
+    "score": 35,
+    "excluded": true,
+    "address": "806G N 46th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4257
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/8709-15th-ave-nw-seattle-wa-lc6941279": {
+    "title": "8709 15th Ave NW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 33,
+    "excluded": true,
+    "address": "8709 15th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3895
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/the-arbory-seattle-wa-lc6548166": {
+    "title": "The Arbory",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 32,
+    "excluded": true,
+    "address": "2925 E Madison St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4000
+      }
+    ]
+  },
+  "https://www.rent.com/r/2003-e-fir-st-seattle-wa-113996736": {
+    "title": "2003 E Fir St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 32,
+    "excluded": true,
+    "address": "2003 E Fir St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4400
+      }
+    ]
+  },
+  "https://www.rent.com/r/3816-a-13th-ave-w-seattle-wa-lv2408720580": {
+    "title": "3816 A 13th Ave W",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 30,
+    "excluded": true,
+    "address": "3816 A 13th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4470
+      }
+    ]
+  },
+  "https://www.rent.com/r/7729-mary-ave-nw-seattle-wa-lv3121464167": {
+    "title": "7729 Mary Ave NW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 4.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 30,
+    "excluded": true,
+    "address": "7729 Mary Ave NW unit B",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 6000
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/ravenna-house-seattle-wa-lc5898706": {
+    "title": "Ravenna House",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 55,
+    "excluded": true,
+    "address": "9428 Ravenna Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 1395
+      }
+    ]
+  },
+  "https://www.rent.com/r/6247-35th-ave-ne-seattle-wa-lv3230162732": {
+    "title": "6247 35th Ave NE",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 6.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 55,
+    "excluded": true,
+    "address": "6247 35th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2975
+      }
+    ]
+  },
+  "https://www.rent.com/r/7315-46th-ave-s-seattle-wa-lv3313746629": {
+    "title": "7315 46th Ave S",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 54,
+    "excluded": true,
+    "address": "7315 46th Ave S",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2900
+      }
+    ]
+  },
+  "https://www.rent.com/r/730-n-98th-st-seattle-wa-lv3104722750": {
+    "title": "730 N 98th St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 54,
+    "excluded": true,
+    "address": "730 N 98th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 2495
+      }
+    ]
+  },
+  "https://www.rent.com/r/2203-22nd-ave-s-seattle-wa-lv3298227611": {
+    "title": "2203 22nd Ave S",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 50,
+    "excluded": true,
+    "address": "2203 22nd Ave S",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3500
+      }
+    ]
+  },
+  "https://www.rent.com/r/912-nw-56th-st-seattle-wa-lv2643734578": {
+    "title": "912 NW 56th St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": "912 NW 56th St unit 713",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3720
+      }
+    ]
+  },
+  "https://www.rent.com/r/8626-13th-ave-sw-seattle-wa-lv3009342645": {
+    "title": "8626 13th Ave SW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 42,
+    "excluded": true,
+    "address": "8626 13th Ave SW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3900
+      }
+    ]
+  },
+  "https://www.rent.com/r/1910-franklin-ave-e-seattle-wa-lv1485465920": {
+    "title": "1910 Franklin Ave E",
+    "source": "rent_com",
+    "neighborhood": "Eastlake (West of I-5)",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 42,
+    "excluded": true,
+    "address": "1910 Franklin Ave E",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3995
+      }
+    ]
+  },
+  "https://www.rent.com/r/3033-w-viewmont-wy-w-seattle-wa-lv3206430694": {
+    "title": "3033 W Viewmont Wy W",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 40,
+    "excluded": true,
+    "address": "3033 W Viewmont Wy W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 5995
+      }
+    ]
+  },
+  "https://www.rent.com/r/9844-42nd-ave-sw-seattle-wa-lv3328168293": {
+    "title": "9844 42nd Ave SW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "9844 42nd Ave SW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4495
+      }
+    ]
+  },
+  "https://www.rent.com/r/8324-23rd-ave-nw-seattle-wa-lv3092257301": {
+    "title": "8324 23rd Ave NW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "8324 23rd Ave NW unit 1531027P",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 9225
+      }
+    ]
+  },
+  "https://www.rent.com/r/7549-32nd-ave-nw-seattle-wa-lv2680281604": {
+    "title": "7549 32nd Ave NW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "7549 32nd Ave NW unit 1299302P",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4748
+      }
+    ]
+  },
+  "https://www.rent.com/r/1134-16th-ave-seattle-wa-lv2349462432": {
+    "title": "1134 16th Ave",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "1134 16th Ave",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4300
+      }
+    ]
+  },
+  "https://www.rent.com/r/7743-17th-ave-ne-seattle-wa-lv2428906401": {
+    "title": "7743 17th Ave NE",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 5.0,
+    "baths": 4.0,
+    "sqft": null,
+    "score": 38,
+    "excluded": true,
+    "address": "7743 17th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 5395
+      }
+    ]
+  },
+  "https://www.rent.com/r/3411-15th-ave-s-seattle-wa-lv3016626936": {
+    "title": "3411 15th Ave S",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": null,
+    "score": 38,
+    "excluded": true,
+    "address": "3411 15th Ave S",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4000
+      }
+    ]
+  },
+  "https://www.rent.com/r/7938-densmore-ave-n-seattle-wa-lv3009392218": {
+    "title": "7938 Densmore Ave N",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 38,
+    "excluded": true,
+    "address": "7938 Densmore Ave N",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 5000
+      }
+    ]
+  },
+  "https://www.rent.com/r/1500-sw-myrtle-st-seattle-wa-lv3333821150": {
+    "title": "1500 SW Myrtle St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 6.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 38,
+    "excluded": true,
+    "address": "1500 SW Myrtle St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3950
+      }
+    ]
+  },
+  "https://www.rent.com/apartment/brooklyn-house-seattle-wa-lc6737074": {
+    "title": "Brooklyn House",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 37,
+    "excluded": true,
+    "address": "5264 Brooklyn Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 6400
+      }
+    ]
+  },
+  "https://www.rent.com/r/1525-45th-ave-sw-seattle-wa-lv3250738986": {
+    "title": "1525 45th Ave SW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 4.0,
+    "sqft": null,
+    "score": 37,
+    "excluded": true,
+    "address": "1525 45th Ave SW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 5995
+      }
+    ]
+  },
+  "https://www.rent.com/r/6737-27th-ave-nw-seattle-wa-lv3264178674": {
+    "title": "6737 27th Ave NW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 5.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 37,
+    "excluded": true,
+    "address": "6737 27th Ave NW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 5950
+      }
+    ]
+  },
+  "https://www.rent.com/r/3114-w-elmore-st-seattle-wa-lv3041323466": {
+    "title": "3114 W Elmore St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 37,
+    "excluded": true,
+    "address": "3114 W Elmore St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4200
+      }
+    ]
+  },
+  "https://www.rent.com/r/2118-ne-54th-st-seattle-wa-lv3233819622": {
+    "title": "2118 NE 54th St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 8.0,
+    "baths": 4.0,
+    "sqft": null,
+    "score": 37,
+    "excluded": true,
+    "address": "2118 NE 54th St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 5500
+      }
+    ]
+  },
+  "https://www.rent.com/r/3006-sw-hinds-st-seattle-wa-lv3071322009": {
+    "title": "3006 SW Hinds St",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 37,
+    "excluded": true,
+    "address": "3006 SW Hinds St",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4000
+      }
+    ]
+  },
+  "https://www.rent.com/r/3029-31st-ave-w-seattle-wa-lv3347635172": {
+    "title": "3029 31st Ave W",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 37,
+    "excluded": true,
+    "address": "3029 31st Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3995
+      }
+    ]
+  },
+  "https://www.rent.com/r/3814-46th-ave-ne-seattle-wa-lv3169820425": {
+    "title": "3814 46th Ave NE",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "3814 46th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4395
+      }
+    ]
+  },
+  "https://www.rent.com/r/1727-45th-ave-sw-seattle-wa-lv3232095695": {
+    "title": "1727 45th Ave SW",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 2.5,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "1727 45th Ave SW",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4585
+      }
+    ]
+  },
+  "https://www.rent.com/r/14301-30th-ave-ne-seattle-wa-lv3105317455": {
+    "title": "14301 30th Ave NE",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "14301 30th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3995
+      }
+    ]
+  },
+  "https://www.rent.com/r/3242-36th-ave-w-seattle-wa-lv3266914534": {
+    "title": "3242 36th Ave W",
+    "source": "rent_com",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "3242 36th Ave W",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 4000
+      }
+    ]
+  },
+  "https://www.rent.com/r/4315-5th-ave-ne-seattle-wa-lv3349474858": {
+    "title": "4315 5th Ave NE",
+    "source": "rent_com",
+    "neighborhood": "Wallingford (South of 40th)",
+    "property_type": "house",
+    "beds": 3.0,
+    "baths": 4.0,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "4315 5th Ave NE",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "price_history": [
+      {
+        "date": "2026-12-30",
+        "price": 3900
+      }
+    ]
+  }
+}

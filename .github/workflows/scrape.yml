@@ -1,0 +1,61 @@
+name: Scrape Rentals
+
+on:
+  schedule:
+    # Three times daily UTC (~06:15, 12:15, 18:15 PST)
+    - cron: "15 14,20,2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "scrape-rentals"
+  cancel-in-progress: true
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore scrape caches
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/detail_cache.json
+            data/email_cache.json
+          key: scraper-cache-${{ github.run_id }}
+          restore-keys: |
+            scraper-cache-
+
+      - name: Run rental scraper
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_MIN_SCORE: ${{ secrets.NTFY_MIN_SCORE }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_MAILBOX: ${{ secrets.GMAIL_MAILBOX }}
+        run: python run_daily.py --delay 1.5 --max-details 60
+
+      - name: Commit updated data artifacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add REPORT.md data/dashboard.json data/shortlist.json data/shortlist.md \
+            data/seen_listings.json data/run_history.jsonl data/plots/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh rental scrape data and report"
+            git pull --rebase origin main
+            git push
+          fi

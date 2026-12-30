@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0.0",
+  "profile_name": "seattle_slu_2027_move",
+  "description": "Reusable Seattle rental search contract targeting townhomes and small single-family homes near South Lake Union.",
+  "destination": {
+    "name": "South Lake Union",
+    "address": "South Lake Union, Seattle, WA 98109",
+    "lat": 47.626,
+    "lon": -122.336
+  },
+  "baseline": {
+    "name": "North Seattle Reference Baseline",
+    "target_move_window": "March / Spring 2027 (shoulder season)",
+    "approx_monthly_rent": 2833,
+    "approx_monthly_utilities": 331,
+    "approx_monthly_total": 3164,
+    "heating_notes": "Baseline includes oil heat; modern electric/heat-pump townhome lowers monthly utilities.",
+    "commute_to_slu_bike_min": 25,
+    "commute_to_slu_bus_min": 45,
+    "commute_to_slu_bike_miles": 4.4
+  },
+  "budget": {
+    "currency": "USD",
+    "target_total_monthly_min": 2800,
+    "target_total_monthly_max": 3500,
+    "stretch_total_monthly_max": 3800,
+    "max_increase_pct_over_baseline": [15, 20],
+    "hard_rent_min": 2000,
+    "hard_rent_max": 3800,
+    "estimated_utilities_if_excluded": 250,
+    "estimated_internet_monthly": 70,
+    "prefer_own_quantum_fiber": true,
+    "note_internet_included": true,
+    "avoid_hoa_fees": true,
+    "max_hoa_fee_monthly": 0
+  },
+  "property": {
+    "min_beds": 1,
+    "preferred_beds": 2,
+    "min_baths": 1.0,
+    "preferred_baths": 1.5,
+    "require_kitchen": true,
+    "has_car": false,
+    "prefer_second_bed_over_garage": true,
+    "allowed_types": [
+      "house",
+      "single_family",
+      "townhome",
+      "townhouse",
+      "duplex_detached",
+      "cottage",
+      "dadus_detached"
+    ],
+    "excluded_types": [
+      "condo",
+      "apartment",
+      "studio",
+      "room",
+      "shared",
+      "sublet",
+      "loft_in_building"
+    ],
+    "avoid_shared_walls": true,
+    "avoid_elevators": true,
+    "avoid_weird_hoa_rules": true
+  },
+  "features": {
+    "must_have_keywords": [],
+    "boost_keywords": [
+      {"pattern": "rooftop|roof deck|roof top|roof-top", "points": 25, "label": "rooftop_deck"},
+      {"pattern": "quantum fiber|fiber internet|centurylink fiber", "points": 10, "label": "fiber_internet"},
+      {"pattern": "detached|standalone|stand-alone|no shared wall|carriage house|backyard cottage|dadu", "points": 20, "label": "detached"},
+      {"pattern": "quiet street|dead-end|dead end|cul-de-sac|tucked away|triple pane|double pane|soundproof|acoustic|tree-lined|residential street", "points": 8, "label": "quiet_signal"},
+      {"pattern": "end unit|end-unit|corner unit", "points": 5, "label": "end_unit"},
+      {"pattern": "fenced|fence|gated|locked gate|parcel box|package locker|covered porch|secure entry", "points": 12, "label": "package_safety"},
+      {"pattern": "bike storage|e-bike|bike room|garage|shed", "points": 5, "label": "bike_storage"},
+      {"pattern": "washer|dryer|w/d|in-unit laundry", "points": 4, "label": "in_unit_laundry"},
+      {"pattern": "heat pump|mini split|mini-split|a/c|air conditioning", "points": 6, "label": "modern_hvac"},
+      {"pattern": "yard|patio|deck|balcony|terrace", "points": 5, "label": "outdoor_space"},
+      {"pattern": "internet included|wifi included|wi-fi included", "points": 3, "label": "internet_included"},
+      {"pattern": "utilities included|all utilities", "points": 6, "label": "utilities_included"},
+      {"pattern": "private landlord|owner managed|by owner", "points": 6, "label": "private_landlord"},
+      {"pattern": "fairview ave|yale ave|quiet street|built green|burke-gilman|westlake cycle", "points": 5, "label": "micro_location_or_build"},
+      {"pattern": "utility room|storage room|flex space|bonus room", "points": 3, "label": "utility_or_homelab_space"}
+    ],
+    "penalty_keywords": [
+      {"pattern": "\\bcondo\\b|\\bapartment\\b|\\bapt\\b|high-rise|mid-rise|building amenities|concierge", "points": -40, "label": "likely_apartment_or_condo"},
+      {"pattern": "\\belevator\\b|\\blobby\\b", "points": -25, "label": "elevator_or_lobby"},
+      {"pattern": "\\bhoa\\b|hoa fee|hoa rules|cc&r", "points": -15, "label": "hoa_mentions"},
+      {"pattern": "heating oil|oil furnace|oil tank", "points": -25, "label": "oil_heat"},
+      {"pattern": "shared wall|attached unit|party wall", "points": -12, "label": "shared_wall_mention"},
+      {"pattern": "i-5 noise|highway noise|freeway noise|next to i-5|above retail|above restaurant|above bar|mixed-use|loading dock|dumpster|nightlife|busy street|arterial", "points": -12, "label": "noise_risk_keyword"},
+      {"pattern": "\\balley\\b|trash pickup|commercial corridor", "points": -6, "label": "service_beep_risk"},
+      {"pattern": "street access only|no fence|high foot traffic", "points": -5, "label": "package_exposure"},
+      {"pattern": "room for rent|private room|roommate|shared bath", "points": -100, "label": "shared_housing"}
+    ],
+    "hard_exclude_neighborhoods": [
+      "northgate",
+      "magnolia",
+      "west seattle",
+      "alki",
+      "white center",
+      "burien",
+      "beacon hill",
+      "columbia city",
+      "rainier valley",
+      "rainier beach",
+      "georgetown",
+      "lake city",
+      "bitter lake",
+      "shoreline",
+      "ballard",
+      "crown hill",
+      "loyal heights",
+      "blue ridge",
+      "wedgwood",
+      "sand point",
+      "view ridge",
+      "madison park",
+      "madison valley",
+      "leschi",
+      "madrona",
+      "mt baker",
+      "mount baker",
+      "bellevue",
+      "kirkland",
+      "redmond",
+      "renton",
+      "kent",
+      "auburn",
+      "lynnwood",
+      "edmonds",
+      "bothell",
+      "kenmore",
+      "tukwila",
+      "seatac",
+      "tacoma",
+      "everett",
+      "des moines",
+      "wedgewood",
+      "greenwood",
+      "green lake",
+      "phinney",
+      "central district",
+      "puyallup",
+      "seahurst",
+      "galvin",
+      "rochester",
+      "port townsend",
+      "nordland",
+      "bremerton",
+      "olympia",
+      "issaquah",
+      "sammamish",
+      "mukilteo",
+      "marysville",
+      "federal way"
+    ],
+    "hard_exclude_keywords": [
+      "room for rent",
+      "roommate",
+      "private room in",
+      "shared bathroom",
+      "senior housing",
+      "55+ community",
+      "income restricted",
+      "mfte",
+      "student housing",
+      "short term only",
+      "vacation rental"
+    ]
+  },
+  "commute": {
+    "max_ebike_min": 20,
+    "max_bus_min": 32,
+    "fair_weather_bike_months": "Apr-Oct",
+    "winter_mode": "bus"
+  },
+  "neighborhoods": [
+    {
+      "id": "eastlake",
+      "name": "Eastlake (West of I-5)",
+      "tier": 1,
+      "preference_score": 16,
+      "gemini_commute_score": 80,
+      "zips": [98102],
+      "ebike_min": 8,
+      "ebike_miles": 1.2,
+      "bus_min": 10,
+      "bus_routes": ["70"],
+      "bus_transfers": 0,
+      "light_rail_access": false,
+      "bounds": {
+        "north": 47.6515,
+        "south": 47.6285,
+        "west": -122.3315,
+        "east": -122.3210
+      },
+      "redfin_id": null,
+      "notes": "Strictly between Lake Union shoreline and I-5 up to Univ Bridge; 8m bike / 10m Rt 70 / 22m walk. Prefer Fairview/Yale Ave E to minimize I-5 hum; thinner townhome stock."
+    },
+    {
+      "id": "westlake_qa_east",
+      "name": "Westlake / Queen Anne (East Slope)",
+      "tier": 1,
+      "preference_score": 18,
+      "gemini_commute_score": 88,
+      "zips": [98109],
+      "ebike_min": 7,
+      "ebike_miles": 1.2,
+      "bus_min": 10,
+      "bus_routes": ["8", "40", "62"],
+      "bus_transfers": 0,
+      "light_rail_access": false,
+      "bounds": {
+        "north": 47.6455,
+        "south": 47.6255,
+        "west": -122.3475,
+        "east": -122.3355
+      },
+      "redfin_id": null,
+      "notes": "Between Aurora/SR-99 and Lake Union; very flat Westlake cycletrack access to SLU; fewer SFHs than Fremont."
+    },
+    {
+      "id": "fremont",
+      "name": "Fremont (up to N 50th St)",
+      "tier": 1,
+      "preference_score": 20,
+      "gemini_commute_score": 90,
+      "zips": [98103],
+      "ebike_min": 12,
+      "ebike_miles": 2.0,
+      "bus_min": 18,
+      "bus_routes": ["40", "62"],
+      "bus_transfers": 0,
+      "light_rail_access": false,
+      "bounds": {
+        "north": 47.6652,
+        "south": 47.6490,
+        "west": -122.3655,
+        "east": -122.3405
+      },
+      "redfin_id": 1042,
+      "notes": "Box extended up to N 50th St (sweet spot south of 40th). Flat protected Westlake Cycletrack; 2-3x Eastlake townhome inventory; walkable PCC/UPS/Gas Works."
+    },
+    {
+      "id": "volunteer_park",
+      "name": "Volunteer Park (Capitol Hill North)",
+      "tier": 2,
+      "preference_score": 14,
+      "gemini_commute_score": 78,
+      "zips": [98102, 98112],
+      "ebike_min": 14,
+      "ebike_miles": 1.5,
+      "bus_min": 22,
+      "bus_routes": ["49", "8"],
+      "bus_transfers": 0,
+      "light_rail_access": true,
+      "bounds": {
+        "north": 47.6400,
+        "south": 47.6245,
+        "west": -122.3220,
+        "east": -122.3050
+      },
+      "redfin_id": null,
+      "notes": "Best airport rail access (Capitol Hill 1 Line); steep return climb offset by e-bike."
+    },
+    {
+      "id": "wallingford",
+      "name": "Wallingford (South of 40th)",
+      "tier": 2,
+      "preference_score": 11,
+      "gemini_commute_score": 83,
+      "zips": [98103],
+      "ebike_min": 15,
+      "ebike_miles": 3.0,
+      "bus_min": 20,
+      "bus_routes": ["62"],
+      "bus_transfers": 0,
+      "light_rail_access": true,
+      "bounds": {
+        "north": 47.6660,
+        "south": 47.6475,
+        "west": -122.3450,
+        "east": -122.3230
+      },
+      "redfin_id": null,
+      "notes": "Less preferred than Fremont/Eastlake, though solid Burke-Gilman bike commute, Gas Works/Green Lake, and U-District rail access."
+    },
+    {
+      "id": "queen_anne_proper",
+      "name": "Queen Anne Proper (Lower / Upper)",
+      "tier": 3,
+      "preference_score": 2,
+      "gemini_commute_score": 66,
+      "zips": [98109, 98119],
+      "ebike_min": 16,
+      "ebike_miles": 1.8,
+      "bus_min": 25,
+      "bus_routes": ["3", "4", "13"],
+      "bus_transfers": 0,
+      "light_rail_access": false,
+      "bounds": {
+        "north": 47.6485,
+        "south": 47.6250,
+        "west": -122.3710,
+        "east": -122.3465
+      },
+      "redfin_id": null,
+      "notes": "Lower preference than Eastlake/Westlake/Fremont; hillier upper Queen Anne (worst-case 66/100)."
+    }
+  ],
+  "sources": {
+    "craigslist": {
+      "enabled": true,
+      "base_url": "https://seattle.craigslist.org/search/see/apa",
+      "housing_types": ["2", "3", "6", "9"],
+      "housing_type_labels": {"2": "cottage/cabin", "3": "duplex", "6": "house", "9": "townhouse"},
+      "notes": "Direct scraper target; includes cottage/cabin (2), duplex (3), house (6), and townhouse (9) to avoid missing detached DADUs/carriage houses."
+    },
+    "zillow": {
+      "enabled": true,
+      "mode": "url_and_email_digest",
+      "notes": "Use generated saved-search URLs for Zillow email alerts into home-scraper IMAP pipeline to avoid anti-bot gates."
+    },
+    "redfin": {
+      "enabled": true,
+      "mode": "url_and_email_digest",
+      "notes": "Use generated saved-search URLs for Redfin email alerts into home-scraper IMAP pipeline to avoid anti-bot gates."
+    },
+    "rent_com": {
+      "enabled": true,
+      "mode": "url_only",
+      "notes": "Generate parameterized search URLs for manual check or email alert setup."
+    },
+    "hotpads": {
+      "enabled": true,
+      "mode": "url_only",
+      "notes": "Strong map-based rental inventory for private landlords (owned by Zillow group)."
+    },
+    "trulia": {
+      "enabled": true,
+      "mode": "url_only",
+      "notes": "Good secondary cross-check for townhomes/SFHs."
+    },
+    "apartments_com": {
+      "enabled": false,
+      "mode": "url_only",
+      "notes": "Mostly large apartments/condos; disabled by default unless searching townhome rentals."
+    }
+  }
+}

@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+credentials.py
+
+# Python and test artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+# OS and scratch files
+.DS_Store
+._*
+*.log
+scratch/
+
+# Local profiles and raw caches
+2027/
+*/transcripts/
+*/tracker*.md
+*/baseline_notes.md
+*/personal_spend*.json
+data/craigslist_raw*.json
+data/detail_cache*.json
+data/email_cache*.json
+data/all_scored*.json
+data/imports/
+data/plots/historical_spend.svg

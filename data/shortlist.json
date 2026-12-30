@@ -1,0 +1,3554 @@
+[
+  {
+    "source": "craigslist",
+    "url": "https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y",
+    "title": "Sweet house along the canal in Fremont",
+    "price": 3275,
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 620,
+    "location": "Fremont",
+    "property_type": "house",
+    "description": "Recently remodeled, sun drenched house in a great location, just 6 blocks west of Fremont\u2019s \u2018Center of the Universe,\u2019 and 80 feet to the Burke Gilman Trail, right on the canal! Easy, walkable access to all that Fremont has to offer. 90 feet to the 40 bus stop, and 1/3 mile to PCC, Tableau, Google-Fremont, and Google/Microsoft bus shuttle stops. 620 sq/ft studio/house with 9' ceilings, 280' of accessible/usable attic space (sheet rocked), 100 sq/ft detached storage shed, a sweet180 sq/ft southeast deck facing the canal, an additional (all-adjoining) 600+ sq/ft of additional outdoor hardscape/landscape (lots of yard space for human, canine and/or feline entertainment and cavorting!). Dog/cat friendly! New air conditioning(!), new kitchen appliances, new marble kitchen countertops, new bathroom/shower/shower-enclosure, new paint inside and out\u2026. First month\u2019s, last month\u2019s, and security deposit due upon occupancy. One year minimum term. Utilities not included in baseline rent.",
+    "query_label": "seattle_all",
+    "images": [
+      "https://images.craigslist.org/00D0D_gnxjEmnW30R_0CI0t2_600x450.jpg",
+      "https://images.craigslist.org/00O0O_a3akHUnNCNe_0zn0qx_600x450.jpg",
+      "https://images.craigslist.org/00b0b_jMxXN7VwGAr_0iH0t2_600x450.jpg",
+      "https://images.craigslist.org/00R0R_hwaQQgGAPC7_0zn0qx_600x450.jpg",
+      "https://images.craigslist.org/00808_fx3juKmxWj2_0CI0t2_600x450.jpg",
+      "https://images.craigslist.org/01111_lsND65wsF27_0CI0t2_600x450.jpg",
+      "https://images.craigslist.org/00c0c_1AR8lQgvsiD_0CI0t2_600x450.jpg",
+      "https://images.craigslist.org/00u0u_j9ge9tM8Nut_0CI0t2_600x450.jpg",
+      "https://images.craigslist.org/01414_3OxyLn1P2An_0CI0t2_600x450.jpg",
+      "https://images.craigslist.org/00a0a_lwEWovOwwOl_0CI0t2_600x450.jpg",
+      "https://images.craigslist.org/00707_7RWXGxn9BrJ_0t20CI_600x450.jpg",
+      "https://images.craigslist.org/00f0f_jijRdcBvGJD_0t20CI_600x450.jpg"
+    ],
+    "lat": 47.652193,
+    "lon": -122.357346,
+    "address": "3509 1st ave nw",
+    "zip": "98119",
+    "attributes": [
+      "1BR / 1Ba",
+      "620ft 2",
+      "rent period: monthly",
+      "rent period:",
+      "monthly",
+      "cats are OK - purrr",
+      "house",
+      "dogs are OK - wooof",
+      "w/d in unit",
+      "street parking",
+      "no smoking",
+      "air conditioning"
+    ],
+    "posted_at": "2026-12-29T10:59:01-0800",
+    "score": 72,
+    "triage_tier": "A",
+    "subscores": {
+      "quiet": {
+        "score": 25,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Detached / no shared walls (+8)",
+          "743m from SR-99 (+2)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 14,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,525 in +15-20% stretch band (+14)"
+        ]
+      },
+      "outdoor": {
+        "score": 6,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Yard, patio, or deck (+6)"
+        ]
+      },
+      "space": {
+        "score": 3,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "1 bed minimum (+2)",
+          "1 bath (+1)"
+        ]
+      },
+      "practical": {
+        "score": 4,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Heat pump or A/C (+2)",
+          "In-unit laundry (+1)",
+          "Bike storage or garage (+1)"
+        ]
+      }
+    },
+    "noise_risk": "low",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 743,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3525,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.06,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=3509+1st+ave+nw%2C+Seattle%2C+WA+98119",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3509+1st+ave+nw%2C+Seattle%2C+WA+98119&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3509+1st+ave+nw%2C+Seattle%2C+WA+98119&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.652193,-122.357346"
+    },
+    "breakdown": [
+      "Detached / no shared walls (+8)",
+      "743m from SR-99 (+2)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,525 in +15-20% stretch band (+14)",
+      "Yard, patio, or deck (+6)",
+      "1 bed minimum (+2)",
+      "1 bath (+1)",
+      "Heat pump or A/C (+2)",
+      "In-unit laundry (+1)",
+      "Bike storage or garage (+1)"
+    ]
+  },
+  {
+    "source": "craigslist",
+    "url": "https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM",
+    "title": "Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck",
+    "price": 3495,
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1509,
+    "location": "Eastlake",
+    "property_type": "house",
+    "description": "To schedule a tour We now book our tour appointments online! Book your appointment today or anytime 24/7: https://app.tenantturner.com/qualify/select-time/255-e-louisa-st?p=Company Brand-New Construction! Bright, Modern Corner Home with Rooftop Deck & City Views! Property Description Be the first to call this beautiful new construction home yours! This thoughtfully designed multi-level corner unit offers a bright, inviting atmosphere with plenty of windows, contemporary finishes, solid surface flooring throughout, and a functional, open layout. Featuring two bedrooms plus a private top-floor primary suite with a spacious walk-in closet, the home offers comfortable and versatile living spaces. The expanded great room flows seamlessly into a modern, open-concept kitchen with stainless steel appliances, ideal for everyday living and entertaining. Enjoy year-round comfort with mini-split heating and cooling, plus a rooftop deck showcasing sweeping city views. Conveniently located near UW, Downtown Seattle's tech hub, and major freeways, this home offers the perfect combination of modern style, comfort, and urban convenience. Neighboring units 257 and 259 offer the same layout and square footage and are also available for rent. Details Availability date: 11/11/26 Leasing Terms: 1st, 1 month\u2019s rent deposit. Lease Duration: 12-18 months. No smoking. Dogs only: 2 pet maximum, 40lb weight limit; subject to approval/restrictions/add\u2019l deposit. No co-signers. Renters insurance is required. Verified income ratio: 3:1. Minimum credit score: 680+. Landlord will not accept a comprehensive reusable screening report by a consumer reporting agency. Application fee: $50 Amenities Parking type: Carport Appliances: W/D, Stv, Micro, Dishwasher Heating/cooling: Heat: Forced Air, Fuel: Electric Views: City Additional features: Hardwood Floors, Non-Smoking Property Offered by: Windermere Property Management/JMW Equal Housing Opportunity",
+    "query_label": "seattle_all",
+    "images": [
+      "https://photos.zillowstatic.com/fp/d0278c0f4485238eacfb6ad9ff37171e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3e70556d3611dabb87c48a017565c061-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/845faaf9c2204410d09dffde77069ee1-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/22950cb059dd160fbec696bc5329692b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ffa7ee203e8f671d73314895e7b6a58a-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c5b166e5354b61fb43bd065d4dd9b92d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/58ba2e2126bfe56450adcce178d57c93-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/450dc29a82077a53c702132277b3d661-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/849249a0a5be4f8918e30d6f9fae5779-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/abb8b4b5078ed431f42e2405a11bd6f4-p_e.jpg"
+    ],
+    "lat": 47.64212,
+    "lon": -122.324629,
+    "address": "255 E Louisa St",
+    "zip": "98102",
+    "attributes": [
+      "3BR / 2.5Ba",
+      "1509ft 2",
+      "application fee details: $50 per person 18+ years",
+      "application fee details:",
+      "$50 per person 18+ years",
+      "rent period: monthly",
+      "rent period:",
+      "monthly",
+      "house",
+      "dogs are OK - wooof",
+      "w/d in unit",
+      "street parking",
+      "no smoking"
+    ],
+    "posted_at": "2026-12-29T09:09:14-0800",
+    "also_on": [
+      "zillow"
+    ],
+    "score": 67,
+    "triage_tier": "B",
+    "subscores": {
+      "quiet": {
+        "score": 12,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "189m from I-5 (-9)",
+          "Close to Eastlake Ave 82m (-2)",
+          "Modern or sound-insulated build (+3)"
+        ]
+      },
+      "commute": {
+        "score": 17,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Eastlake (West of I-5) tier 1 (+11)",
+          "8m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 10,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,745 in +15-20% stretch band (+10)"
+        ]
+      },
+      "outdoor": {
+        "score": 15,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Rooftop deck or patio (+13)",
+          "Yard, patio, or deck (+2)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "3 beds (2+ preferred, +5)",
+          "2.5 baths (1.5+ preferred, +3)",
+          "1,509 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 3,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Heat pump or A/C (+2)",
+          "In-unit laundry (+1)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 189,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3745,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Eastlake (West of I-5)",
+    "neighborhood_id": "eastlake",
+    "neighborhood_tier": 1,
+    "ebike_min": 8,
+    "bus_min": 10,
+    "bus_routes": [
+      "70"
+    ],
+    "distance_miles": 1.23,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=255+E+Louisa+St%2C+Seattle%2C+WA+98102",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=255+E+Louisa+St%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=255+E+Louisa+St%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.64212,-122.324629"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "189m from I-5 (-9)",
+      "Close to Eastlake Ave 82m (-2)",
+      "Modern or sound-insulated build (+3)",
+      "Eastlake (West of I-5) tier 1 (+11)",
+      "8m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$3,745 in +15-20% stretch band (+10)",
+      "Rooftop deck or patio (+13)",
+      "Yard, patio, or deck (+2)",
+      "3 beds (2+ preferred, +5)",
+      "2.5 baths (1.5+ preferred, +3)",
+      "1,509 sqft (+2)",
+      "Heat pump or A/C (+2)",
+      "In-unit laundry (+1)"
+    ]
+  },
+  {
+    "source": "redfin",
+    "url": "https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079",
+    "title": "655 Crockett St",
+    "price": 2250,
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 524,
+    "address": "655 Crockett St",
+    "zip": "98109",
+    "location": "Seattle 98109",
+    "lat": 47.6365267,
+    "lon": -122.3434475,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Property Details: * \ud83d\udecf\ufe0f 1 bedroom * \ud83d\udec1 1 bathroom * \ud83d\udcd0 524 sq. ft. * \ud83c\udf07 Rooftop views * \ud83d\udcb0 Rent: $2,300/month \ud83d\udccd Conveniently located near Seattle restaurants, shopping, entertainment, and... $2,250 /mo 1 bed 1 bath 524 sq ft 655 Crockett St | 655 Crockett St, Seattle, WA 98109 Cats welcome \u2022 Laundry in unit \u2022 Parking (206) 883-7448 Send message",
+    "images": [
+      "https://ssl.cdn-redfin.com/photo/rent/0466498d-4ce8-46d0-a348-f27655865a81/islphoto/genIsl.0_2.webp"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_redfin",
+    "score": 66,
+    "triage_tier": "B",
+    "subscores": {
+      "quiet": {
+        "score": 11,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "158m from SR-99 (-9)"
+        ]
+      },
+      "commute": {
+        "score": 19,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+          "7m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 20,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$2,500 below target band (+20)"
+        ]
+      },
+      "outdoor": {
+        "score": 13,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Rooftop deck or patio (+13)"
+        ]
+      },
+      "space": {
+        "score": 3,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "1 bed minimum (+2)",
+          "1 bath (+1)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 158,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 2500,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "neighborhood_id": "westlake_qa_east",
+    "neighborhood_tier": 1,
+    "ebike_min": 7,
+    "bus_min": 10,
+    "bus_routes": [
+      "8",
+      "40",
+      "62"
+    ],
+    "distance_miles": 0.81,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=655+Crockett+St%2C+Seattle%2C+WA+98109",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=655+Crockett+St%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=655+Crockett+St%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6365267,-122.3434475"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "158m from SR-99 (-9)",
+      "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+      "7m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$2,500 below target band (+20)",
+      "Rooftop deck or patio (+13)",
+      "1 bed minimum (+2)",
+      "1 bath (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/",
+    "title": "315 NW 47th St",
+    "price": 3750,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1360,
+    "address": "315 NW 47th St",
+    "zip": "98107",
+    "location": "Seattle 98107",
+    "lat": 47.662704,
+    "lon": -122.36148,
+    "property_type": "house",
+    "description": "315 NW 47th St, Seattle, WA 98107 | House for rent | House for rent 2026-12-22 00:00:00",
+    "images": [
+      "https://photos.zillowstatic.com/fp/3facefa30e0b4938120b9cd10c38efb1-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6c80c4d94795bc448284b74db306e1c4-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/42b99c0c81c8201d7ca877e641fb6043-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/374b9b68114f0a6badf11257284892fc-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4d7294350d97a2fce814a490efcf0bd8-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/018e4bee353ed1b19a04e98403b2f825-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/90005adced34f10bd874d9ef9da8f263-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/9bfc5245457866a971cf3d40bd8d31c7-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/f7e8e3c9cba929bbf35511dcebe6bb21-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/cf10976874d3394ea27bc79c23b2f02a-p_e.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "score": 65,
+    "triage_tier": "B",
+    "subscores": {
+      "quiet": {
+        "score": 22,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "1048m from SR-99 (+2)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 4,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$4,000 above stretch cap (4)"
+        ]
+      },
+      "outdoor": {
+        "score": 5,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Summary-only card (neutral +5; open listing to check rooftop)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,360 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 4,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+        ]
+      }
+    },
+    "noise_risk": "low",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 1048,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 4000,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.8,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=315+NW+47th+St%2C+Seattle%2C+WA+98107",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=315+NW+47th+St%2C+Seattle%2C+WA+98107&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=315+NW+47th+St%2C+Seattle%2C+WA+98107&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.662704,-122.36148"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "1048m from SR-99 (+2)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$4,000 above stretch cap (4)",
+      "Summary-only card (neutral +5; open listing to check rooftop)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,360 sqft (+2)",
+      "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+    ]
+  },
+  {
+    "source": "craigslist",
+    "url": "https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N",
+    "title": "New Construction | Contemporary Townhome in Eastlake",
+    "price": 2995,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1140,
+    "location": "Eastlake",
+    "property_type": "townhome",
+    "description": "To schedule a tour We now book our tour appointments online! Book your appointment today or anytime 24/7: https://app.tenantturner.com/qualify/select-time/2378-franklin-ave-east?p=Company New Construction | Contemporary Townhome in Eastlake Property Description Experience modern urban living in the heart of Seattle\u2019s Eastlake neighborhood! This newly constructed corner townhome offers 1,140 square feet of thoughtfully designed living space, featuring two bedrooms, 1.75 bathrooms, contemporary finishes, an open-concept living area, and a stylish kitchen with stainless steel appliances. Enjoy abundant natural light, an in-unit washer and dryer, and a Juliet balcony providing views of Lake Union PLUS a rooftop deck! With a Walk Score of approximately 82, enjoy easy access to Lake Union, neighborhood coffee shops, local restaurants, parks, and public transportation. Conveniently located near South Lake Union, downtown Seattle, Capitol Hill, the University of Washington, and I-5. One assigned parking space is available for an additional $300 per month, subject to availability. A perfect combination of contemporary design, comfortable living, and urban convenience. Details Availability date: 12/20/2026 Leasing Terms: Terms: 1st, last, 1 mth rent deposit. 15 mth lease. No smoking. 2 max - under 40 pounds.No co-signers. Renters insurance is required. Minimum credit score: +. Verified income ratio: 3:1. Landlord will not accept a comprehensive reusable screening report by a consumer reporting agency. Application fee: $50 Amenities Parking type: Street Parking Appliances: W/D, Stv, Micro, Dishwasher Heating/cooling: Heat: Forced Air, Fuel: Electric Views: n/a Additional features: Hardwood Floors, Non-Smoking Property Offered by: Windermere Property Management/JMW Equal Housing Opportunity",
+    "query_label": "seattle_all",
+    "images": [
+      "https://images.craigslist.org/00A0A_lVwGzNyuevn_0nm0hw_600x450.jpg",
+      "https://images.craigslist.org/00q0q_ilHtVaq5ouW_0nm0hw_600x450.jpg",
+      "https://images.craigslist.org/01616_ctFax395l5E_0nm0hw_600x450.jpg",
+      "https://images.craigslist.org/00N0N_1DTcIhSEjGa_0nm0hw_600x450.jpg",
+      "https://images.craigslist.org/01212_lLZVtXJssQR_0nm0hw_600x450.jpg",
+      "https://images.craigslist.org/00Q0Q_brCxTwFZe8F_0x20oM_600x450.jpg",
+      "https://images.craigslist.org/00d0d_5O6WLss3URQ_0wQ0oC_600x450.jpg",
+      "https://images.craigslist.org/00w0w_5DS9yWbqFov_0lM0t2_600x450.jpg",
+      "https://images.craigslist.org/00L0L_35IkpkxMe6x_0x20oM_600x450.jpg",
+      "https://images.craigslist.org/00A0A_gTuzMcnq7rZ_0nm0hw_600x450.jpg",
+      "https://images.craigslist.org/01717_bbXoERfdUQP_0nm0hw_600x450.jpg",
+      "https://images.craigslist.org/00d0d_kW9EQ5P3kje_0hw0nm_600x450.jpg"
+    ],
+    "lat": 47.640703,
+    "lon": -122.324675,
+    "address": "2378 Franklin Ave E",
+    "zip": "98102",
+    "attributes": [
+      "2BR / 2Ba",
+      "1140ft 2",
+      "available now",
+      "application fee details: $50 per person 18+ years",
+      "application fee details:",
+      "$50 per person 18+ years",
+      "rent period: monthly",
+      "rent period:",
+      "monthly",
+      "townhouse",
+      "dogs are OK - wooof",
+      "w/d in unit",
+      "street parking",
+      "no smoking"
+    ],
+    "posted_at": "2026-12-18T14:21:40-0800",
+    "also_on": [
+      "zillow",
+      "trulia",
+      "hotpads"
+    ],
+    "score": 65,
+    "triage_tier": "B",
+    "subscores": {
+      "quiet": {
+        "score": 5,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "195m from I-5 (-9)",
+          "Close to Eastlake Ave 85m (-2)",
+          "Modern or sound-insulated build (+3)"
+        ]
+      },
+      "commute": {
+        "score": 17,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Eastlake (West of I-5) tier 1 (+11)",
+          "8m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 17,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,245 inside target band (+17)"
+        ]
+      },
+      "outdoor": {
+        "score": 15,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Rooftop deck or patio (+13)",
+          "Yard, patio, or deck (+2)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,140 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 1,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "In-unit laundry (+1)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 195,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3245,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Eastlake (West of I-5)",
+    "neighborhood_id": "eastlake",
+    "neighborhood_tier": 1,
+    "ebike_min": 8,
+    "bus_min": 10,
+    "bus_routes": [
+      "70"
+    ],
+    "distance_miles": 1.14,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=2378+Franklin+Ave+E%2C+Seattle%2C+WA+98102",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2378+Franklin+Ave+E%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2378+Franklin+Ave+E%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.640703,-122.324675"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "195m from I-5 (-9)",
+      "Close to Eastlake Ave 85m (-2)",
+      "Modern or sound-insulated build (+3)",
+      "Eastlake (West of I-5) tier 1 (+11)",
+      "8m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$3,245 inside target band (+17)",
+      "Rooftop deck or patio (+13)",
+      "Yard, patio, or deck (+2)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,140 sqft (+2)",
+      "In-unit laundry (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/",
+    "title": "1806 E Prospect St",
+    "price": 3495,
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 1200,
+    "address": "1806 E Prospect St",
+    "zip": "98112",
+    "location": "Seattle 98112",
+    "lat": 47.62888,
+    "lon": -122.30823,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals 3 bedrooms, 1 bathroom, large living room/parlor and dining room, 1200 sq. ft. Washer and dryer, unfinished basement, off-street driveway parking, large back yard, gas heat. 1 cat negotiable, No... $3,495/mo 3 beds 1 bath \u2014 sq ft 1806 E Prospect St | 1806 E Prospect St, Seattle, WA 98112 Cats welcome \u2022 Laundry in unit \u2022 Parking (425) 771-5756 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/e10d25b83a45c6d1542c13d007f2bb2d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7b9ec4746b7b0372664f316794a09ee8-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4d35f8a82c70a73a1517214d18ddb079-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/377abb349c16323986408f92304952ea-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/387f85d00ed6e93936c245d231a2ceb2-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/10933f9a05232f128aa916ad91447e40-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b186b600bc2889e59d7ab073857b794f-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/552e52b47ebb5ec891eb385bd0dcebd6-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e4bcd632d26ab991dbc80f0be869d05b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/637855e5baed07ba1f91ba8cb2f40ab3-p_e.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin"
+    ],
+    "score": 63,
+    "triage_tier": "B",
+    "subscores": {
+      "quiet": {
+        "score": 22,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "1158m from I-5 (+2)"
+        ]
+      },
+      "commute": {
+        "score": 15,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Volunteer Park (Capitol Hill North) tier 2 (+10)",
+          "14m bike to SLU (+2)",
+          "22m bus to SLU (+2)",
+          "Light rail nearby (+1)"
+        ]
+      },
+      "budget": {
+        "score": 10,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,745 in +15-20% stretch band (+10)"
+        ]
+      },
+      "outdoor": {
+        "score": 6,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Yard, patio, or deck (+6)"
+        ]
+      },
+      "space": {
+        "score": 8,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "3 beds (2+ preferred, +5)",
+          "1 bath (+1)",
+          "1,200 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 2,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "In-unit laundry (+1)",
+          "Bike storage or garage (+1)"
+        ]
+      }
+    },
+    "noise_risk": "low",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 1158,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3745,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Volunteer Park (Capitol Hill North)",
+    "neighborhood_id": "volunteer_park",
+    "neighborhood_tier": 2,
+    "ebike_min": 14,
+    "bus_min": 22,
+    "bus_routes": [
+      "49",
+      "8"
+    ],
+    "distance_miles": 1.31,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=1806+E+Prospect+St%2C+Seattle%2C+WA+98112",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1806+E+Prospect+St%2C+Seattle%2C+WA+98112&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1806+E+Prospect+St%2C+Seattle%2C+WA+98112&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.62888,-122.30823"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "1158m from I-5 (+2)",
+      "Volunteer Park (Capitol Hill North) tier 2 (+10)",
+      "14m bike to SLU (+2)",
+      "22m bus to SLU (+2)",
+      "Light rail nearby (+1)",
+      "$3,745 in +15-20% stretch band (+10)",
+      "Yard, patio, or deck (+6)",
+      "3 beds (2+ preferred, +5)",
+      "1 bath (+1)",
+      "1,200 sqft (+2)",
+      "In-unit laundry (+1)",
+      "Bike storage or garage (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/",
+    "title": "1918A N 46th St #1",
+    "price": 3300,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1210,
+    "address": "1918A N 46th St #1",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.66213,
+    "lon": -122.35472,
+    "property_type": "townhome",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals SCHEDULE A SHOWING ONLINE AT: showmojo.com/lrt/01055d70b4 ---- Located in the heart of Wallingford, this darling corner unit offers an efficient contemporary layout, incredible light throughout the... $3,300/mo 2 beds 2 baths 1,210 sq ft 1918A N 46th St | 1918A N 46th St, Seattle, WA 98103 Available 02/01 \u2022 Laundry in unit \u2022 Parking (425) 386-5882 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/9a9dd5f236f54fcb677d6779534794bf-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ff56f504d0352b254529a17b50373fbe-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c92e96a16ee7e730bf9cb4d06e21ac29-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/25f4d9096a7fbed8197a00da014833df-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/1c7ac7b54ccd485f4b9ab2da048398ae-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e5d27bee392148bdd31a4559db730f37-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e072ef1ca66d0f42ce06b7edd8103bd1-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c75ec0c185068121fc9edf988eade849-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c240f89dbc7762edae2f473cc5e9e618-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/2609288da76b829022561872b72a4910-p_e.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/9a9dd5f236f54fcb677d6779534794bf-full.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/ff56f504d0352b254529a17b50373fbe-full.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin",
+      "trulia",
+      "hotpads"
+    ],
+    "score": 63,
+    "triage_tier": "B",
+    "subscores": {
+      "quiet": {
+        "score": 20,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Corner or end unit (+5)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 13,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,550 in +15-20% stretch band (+13)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,210 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "low",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 542,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3550,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.64,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=1918A+N+46th+St+%231%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1918A+N+46th+St+%231%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1918A+N+46th+St+%231%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.66213,-122.35472"
+    },
+    "breakdown": [
+      "Corner or end unit (+5)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,550 in +15-20% stretch band (+13)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,210 sqft (+2)"
+    ]
+  },
+  {
+    "source": "redfin",
+    "url": "https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723",
+    "title": "710 N 41st St",
+    "price": 2450,
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 800,
+    "address": "710 N 41st St",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.6568423,
+    "lon": -122.3494362,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Charming 2BR, 1 BA apartment in a 11 units complex Bright living room, south facing view of the park, wood flooring in living area, carpet in bedrooms One parking on the back parking lot, on-site... $2,450/mo 2 beds 1 bath 800 sq ft 710 N 41st St | 710 N 41st St, Seattle, WA 98103 Laundry facility \u2022 Parking \u2022 Walker's paradise Send message",
+    "images": [],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_redfin",
+    "score": 58,
+    "triage_tier": "B",
+    "subscores": {
+      "quiet": {
+        "score": 11,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "149m from SR-99 (-9)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 20,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$2,700 below target band (+20)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 7,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "1 bath (+1)",
+          "800 sqft (+1)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 149,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 2700,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.22,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=710+N+41st+St%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=710+N+41st+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=710+N+41st+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6568423,-122.3494362"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "149m from SR-99 (-9)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$2,700 below target band (+20)",
+      "2 beds (2+ preferred, +5)",
+      "1 bath (+1)",
+      "800 sqft (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/",
+    "title": "126 E Edgar St",
+    "price": 2495,
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 990,
+    "address": "126 E Edgar St",
+    "zip": "98102",
+    "location": "Seattle 98102",
+    "lat": 47.644802,
+    "lon": -122.326614,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals $ 1,500 rent concession with an approved application. Welcome home to this one of a kind home in the heart of the desirable Eastlake neighborhood. Be prepared to be delighted at the charm of this... $2,495 /mo 1 bed 1 bath 990 sq ft Lake Union Artist Loft | 126 E Edgar St, Seattle, WA 98102 Pets welcome \u2022 Laundry in unit \u2022 Dishwasher (425) 900-6278 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/6d260c1c0d62f93a1776d33137708594-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/f08de20fc173f1eb726e09972b18e194-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/5c14c2d79eb57866b324501e89ff1799-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/312d832270873c7b8497d0c6454e24cd-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3cd5bdcd245faad0a28c65a79134f442-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a4fde46da13d4ce2aaac25e27d58c0c9-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/610d8bc8f0d805e2b9877c66dc0e24ea-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3658bf334578fe81a3cbab29ca2f8218-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d5e021281a7a9a14c8833aee7e83f6dd-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ac1b365fde473749f899885b7f8a7379-p_e.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/6d260c1c0d62f93a1776d33137708594-full.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/f08de20fc173f1eb726e09972b18e194-full.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin",
+      "trulia"
+    ],
+    "score": 56,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 14,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "332m from I-5 (-4)",
+          "Close to Eastlake Ave 78m (-2)"
+        ]
+      },
+      "commute": {
+        "score": 17,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Eastlake (West of I-5) tier 1 (+11)",
+          "8m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 20,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$2,745 below target band (+20)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 4,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "1 bed minimum (+2)",
+          "1 bath (+1)",
+          "990 sqft (+1)"
+        ]
+      },
+      "practical": {
+        "score": 1,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "In-unit laundry (+1)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 332,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 2745,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Eastlake (West of I-5)",
+    "neighborhood_id": "eastlake",
+    "neighborhood_tier": 1,
+    "ebike_min": 8,
+    "bus_min": 10,
+    "bus_routes": [
+      "70"
+    ],
+    "distance_miles": 1.37,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=126+E+Edgar+St%2C+Seattle%2C+WA+98102",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=126+E+Edgar+St%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=126+E+Edgar+St%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.644802,-122.326614"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "332m from I-5 (-4)",
+      "Close to Eastlake Ave 78m (-2)",
+      "Eastlake (West of I-5) tier 1 (+11)",
+      "8m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$2,745 below target band (+20)",
+      "1 bed minimum (+2)",
+      "1 bath (+1)",
+      "990 sqft (+1)",
+      "In-unit laundry (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/",
+    "title": "4848 Green Lake Way N #4848",
+    "price": 3050,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1550,
+    "address": "4848 Green Lake Way N #4848",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.66407,
+    "lon": -122.34166,
+    "property_type": "townhome",
+    "description": "This townhouse is located at 4848 Green Lake Way N #4848, Seattle, WA. 4848 Green Lake Way N #4848 is in Seattle, WA and in ZIP code 98103. This property has 2 bedrooms, 2 bathrooms and approximately 1,550 sqft of floor space. | PET FRIENDLY",
+    "images": [
+      "https://photos.zillowstatic.com/fp/d3d6a779f7489f9f96d234b09853e245-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/059d2910013b5d98f28f15d2b3e36ef7-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/437a323f3d02b3211a991a6d5d87f892-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/dafede7b67b7b69f373148990eb200d5-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/00d3c1b653063cfdb98abca980d6b649-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4de3ecdcf9e03dea91e926dc3b53caa1-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/2503becd23853ba053a95f229ae13a50-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/2b55aafa9640777b603f4245c192a6b4-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/94dd4b806080f51cd0ff87f0e9a4d74f-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/71f34acf10a5c415e0ab1c5256beb5e6-p_e.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/d3d6a779f7489f9f96d234b09853e245-full.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/059d2910013b5d98f28f15d2b3e36ef7-full.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "trulia",
+      "hotpads"
+    ],
+    "score": 55,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 8,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "On/near Stone Way N 40m (-5)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 17,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,300 inside target band (+17)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,550 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 436,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3300,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.64,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=4848+Green+Lake+Way+N+%234848%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4848+Green+Lake+Way+N+%234848%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4848+Green+Lake+Way+N+%234848%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.66407,-122.34166"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "On/near Stone Way N 40m (-5)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,300 inside target band (+17)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,550 sqft (+2)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/",
+    "title": "214 W Lee St",
+    "price": 3100,
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 1000,
+    "address": "214 W Lee St",
+    "zip": "98119",
+    "location": "Seattle 98119",
+    "lat": 47.631546,
+    "lon": -122.35992,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Rare opportunity to rent a charming standalone 1-bedroom home at the top of Queen Anne Hill! Featuring original fir hardwood floors, a secluded backyard, detached garage, and additional off-street... $3,100/mo 1 bed 1 bath 1,000 sq ft 214 W Lee St | 214 W Lee St, Seattle, WA 98119 Laundry in unit \u2022 Parking \u2022 Dishwasher (206) 395-6427 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/463416b85616d43e92ff74c01e183253-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/49a2445318c6c2542c06bf50e7e00bf2-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/04fb2af168a57666e6b37871f62c352e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e6771fda3a49af2c35ad00fc94e5e1a8-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/f7cbc368c300119958a388bc2bea2f34-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b1e85d64b0e5394d3685a9437db96f23-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ee056497fd67caeb5c4e9b125e92af3b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b378982bc4f6b34039b4be570f0c9239-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/0a67e26e497ed5cfbd27cc8151f6f4b6-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/eaf92d867df8629601534804b4ede887-p_e.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/463416b85616d43e92ff74c01e183253-full.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/49a2445318c6c2542c06bf50e7e00bf2-full.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin",
+      "trulia",
+      "hotpads"
+    ],
+    "score": 54,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 25,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Detached / no shared walls (+8)",
+          "1141m from SR-99 (+2)"
+        ]
+      },
+      "commute": {
+        "score": 5,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+          "16m bike to SLU (+2)",
+          "25m bus to SLU (+2)"
+        ]
+      },
+      "budget": {
+        "score": 17,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,350 inside target band (+17)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 5,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "1 bed minimum (+2)",
+          "1 bath (+1)",
+          "1,000 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 2,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "In-unit laundry (+1)",
+          "Bike storage or garage (+1)"
+        ]
+      }
+    },
+    "noise_risk": "low",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 1141,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3350,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "neighborhood_id": "queen_anne_proper",
+    "neighborhood_tier": 3,
+    "ebike_min": 16,
+    "bus_min": 25,
+    "bus_routes": [
+      "3",
+      "4",
+      "13"
+    ],
+    "distance_miles": 1.18,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=214+W+Lee+St%2C+Seattle%2C+WA+98119",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=214+W+Lee+St%2C+Seattle%2C+WA+98119&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=214+W+Lee+St%2C+Seattle%2C+WA+98119&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.631546,-122.35992"
+    },
+    "breakdown": [
+      "Detached / no shared walls (+8)",
+      "1141m from SR-99 (+2)",
+      "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+      "16m bike to SLU (+2)",
+      "25m bus to SLU (+2)",
+      "$3,350 inside target band (+17)",
+      "1 bed minimum (+2)",
+      "1 bath (+1)",
+      "1,000 sqft (+2)",
+      "In-unit laundry (+1)",
+      "Bike storage or garage (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/",
+    "title": "4604 Phinney Ave N",
+    "price": 3500,
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1420,
+    "address": "4604 Phinney Ave N",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.66237,
+    "lon": -122.35378,
+    "property_type": "townhome",
+    "description": "4604 Phinney Ave N, Seattle, WA 98103 $3,500/mo 3 beds \u00b7 2 baths \u00b7 1,420 sq ft Condo 4604 Phinney Ave N Seattle, WA 98103 Listing options Add to favorites Share Previous photo Next photo Message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/a062cf0ccf5eebb59b798ebeaf9203ee-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/789936ae623c78ab21eea7f04f0181d7-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/512d4e37356a854eaa0acf7e7039756c-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/2f9502aea582102b4e0544d807e78fe3-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/baa07fecc32f5c8a8dea55d27219b8e1-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a062cf0ccf5eebb59b798ebeaf9203ee-rentals_medium_500_500.webp"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "hotpads"
+    ],
+    "score": 53,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 13,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 10,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,750 in +15-20% stretch band (+10)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "3 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,420 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 472,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3750,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.65,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=4604+Phinney+Ave+N%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4604+Phinney+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4604+Phinney+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.66237,-122.35378"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,750 in +15-20% stretch band (+10)",
+      "3 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,420 sqft (+2)"
+    ]
+  },
+  {
+    "source": "redfin",
+    "url": "https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468",
+    "title": "3911 Corliss Ave N",
+    "price": 3400,
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 1260,
+    "address": "3911 Corliss Ave N",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.6547394,
+    "lon": -122.3317051,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Bright and sunny upstairs unit in a Wallingford craftsman home, this charming home was once a neighborhood grocery store & duplex that has been restored and remodeled. The 1260 sqft space includes 1+... $3,400/mo 1 bed 1 bath 1,260 sq ft 3911 Corliss Ave N | 3911 Corliss Ave N, Seattle, WA 98103 Pets welcome \u2022 Laundry in unit \u2022 Parking (207) 577-7016 Send message",
+    "images": [],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_redfin",
+    "score": 52,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 22,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "687m from I-5 (+2)"
+        ]
+      },
+      "commute": {
+        "score": 13,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Wallingford (South of 40th) tier 2 (+8)",
+          "15m bike to SLU (+2)",
+          "20m bus to SLU (+2)",
+          "Light rail nearby (+1)"
+        ]
+      },
+      "budget": {
+        "score": 12,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,650 in +15-20% stretch band (+12)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 5,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "1 bed minimum (+2)",
+          "1 bath (+1)",
+          "1,260 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "low",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 687,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3650,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Wallingford (South of 40th)",
+    "neighborhood_id": "wallingford",
+    "neighborhood_tier": 2,
+    "ebike_min": 15,
+    "bus_min": 20,
+    "bus_routes": [
+      "62"
+    ],
+    "distance_miles": 2.0,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=3911+Corliss+Ave+N%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3911+Corliss+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3911+Corliss+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6547394,-122.3317051"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "687m from I-5 (+2)",
+      "Wallingford (South of 40th) tier 2 (+8)",
+      "15m bike to SLU (+2)",
+      "20m bus to SLU (+2)",
+      "Light rail nearby (+1)",
+      "$3,650 in +15-20% stretch band (+12)",
+      "1 bed minimum (+2)",
+      "1 bath (+1)",
+      "1,260 sqft (+2)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/704-McGraw-St-Seattle-WA-98109/337597445_zpid/",
+    "title": "704 McGraw St",
+    "price": 3295,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1023,
+    "address": "704 McGraw St",
+    "zip": "98109",
+    "location": "Seattle 98109",
+    "lat": 47.63968,
+    "lon": -122.34383,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Headline \"Spacious 2 Bedroom, 2 bathroom in Prime Seattle Location!\" Description Monthly Rent: $3,295.00 Resident Service Package (RSP): $36.50/month Total Monthly Cost: $3,331.50 (Excluding... $3,295 /mo 2 beds 2 baths 1,023 sq ft 704 McGraw St | 704 McGraw St, Seattle, WA 98109 Laundry in unit \u2022 Parking \u2022 Dishwasher (425) 472-4867 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/544ae663e68258bcedb92d8a3bfd4afe-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d3e53e62f89a3edd4f3b498a04371cac-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d48f62e2aeea70134b96323c4d7d4950-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/26f4d99724f476bbab0fa727676a15ce-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/5b2ad8d062f7a2eb39b576f8e57dbd3e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/bbccaa967314a197630dc2d529099c65-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a501cd427da18a34d4ac5af15b5189ee-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/92baaef2cd369e9c734b935702b1e85e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/bcce4fcb3cb14be70ff0496ce2c4e93e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a3177d743b586df7d3abb5cf7e0b5610-p_e.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin"
+    ],
+    "score": 52,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 9,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "184m from SR-99 (-9)",
+          "Close to Westlake Ave N 60m (-2)"
+        ]
+      },
+      "commute": {
+        "score": 19,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+          "7m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 13,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,545 in +15-20% stretch band (+13)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,023 sqft (+2)",
+          "Bonus or utility room (+1)"
+        ]
+      },
+      "practical": {
+        "score": 1,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "In-unit laundry (+1)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 184,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3545,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "neighborhood_id": "westlake_qa_east",
+    "neighborhood_tier": 1,
+    "ebike_min": 7,
+    "bus_min": 10,
+    "bus_routes": [
+      "8",
+      "40",
+      "62"
+    ],
+    "distance_miles": 1.01,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=704+McGraw+St%2C+Seattle%2C+WA+98109",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=704+McGraw+St%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=704+McGraw+St%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.63968,-122.34383"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "184m from SR-99 (-9)",
+      "Close to Westlake Ave N 60m (-2)",
+      "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+      "7m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$3,545 in +15-20% stretch band (+13)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,023 sqft (+2)",
+      "Bonus or utility room (+1)",
+      "In-unit laundry (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/2344-Franklin-Ave-E-Seattle-WA-98102/454066098_zpid/",
+    "title": "2344 Franklin Ave E",
+    "price": 3400,
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1440,
+    "address": "2344 Franklin Ave E",
+    "zip": "98102",
+    "location": "Seattle 98102",
+    "lat": 47.64103,
+    "lon": -122.32423,
+    "property_type": "townhome",
+    "description": "2344 Franklin Ave E, Seattle, WA 98102 | Townhouse for rent | Townhouse for rent",
+    "images": [
+      "https://photos.zillowstatic.com/fp/adcff036f62aa52b6c3f2d6f3a0ab689-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/98d86ea6af2b69426530384fc6d54c69-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d059449fccd39fdbb522b2b16906c641-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4ba90401cf8b4ab56782c417541e7d64-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/eafaf7ba714de3a5783f3fa96522485e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d6c6f9d41924d3025bbd7a60d918e8ce-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6f141d3de99bf41a46a84ba4a1f0c53f-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ae8cfb225302077af19c97b4cf0f694d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6fc53dd835d7395f2b31b683c1b1c244-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/21e9431c6ea90b0959772a51e1a1abfe-p_e.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "score": 52,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 4,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "161m from I-5 (-9)"
+        ]
+      },
+      "commute": {
+        "score": 17,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Eastlake (West of I-5) tier 1 (+11)",
+          "8m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 12,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,650 in +15-20% stretch band (+12)"
+        ]
+      },
+      "outdoor": {
+        "score": 5,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Summary-only card (neutral +5; open listing to check rooftop)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "3 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,440 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 4,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 161,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3650,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Eastlake (West of I-5)",
+    "neighborhood_id": "eastlake",
+    "neighborhood_tier": 1,
+    "ebike_min": 8,
+    "bus_min": 10,
+    "bus_routes": [
+      "70"
+    ],
+    "distance_miles": 1.17,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=2344+Franklin+Ave+E%2C+Seattle%2C+WA+98102",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2344+Franklin+Ave+E%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2344+Franklin+Ave+E%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.64103,-122.32423"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "161m from I-5 (-9)",
+      "Eastlake (West of I-5) tier 1 (+11)",
+      "8m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$3,650 in +15-20% stretch band (+12)",
+      "Summary-only card (neutral +5; open listing to check rooftop)",
+      "3 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,440 sqft (+2)",
+      "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/720-N-43rd-St-Seattle-WA-98103/337597547_zpid/",
+    "title": "720 N 43rd St",
+    "price": 3550,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1114,
+    "address": "720 N 43rd St",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.65949,
+    "lon": -122.349075,
+    "property_type": "townhome",
+    "description": "720 N 43rd St, Seattle, WA 98103 | Townhouse for rent | Townhouse for rent 2026-11-30 00:00:00",
+    "images": [
+      "https://photos.zillowstatic.com/fp/b31e088999a1b76d321e4013670c711e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/1c716b514d1b7a29533b42d21e87ef2b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/807e699ba95ddfe0f01d5ca8d98d0239-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3df8866baab81d432385c089cb79b55c-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b734f4234bb4019a9a85ae317d489e2b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b3b2cc8c8dd6691a495cc274dc6550bf-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7d2802c06c41687cb7f285696423f4ac-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4203014d085434bf7e2e7ea6dc526dcf-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/8a6a5a7269427cf3222b2617f902d23d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6cb4c327e9b3355051bdae30be474702-p_e.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "score": 52,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 4,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "121m from SR-99 (-9)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 9,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,800 in +15-20% stretch band (+9)"
+        ]
+      },
+      "outdoor": {
+        "score": 5,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Summary-only card (neutral +5; open listing to check rooftop)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,114 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 4,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 121,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3800,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.39,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=720+N+43rd+St%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=720+N+43rd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=720+N+43rd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.65949,-122.349075"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "121m from SR-99 (-9)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,800 in +15-20% stretch band (+9)",
+      "Summary-only card (neutral +5; open listing to check rooftop)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,114 sqft (+2)",
+      "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/1317-N-44th-St-B-Seattle-WA-98103/2067249125_zpid/",
+    "title": "1317 N 44th St #B",
+    "price": 3550,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1180,
+    "address": "1317 N 44th St #B",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.659615,
+    "lon": -122.34136,
+    "property_type": "townhome",
+    "description": "1317 N 44th St #B, Seattle, WA 98103 $3,550/mo 2 beds \u00b7 2 baths \u00b7 1,180 sq ft Condo 1317 N 44th St #B Seattle, WA 98103 Listing options Add to favorites Share Previous photo Next photo Message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/0350059eda939809f875da3a31db4820-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/cbdec9560bc247e21b1096db5280e96d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/249810df7bdcf310681ee30392aa6a8e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d1136cc40e949c0cc948c1ef111f4bf3-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/793dc02e2664971fe2345e7ca1762354-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e9bd323a49396d12a837a704cc9c6d31-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c937c05bf7d9d87ea6e7dbf5b590ef5f-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4b0aaf8c38a05c40e9d99d7bc5b5208c-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/fd8746a56efde5129c8bea74a318b593-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b98c9e5c18a8206a38591debc7cd9a95-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/0350059eda939809f875da3a31db4820-rentals_medium_500_500.webp"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "hotpads"
+    ],
+    "score": 50,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 11,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "Close to Stone Way N 63m (-2)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 9,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,800 in +15-20% stretch band (+9)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,180 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 457,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3800,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.34,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=1317+N+44th+St+%23B%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1317+N+44th+St+%23B%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1317+N+44th+St+%23B%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.659615,-122.34136"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "Close to Stone Way N 63m (-2)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,800 in +15-20% stretch band (+9)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,180 sqft (+2)"
+    ]
+  },
+  {
+    "source": "redfin",
+    "url": "https://www.redfin.com/WA/Seattle/2109-Aurora-Ave-N-98109/home/131961",
+    "title": "2109 Aurora Ave N",
+    "price": 3650,
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": 2490,
+    "address": "2109 Aurora Ave N",
+    "zip": "98109",
+    "location": "Seattle 98109",
+    "lat": 47.6376535,
+    "lon": -122.3450885,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Imagine coming home to a covered front porch, a private entrance, and an expansive yard with a firepit, all framed 360* by mature trees. This 2,490 sq. ft. Craftsman pairs its original woodwork and... $3,650/mo 4 beds 2 baths 2,490 sq ft 2109 Aurora Ave N | 2109 Aurora Ave N, Seattle, WA 98109 Pets welcome \u2022 Laundry in unit \u2022 Dishwasher (206) 203-6190 Send message",
+    "images": [],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_redfin",
+    "score": 49,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 7,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "56m from SR-99 (-13)"
+        ]
+      },
+      "commute": {
+        "score": 19,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+          "7m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 6,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,900 above stretch cap (6)"
+        ]
+      },
+      "outdoor": {
+        "score": 6,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Yard, patio, or deck (+6)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "4 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "2,490 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 1,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "In-unit laundry (+1)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 56,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3900,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "neighborhood_id": "westlake_qa_east",
+    "neighborhood_tier": 1,
+    "ebike_min": 7,
+    "bus_min": 10,
+    "bus_routes": [
+      "8",
+      "40",
+      "62"
+    ],
+    "distance_miles": 0.91,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=2109+Aurora+Ave+N%2C+Seattle%2C+WA+98109",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2109+Aurora+Ave+N%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2109+Aurora+Ave+N%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6376535,-122.3450885"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "56m from SR-99 (-13)",
+      "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+      "7m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$3,900 above stretch cap (6)",
+      "Yard, patio, or deck (+6)",
+      "4 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "2,490 sqft (+2)",
+      "In-unit laundry (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/4028-5th-Ave-NE-Seattle-WA-98105/2052888063_zpid/",
+    "title": "4028 5th Ave NE",
+    "price": 2950,
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 959,
+    "address": "4028 5th Ave NE",
+    "zip": "98105",
+    "location": "Seattle 98105",
+    "lat": 47.656334,
+    "lon": -122.323166,
+    "property_type": "house",
+    "description": "This single-family home is located at 4028 5th Ave  NE, Seattle, WA. 4028 5th Ave  NE is in Seattle, WA and in ZIP code 98105. This property has 2 bedrooms, 3 bathrooms and approximately 959 sqft of floor space. | 3D VIEW, PET FRIENDLY",
+    "images": [
+      "https://photos.zillowstatic.com/fp/0161e77e35c2f23e7ec5a55418d4bcc6-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a9fa15c1f41f3a9084f42385590f507e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/672e2ad426d94e7412b655d7f8cfd5ab-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b4901c9d1fa6f0f55cd9964500a06265-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/f53bdca046d7e647f296aa6a35de2932-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3e3ad7b7036a146889d4600701970158-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7af5b3d391d26678856a0a6c60386004-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/8328ef772fbda2c7ec669ffcb70ee4b9-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/513c836b309a1a04908078e56dc8b573-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/8083c9ead623d13edede84ae7b6c6f06-p_e.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/0161e77e35c2f23e7ec5a55418d4bcc6-full.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/a9fa15c1f41f3a9084f42385590f507e-full.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "trulia",
+      "hotpads"
+    ],
+    "score": 47,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 7,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "45m from I-5 (-13)"
+        ]
+      },
+      "commute": {
+        "score": 13,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Wallingford (South of 40th) tier 2 (+8)",
+          "15m bike to SLU (+2)",
+          "20m bus to SLU (+2)",
+          "Light rail nearby (+1)"
+        ]
+      },
+      "budget": {
+        "score": 18,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,200 inside target band (+18)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 9,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "3 baths (1.5+ preferred, +3)",
+          "959 sqft (+1)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 45,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3200,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Wallingford (South of 40th)",
+    "neighborhood_id": "wallingford",
+    "neighborhood_tier": 2,
+    "ebike_min": 15,
+    "bus_min": 20,
+    "bus_routes": [
+      "62"
+    ],
+    "distance_miles": 2.18,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=4028+5th+Ave+NE%2C+Seattle%2C+WA+98105",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4028+5th+Ave+NE%2C+Seattle%2C+WA+98105&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4028+5th+Ave+NE%2C+Seattle%2C+WA+98105&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.656334,-122.323166"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "45m from I-5 (-13)",
+      "Wallingford (South of 40th) tier 2 (+8)",
+      "15m bike to SLU (+2)",
+      "20m bus to SLU (+2)",
+      "Light rail nearby (+1)",
+      "$3,200 inside target band (+18)",
+      "2 beds (2+ preferred, +5)",
+      "3 baths (1.5+ preferred, +3)",
+      "959 sqft (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/2617-Franklin-Ave-E-D-Seattle-WA-98102/2067580605_zpid/",
+    "title": "2617 Franklin Ave E #D",
+    "price": 3500,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 975,
+    "address": "2617 Franklin Ave E #D",
+    "zip": "98102",
+    "location": "Seattle 98102",
+    "lat": 47.643772,
+    "lon": -122.325005,
+    "property_type": "townhome",
+    "description": "2617 Franklin Ave E #D, Seattle, WA 98102 | Townhouse for rent | Townhouse for rent",
+    "images": [
+      "https://photos.zillowstatic.com/fp/3d8c6b2b305a4b6bfd5c3225812b096e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7c79b0870098115c74929d399222f24d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/8159180824d12b2e2684d799a3c966cb-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/721e7c9ef78577604dc1ba50f32d1977-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/9da064c5a062894bd9a5d0df95c711aa-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/356d330f5f25db9e099529c8c6226b13-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7b8cebdd5c5a5b9f8bcfd0456523ba87-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/53ca59c494410c85613468253768a139-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/34b6041a5b8031f0306991210a0a3317-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4000833c7be2973303e102ea5e6b64dd-p_e.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "score": 47,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 2,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "213m from I-5 (-9)",
+          "Close to Eastlake Ave 47m (-2)"
+        ]
+      },
+      "commute": {
+        "score": 17,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Eastlake (West of I-5) tier 1 (+11)",
+          "8m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 10,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,750 in +15-20% stretch band (+10)"
+        ]
+      },
+      "outdoor": {
+        "score": 5,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Summary-only card (neutral +5; open listing to check rooftop)"
+        ]
+      },
+      "space": {
+        "score": 9,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "975 sqft (+1)"
+        ]
+      },
+      "practical": {
+        "score": 4,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 213,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3750,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Eastlake (West of I-5)",
+    "neighborhood_id": "eastlake",
+    "neighborhood_tier": 1,
+    "ebike_min": 8,
+    "bus_min": 10,
+    "bus_routes": [
+      "70"
+    ],
+    "distance_miles": 1.33,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=2617+Franklin+Ave+E+%23D%2C+Seattle%2C+WA+98102",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2617+Franklin+Ave+E+%23D%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2617+Franklin+Ave+E+%23D%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.643772,-122.325005"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "213m from I-5 (-9)",
+      "Close to Eastlake Ave 47m (-2)",
+      "Eastlake (West of I-5) tier 1 (+11)",
+      "8m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$3,750 in +15-20% stretch band (+10)",
+      "Summary-only card (neutral +5; open listing to check rooftop)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "975 sqft (+1)",
+      "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/2325-Franklin-Ave-E-A-Seattle-WA-98102/61766228_zpid/",
+    "title": "2325 Franklin Ave E #A",
+    "price": 2500,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 711,
+    "address": "2325 Franklin Ave E #A",
+    "zip": "98102",
+    "location": "Seattle 98102",
+    "lat": 47.640438,
+    "lon": -122.32514,
+    "property_type": "townhome",
+    "description": "This townhouse is located at 2325 Franklin Ave E #A, Seattle, WA. 2325 Franklin Ave E #A is in Seattle, WA and in ZIP code 98102. This property has 2 bedrooms, 2 bathrooms and approximately 711 sqft of floor space. | APPLY INSTANTLY, PET FRIENDLY",
+    "images": [
+      "https://photos.zillowstatic.com/fp/0f327dcec7a466c6da9057632066f92a-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7661d4bf9f6668027ef8ab13f47e6737-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ad1e65e970d6713e2d8eb6d3d99301e0-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/406d7872a7f229aaa6d0937c53b88384-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7437c3014c1205a18fdeb57301ee4801-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b17b5b85fa3d4a13035d8651564542f3-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c28d50cc341531fbcc8f68b483cafba7-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/04575abf5a55ca00b69db5bd9871d08a-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/5c419f1acb8eb600a6df420c217ab5a5-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/f4aeaef1f78ada0063a9ec6fce2b9a10-p_e.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/0f327dcec7a466c6da9057632066f92a-full.jpg",
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/7661d4bf9f6668027ef8ab13f47e6737-full.jpg"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "trulia",
+      "hotpads"
+    ],
+    "score": 47,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 2,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "230m from I-5 (-9)",
+          "Close to Eastlake Ave 51m (-2)"
+        ]
+      },
+      "commute": {
+        "score": 17,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Eastlake (West of I-5) tier 1 (+11)",
+          "8m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 20,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$2,750 below target band (+20)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 8,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 230,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 2750,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Eastlake (West of I-5)",
+    "neighborhood_id": "eastlake",
+    "neighborhood_tier": 1,
+    "ebike_min": 8,
+    "bus_min": 10,
+    "bus_routes": [
+      "70"
+    ],
+    "distance_miles": 1.12,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=2325+Franklin+Ave+E+%23A%2C+Seattle%2C+WA+98102",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2325+Franklin+Ave+E+%23A%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2325+Franklin+Ave+E+%23A%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.640438,-122.32514"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "230m from I-5 (-9)",
+      "Close to Eastlake Ave 51m (-2)",
+      "Eastlake (West of I-5) tier 1 (+11)",
+      "8m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$2,750 below target band (+20)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)"
+    ]
+  },
+  {
+    "source": "redfin",
+    "url": "https://www.redfin.com/WA/Seattle/4507A-Linden-Ave-N-98103/home/207272519",
+    "title": "4507A Linden Ave N",
+    "price": 3795,
+    "beds": 3.0,
+    "baths": 3.5,
+    "sqft": 1450,
+    "address": "4507A Linden Ave N",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.6616681,
+    "lon": -122.3489892,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Gorgeous 3 bed and 3.5 bath home in the desirable Fremont neighborhood AVAILABLE NOW! Email logan@nppminc.com with any questions or to schedule a tour. Welcome home to this freshly painted and... $3,795/mo 3 beds 3.5 baths 1,450 sq ft 4507A Linden Ave N | 4507A Linden Ave N, Seattle, WA 98103 Parking \u2022 Patio/Balcony (206) 781-0186 Send message",
+    "images": [],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_redfin",
+    "score": 46,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 7,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "113m from SR-99 (-13)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 3,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$4,045 above stretch cap (3)"
+        ]
+      },
+      "outdoor": {
+        "score": 6,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Yard, patio, or deck (+6)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "3 beds (2+ preferred, +5)",
+          "3.5 baths (1.5+ preferred, +3)",
+          "1,450 sqft (+2)",
+          "Bonus or utility room (+1)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 113,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 4045,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.54,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=4507A+Linden+Ave+N%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4507A+Linden+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4507A+Linden+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6616681,-122.3489892"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "113m from SR-99 (-13)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$4,045 above stretch cap (3)",
+      "Yard, patio, or deck (+6)",
+      "3 beds (2+ preferred, +5)",
+      "3.5 baths (1.5+ preferred, +3)",
+      "1,450 sqft (+2)",
+      "Bonus or utility room (+1)"
+    ]
+  },
+  {
+    "source": "redfin",
+    "url": "https://www.redfin.com/WA/Seattle/722-N-Allen-Pl-98103/home/188720694",
+    "title": "722 N Allen Pl",
+    "price": 3800,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1120,
+    "address": "722 N Allen Pl",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.6609239,
+    "lon": -122.3490731,
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Welcome to 722 N Allen Place, a modern Fremont home in Seattle's beloved \"Center of the Universe.\" Just off Fremont Avenue and directly across from a well-stocked neighborhood grocery, this... $3,800 /mo 2 beds 2 baths 1,120 sq ft 722 N Allen Pl | 722 N Allen Pl, Seattle, WA 98103 Pets welcome \u2022 Laundry in unit \u2022 Parking (925) 200-9294 Send message",
+    "images": [],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_redfin",
+    "score": 44,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 11,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "120m from SR-99 (-9)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 3,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$4,050 above stretch cap (3)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,120 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 120,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 4050,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.49,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=722+N+Allen+Pl%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=722+N+Allen+Pl%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=722+N+Allen+Pl%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6609239,-122.3490731"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "120m from SR-99 (-9)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$4,050 above stretch cap (3)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,120 sqft (+2)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/921-10th-Ave-E-B-Seattle-WA-98102/2068039118_zpid/",
+    "title": "921 10th Ave E #B",
+    "price": 3600,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1350,
+    "address": "921 10th Ave E #B",
+    "zip": "98102",
+    "location": "Seattle 98102",
+    "lat": 47.62757,
+    "lon": -122.32066,
+    "property_type": "townhome",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Disclaimer: This residence is offered fully furnished, and all furnishings shall remain with the property throughout the tenancy. Utilities are not included unless expressly agreed to in writing.... $3,600/mo 2 beds 2 baths 1,350 sq ft 921 10th Ave E | 921 10th Ave E Unit B, Seattle, WA 98102 Laundry in unit \u2022 Parking \u2022 Dishwasher (425) 270-8476 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/b284f0118e6bc62cd52ce5fb7b9ddca3-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d2c03f2b8168b260f08ff2fe44ac4c07-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/75259812d05fff04f526ab51b673e639-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/0878df2eceab8defacd4b5b73db58fed-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/689493324554d22f95489450d0142f25-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/cdc573ee357ee67ff98f7128ea76032e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e4447d73cabe619a89412c392afd1dc3-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6e80402d59ec94161bdd4de61bc15487-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/829be7dc64ecb0c9b123957c699e91e5-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ffc92532b3a853e007ebb586cb079841-p_e.jpg",
+      "https://ssl.cdn-redfin.com/photo/rent/9750a3f2-7a22-431b-bc4e-8921057555a0/islphoto/genIsl.0_1.webp"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin"
+    ],
+    "score": 43,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 9,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "300m from I-5 (-4)"
+        ]
+      },
+      "commute": {
+        "score": 15,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Volunteer Park (Capitol Hill North) tier 2 (+10)",
+          "14m bike to SLU (+2)",
+          "22m bus to SLU (+2)",
+          "Light rail nearby (+1)"
+        ]
+      },
+      "budget": {
+        "score": 7,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,850 above stretch cap (7)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,350 sqft (+2)",
+          "Bonus or utility room (+1)"
+        ]
+      },
+      "practical": {
+        "score": 2,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "In-unit laundry (+1)",
+          "Bike storage or garage (+1)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "I-5",
+    "nearest_highway_m": 300,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3850,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Volunteer Park (Capitol Hill North)",
+    "neighborhood_id": "volunteer_park",
+    "neighborhood_tier": 2,
+    "ebike_min": 14,
+    "bus_min": 22,
+    "bus_routes": [
+      "49",
+      "8"
+    ],
+    "distance_miles": 0.72,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=921+10th+Ave+E+%23B%2C+Seattle%2C+WA+98102",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=921+10th+Ave+E+%23B%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=921+10th+Ave+E+%23B%2C+Seattle%2C+WA+98102&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.62757,-122.32066"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "300m from I-5 (-4)",
+      "Volunteer Park (Capitol Hill North) tier 2 (+10)",
+      "14m bike to SLU (+2)",
+      "22m bus to SLU (+2)",
+      "Light rail nearby (+1)",
+      "$3,850 above stretch cap (7)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,350 sqft (+2)",
+      "Bonus or utility room (+1)",
+      "In-unit laundry (+1)",
+      "Bike storage or garage (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/166-Florentia-St-A-Seattle-WA-98109/2087673074_zpid/",
+    "title": "166 Florentia St #A",
+    "price": 3595,
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1800,
+    "address": "166 Florentia St #A",
+    "zip": "98109",
+    "location": "Seattle 98109",
+    "lat": 47.647205,
+    "lon": -122.35373,
+    "property_type": "townhome",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Welcome to the Florentia Street Townhomes--newly remodeled and move-in ready! These bright, spacious 4-story homes are just minutes from downtown Fremont. Enjoy brand new kitchens and bathrooms with... $3,595/mo 3 beds 2 baths 1,800 sq ft 166 Florentia St | 166 Florentia St Unit 166A, Seattle, WA 98109 Pets welcome \u2022 Laundry in unit \u2022 Parking (206) 360-5629 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/b17b244d83306e7edc041db4b550d679-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/43290fc41007ca292ffca9e950b1efaa-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/523928985832e0b113d08d0dc1c4441b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/97ddb84d1f7201334b3f2b131a618def-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7867c1cf19db9be9dc2cabd2aee923b8-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/388ba2522194c3364b4b27cf537eb09f-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ec7fa419e3d47a260e3b35d986d4056c-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/aa45f7a57d1bfab488034b7275ec7943-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/bdcf1e7b9b9731cd47d7bc37f02889ef-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/5f7fd4255a7a3d178d9e8ade3a171dc9-p_e.jpg",
+      "https://i.rent.com/t_3x2_fixed_webp_md/d5e63ab72aebf04b6235f38f5495d743",
+      "https://i.rent.com/t_3x2_fixed_webp_md/351dc64402ba752cd707941603015a92"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin",
+      "rent_com"
+    ],
+    "score": 38,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 16,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "Modern or sound-insulated build (+3)"
+        ]
+      },
+      "commute": {
+        "score": 5,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+          "16m bike to SLU (+2)",
+          "25m bus to SLU (+2)"
+        ]
+      },
+      "budget": {
+        "score": 7,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,845 above stretch cap (7)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "3 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,800 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 476,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3845,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "neighborhood_id": "queen_anne_proper",
+    "neighborhood_tier": 3,
+    "ebike_min": 16,
+    "bus_min": 25,
+    "bus_routes": [
+      "3",
+      "4",
+      "13"
+    ],
+    "distance_miles": 1.68,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=166+Florentia+St+%23A%2C+Seattle%2C+WA+98109",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=166+Florentia+St+%23A%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=166+Florentia+St+%23A%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.647205,-122.35373"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "Modern or sound-insulated build (+3)",
+      "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+      "16m bike to SLU (+2)",
+      "25m bus to SLU (+2)",
+      "$3,845 above stretch cap (7)",
+      "3 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,800 sqft (+2)"
+    ]
+  },
+  {
+    "source": "redfin",
+    "url": "https://www.redfin.com/WA/Seattle/4311-Linden-Ave-N-98103/home/205080607",
+    "title": "4311 Linden Ave N",
+    "price": 3650,
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1600,
+    "address": "4311 Linden Ave N",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "lat": 47.6597511,
+    "lon": -122.3489392,
+    "property_type": "townhome",
+    "description": "POPULAR ABOUT THIS HOME Seattle, WA Rentals Discover a flexible path to homeownership with this beautiful 3-bedroom, 2.5-bath Craftsman townhome in Seattle's desirable Upper Fremont neighborhood. Available unfurnished through our rent-to-own... $3,650/mo 3 beds 2.5 baths 1,600 sq ft 4311 Linden Ave N | 4311 Linden Ave N, Seattle, WA 98103 Available 01/01 \u2022 Pets welcome \u2022 Laundry in unit (425) 650-8484 Send message",
+    "images": [],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_redfin",
+    "score": 37,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 0,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "110m from SR-99 (-13)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 6,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,900 above stretch cap (6)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "3 beds (2+ preferred, +5)",
+          "2.5 baths (1.5+ preferred, +3)",
+          "1,600 sqft (+2)",
+          "Bonus or utility room (+1)"
+        ]
+      },
+      "practical": {
+        "score": 1,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Bike storage or garage (+1)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 110,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3900,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.41,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=4311+Linden+Ave+N%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4311+Linden+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4311+Linden+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6597511,-122.3489392"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "110m from SR-99 (-13)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,900 above stretch cap (6)",
+      "3 beds (2+ preferred, +5)",
+      "2.5 baths (1.5+ preferred, +3)",
+      "1,600 sqft (+2)",
+      "Bonus or utility room (+1)",
+      "Bike storage or garage (+1)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/2908-5th-Ave-W-Seattle-WA-98119/48698239_zpid/",
+    "title": "2908 5th Ave W",
+    "price": 3650,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1200,
+    "address": "2908 5th Ave W",
+    "zip": "98119",
+    "location": "Seattle 98119",
+    "lat": 47.646183,
+    "lon": -122.363144,
+    "property_type": "townhome",
+    "description": "2908 5th Ave W, Seattle, WA 98119 $3,650/mo 2 beds \u00b7 2 baths \u00b7 1,200 sq ft Condo 2908 5th Ave W Seattle, WA 98119 Listing options Add to favorites Share Previous photo Next photo Message Call (208) 775-2588",
+    "images": [
+      "https://photos.zillowstatic.com/fp/235a507e528dec0ad4dda38ee70edc96-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/9f37275c90929d840b2ba5108c7e577c-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/1bfb2be51101d069e2edaf45f9301d16-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/404adaf1080be2a42c8264e84b025744-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/2acfddb5d07178373adf411b88560fc6-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a1fd3b3f67155016a650698d6ffb381e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7fcdf5a40b501abdbd72540f594f41c1-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/8a8ba2b7c07e15218212e11c9378eda2-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/5f56f7668c266d7104177a144302da72-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/18be2c088c40aab711a6a2ccf14124e1-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/235a507e528dec0ad4dda38ee70edc96-rentals_medium_500_500.webp"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "hotpads"
+    ],
+    "score": 36,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 15,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "1184m from SR-99 (+2)"
+        ]
+      },
+      "commute": {
+        "score": 5,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+          "16m bike to SLU (+2)",
+          "25m bus to SLU (+2)"
+        ]
+      },
+      "budget": {
+        "score": 6,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,900 above stretch cap (6)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,200 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 1184,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3900,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "neighborhood_id": "queen_anne_proper",
+    "neighborhood_tier": 3,
+    "ebike_min": 16,
+    "bus_min": 25,
+    "bus_routes": [
+      "3",
+      "4",
+      "13"
+    ],
+    "distance_miles": 1.88,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=2908+5th+Ave+W%2C+Seattle%2C+WA+98119",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2908+5th+Ave+W%2C+Seattle%2C+WA+98119&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2908+5th+Ave+W%2C+Seattle%2C+WA+98119&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.646183,-122.363144"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "1184m from SR-99 (+2)",
+      "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+      "16m bike to SLU (+2)",
+      "25m bus to SLU (+2)",
+      "$3,900 above stretch cap (6)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,200 sqft (+2)"
+    ]
+  },
+  {
+    "source": "zillow",
+    "url": "https://www.zillow.com/homedetails/728-3rd-Ave-N-Seattle-WA-98109/247770206_zpid/",
+    "title": "728 3rd Ave N",
+    "price": 3750,
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1233,
+    "address": "728 3rd Ave N",
+    "zip": "98109",
+    "location": "Seattle 98109",
+    "lat": 47.625923,
+    "lon": -122.350914,
+    "property_type": "townhome",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals Live in the heart of Queen Anne, walking distance to many restaurants, shops, and entertainment. Stunning, designer townhome available for immediate move-in. This 2 bedroom/2.25 bath boasts an open... $3,750/mo 2 beds 2.5 baths 1,233 sq ft Seattle's dream location | 728 3rd Ave N, Seattle, WA 98109 Dogs welcome \u2022 Walker's paradise \u2022 Excellent transit (253) 785-2667 Send message",
+    "images": [
+      "https://photos.zillowstatic.com/fp/9e47e073715cbb6fadbc26793ba79a87-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e30997c5fe51da48190b5dfacc7a3289-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4cc4e6292834735bf3cee5af5aa72e92-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/febd37ae6693f2529bba2edf70dd486d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e6365fb618a4997095537bba17af531e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/79cecff842c8e2224e2fa19d21c15167-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/bcc84d10d90b96f274a260d2453cf691-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6cec8d939e614f029cbc0c9067f8aa7b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/aeb2809e7a236a69e39c10189a14e862-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3cfb0e1d5c3ffa8b0995f1d5cba6c3b8-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/9e47e073715cbb6fadbc26793ba79a87-rentals_medium_500_500.webp"
+    ],
+    "imported_at": "2026-12-30T22:57:52.500820+00:00",
+    "query_label": "import_zillow",
+    "also_on": [
+      "redfin",
+      "hotpads"
+    ],
+    "score": 32,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 13,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)"
+        ]
+      },
+      "commute": {
+        "score": 5,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+          "16m bike to SLU (+2)",
+          "25m bus to SLU (+2)"
+        ]
+      },
+      "budget": {
+        "score": 4,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$4,000 above stretch cap (4)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "3 baths (1.5+ preferred, +3)",
+          "1,233 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 0,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Verify packages, fiber, and HVAC (0)"
+        ]
+      }
+    },
+    "noise_risk": "moderate",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 540,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 4000,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Queen Anne Proper (Lower / Upper)",
+    "neighborhood_id": "queen_anne_proper",
+    "neighborhood_tier": 3,
+    "ebike_min": 16,
+    "bus_min": 25,
+    "bus_routes": [
+      "3",
+      "4",
+      "13"
+    ],
+    "distance_miles": 0.69,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=728+3rd+Ave+N%2C+Seattle%2C+WA+98109",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=728+3rd+Ave+N%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=728+3rd+Ave+N%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.625923,-122.350914"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "Queen Anne Proper (Lower / Upper) tier 3 (+1)",
+      "16m bike to SLU (+2)",
+      "25m bus to SLU (+2)",
+      "$4,000 above stretch cap (4)",
+      "2 beds (2+ preferred, +5)",
+      "3 baths (1.5+ preferred, +3)",
+      "1,233 sqft (+2)"
+    ]
+  }
+]
