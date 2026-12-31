@@ -5122,5 +5122,25 @@
         "price": 2300
       }
     ]
+  },
+  "https://www.craigslist.org/view/d/renton-614-index-ave-ne-renton-wa-98056/tJBQnveWfUUadvsRhZWSuR": {
+    "title": "614 Index Ave NE, Renton, WA 98056",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 44,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "price_history": [
+      {
+        "date": "2026-12-31",
+        "price": 2295
+      }
+    ]
   }
 }

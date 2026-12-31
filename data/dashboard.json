@@ -1,8 +1,8 @@
 {
   "profile": "",
   "profile_name": "seattle_slu_2027_move",
-  "updated_at": "2026-12-31T09:19:49.421513+00:00",
-  "last_attempted_at": "2026-12-31T09:19:49.421513+00:00",
+  "updated_at": "2026-12-31T20:55:09.859265+00:00",
+  "last_attempted_at": "2026-12-31T20:55:09.859265+00:00",
   "last_status": "ok",
   "run_date": "2026-12-31",
   "destination": {
@@ -117,17 +117,17 @@
   ],
   "stats": {
     "date": "2026-12-31",
-    "timestamp": "2026-12-31T09:19:49.421513+00:00",
+    "timestamp": "2026-12-31T20:55:09.859265+00:00",
     "status": "ok",
-    "raw_count": 221,
+    "raw_count": 219,
     "qualified_count": 28,
-    "excluded_count": 193,
+    "excluded_count": 191,
     "new_qualified_count": 0,
     "top_score": 72,
     "failures": 0,
     "requests": 7,
     "sources": {
-      "craigslist": 74,
+      "craigslist": 72,
       "redfin": 16,
       "zillow": 23,
       "rent_com": 59,
@@ -220,6 +220,27 @@
       "requests": 7,
       "sources": {
         "craigslist": 74,
+        "redfin": 16,
+        "zillow": 23,
+        "rent_com": 59,
+        "trulia": 31,
+        "hotpads": 18
+      },
+      "email_enabled": true
+    },
+    {
+      "date": "2026-12-31",
+      "timestamp": "2026-12-31T20:55:09.859265+00:00",
+      "status": "ok",
+      "raw_count": 219,
+      "qualified_count": 28,
+      "excluded_count": 191,
+      "new_qualified_count": 0,
+      "top_score": 72,
+      "failures": 0,
+      "requests": 7,
+      "sources": {
+        "craigslist": 72,
         "redfin": 16,
         "zillow": 23,
         "rent_com": 59,
@@ -5397,145 +5418,6 @@
       ]
     },
     {
-      "url": "https://www.craigslist.org/view/d/seattle-beautiful-modern-loft-recently/qz8NEYGpCu1a4VWu36Kjqe",
-      "source": "craigslist",
-      "title": "Beautiful modern loft recently built",
-      "price": 2500,
-      "effective_monthly": 2750,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 1.0,
-      "baths": 1.5,
-      "sqft": 800,
-      "property_type": "townhome",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle",
-      "address": null,
-      "zip": "98122",
-      "lat": 47.6116,
-      "lon": -122.3056,
-      "distance_miles": 1.73,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 62,
-      "triage_tier": "B",
-      "subscores": {
-        "quiet": {
-          "score": 25,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Detached / no shared walls (+8)",
-            "2086m from I-5 (+2)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,750 below target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 6,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Yard, patio, or deck (+6)"
-          ]
-        },
-        "space": {
-          "score": 7,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "1 bed minimum (+2)",
-            "1.5 baths (1.5+ preferred, +3)",
-            "800 sqft (+1)",
-            "Bonus or utility room (+1)"
-          ]
-        },
-        "practical": {
-          "score": 4,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Heat pump or A/C (+2)",
-            "In-unit laundry (+1)",
-            "Bike storage or garage (+1)"
-          ]
-        }
-      },
-      "noise_risk": "low",
-      "nearest_highway": "I-5",
-      "nearest_highway_m": 2086,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "outside_target_bounds"
-      ],
-      "breakdown": [
-        "Detached / no shared walls (+8)",
-        "2086m from I-5 (+2)",
-        "$2,750 below target band (+20)",
-        "Yard, patio, or deck (+6)",
-        "1 bed minimum (+2)",
-        "1.5 baths (1.5+ preferred, +3)",
-        "800 sqft (+1)",
-        "Bonus or utility room (+1)",
-        "Heat pump or A/C (+2)",
-        "In-unit laundry (+1)",
-        "Bike storage or garage (+1)"
-      ],
-      "images": [
-        "https://images.craigslist.org/00z0z_8BFJTVH0UbO_0co09i_600x450.jpg"
-      ],
-      "attributes": [
-        "1BR / 1.5Ba",
-        "800ft 2",
-        "rent period: monthly",
-        "rent period:",
-        "monthly",
-        "cats are OK - purrr",
-        "townhouse",
-        "dogs are OK - wooof",
-        "w/d in unit",
-        "furnished",
-        "off-street parking",
-        "air conditioning"
-      ],
-      "available_on": null,
-      "posted_at": "2026-12-08T13:33:03-0800",
-      "snippet": "Beautiful modern loft recently built as a standalone building in the backyard of the main house. This is super quiet residential neighborhood with amazing views of the Cascades mountains. Unit has many high-end expensive features like in-floor heating, 18ft high window stack, lots of kitchen cabinet space, fancy gas range, high-end LG ...",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=47.6116%2C-122.3056",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=47.6116%2C-122.3056&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=47.6116%2C-122.3056&destination=47.626%2C-122.336&travelmode=transit",
-        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6116,-122.3056"
-      },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
-      "price_history": [
-        {
-          "date": "2026-12-30",
-          "price": 2500
-        }
-      ]
-    },
-    {
       "url": "https://www.craigslist.org/view/d/seattle-never-lived-in-brand-new-bed/ruN9qJZpFWiYYxvvbubLuT",
       "source": "craigslist",
       "title": "Never Lived In! Brand-New 3 Bed / 3 Bath",
@@ -6123,143 +6005,6 @@
         {
           "date": "2026-12-30",
           "price": 3495
-        }
-      ]
-    },
-    {
-      "url": "https://www.craigslist.org/view/d/seattle-beautifully-updated-bedroom/i76Xx4NctXr74e3ZiM7GvP",
-      "source": "craigslist",
-      "title": "Beautifully updated 3 bedroom",
-      "price": 2550,
-      "effective_monthly": 2800,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 3.0,
-      "baths": 1.0,
-      "sqft": 1500,
-      "property_type": "house",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle",
-      "address": null,
-      "zip": "98144",
-      "lat": 47.5846,
-      "lon": -122.3005,
-      "distance_miles": 3.3,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 60,
-      "triage_tier": "B",
-      "subscores": {
-        "quiet": {
-          "score": 22,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Listed as house (+5)",
-            "4792m from I-5 (+2)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,800 inside target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 6,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Yard, patio, or deck (+6)"
-          ]
-        },
-        "space": {
-          "score": 8,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "3 beds (2+ preferred, +5)",
-            "1 bath (+1)",
-            "1,500 sqft (+2)"
-          ]
-        },
-        "practical": {
-          "score": 4,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Heat pump or A/C (+2)",
-            "In-unit laundry (+1)",
-            "Bike storage or garage (+1)"
-          ]
-        }
-      },
-      "noise_risk": "low",
-      "nearest_highway": "I-5",
-      "nearest_highway_m": 4792,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "outside_target_bounds"
-      ],
-      "breakdown": [
-        "Listed as house (+5)",
-        "4792m from I-5 (+2)",
-        "$2,800 inside target band (+20)",
-        "Yard, patio, or deck (+6)",
-        "3 beds (2+ preferred, +5)",
-        "1 bath (+1)",
-        "1,500 sqft (+2)",
-        "Heat pump or A/C (+2)",
-        "In-unit laundry (+1)",
-        "Bike storage or garage (+1)"
-      ],
-      "images": [
-        "https://images.craigslist.org/00w0w_2L2sy0yEcny_0co09i_600x450.jpg"
-      ],
-      "attributes": [
-        "3BR / 1Ba",
-        "1500ft 2",
-        "rent period: monthly",
-        "rent period:",
-        "monthly",
-        "cats are OK - purrr",
-        "house",
-        "dogs are OK - wooof",
-        "w/d in unit",
-        "furnished",
-        "off-street parking",
-        "air conditioning"
-      ],
-      "available_on": null,
-      "posted_at": "2026-12-06T05:20:19-0800",
-      "snippet": "Beautifully updated 3 bedroom / 1 Bath home with a view of the cascades. Kitchen has been remodeled with granite tile and updated appliances. The home also has a new bathroom and refinished original wood floors are throughout the entire home. Outside space includes a large yard (shared with downstairs unit) and a large private sunny so...",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=47.5846%2C-122.3005",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=47.5846%2C-122.3005&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=47.5846%2C-122.3005&destination=47.626%2C-122.336&travelmode=transit",
-        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.5846,-122.3005"
-      },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
-      "price_history": [
-        {
-          "date": "2026-12-30",
-          "price": 2550
         }
       ]
     },
@@ -7785,7 +7530,7 @@
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=47.6776%2C-122.9375&destination=47.626%2C-122.336&travelmode=transit",
         "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6776,-122.9375"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "price_history": [
@@ -10616,7 +10361,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Shoreline%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Shoreline%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "price_history": [
@@ -11833,7 +11578,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Bitter+Lake%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Bitter+Lake%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "price_history": [
@@ -12557,7 +12302,233 @@
           "price": 799
         }
       ]
+    },
+    {
+      "url": "https://www.craigslist.org/view/d/seattle-2br-yard-deck-furnished-or-not/dxaEE9jynauxXh38QuDyU9",
+      "source": "craigslist",
+      "title": "2BR W/ YARD & DECK FURNISHED OR NOT ALL UTILITIES INCL PET FRIENDLY!!!",
+      "price": 3000,
+      "effective_monthly": 3000,
+      "utilities_included": true,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": null,
+      "sqft": null,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Ballard",
+      "address": null,
+      "zip": null,
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 47,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 20,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$3,000 inside target band (+19)",
+            "Utilities included (+1)"
+          ]
+        },
+        "outdoor": {
+          "score": 6,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Yard, patio, or deck (+6)"
+          ]
+        },
+        "space": {
+          "score": 5,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)"
+          ]
+        },
+        "practical": {
+          "score": 1,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Bike storage or garage (+1)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "excluded_neighborhood:ballard"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$3,000 inside target band (+19)",
+        "Utilities included (+1)",
+        "Yard, patio, or deck (+6)",
+        "2 beds (2+ preferred, +5)",
+        "Bike storage or garage (+1)"
+      ],
+      "images": [],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "2BR W/ YARD & DECK FURNISHED OR NOT ALL UTILITIES INCL PET FRIENDLY!!!",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=Ballard%2C+Seattle%2C+WA",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Ballard%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Ballard%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": false,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-30",
+          "price": 3000
+        }
+      ]
+    },
+    {
+      "url": "https://www.craigslist.org/view/d/seattle-bd-1ba-large-backyard-15-min/4V7SU6ztTRYTRC14FGpra5",
+      "source": "craigslist",
+      "title": "2 BD/1BA, Large Backyard, 15 min walk to Beach",
+      "price": 3100,
+      "effective_monthly": 3350,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 1.0,
+      "sqft": null,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Ballard/North Beach",
+      "address": null,
+      "zip": null,
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 47,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 17,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$3,350 inside target band (+17)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 6,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "1 bath (+1)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "excluded_neighborhood:ballard"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$3,350 inside target band (+17)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "1 bath (+1)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "2 BD/1BA, Large Backyard, 15 min walk to Beach",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=Ballard%2FNorth+Beach%2C+Seattle%2C+WA",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Ballard%2FNorth+Beach%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Ballard%2FNorth+Beach%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": false,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "price_history": [
+        {
+          "date": "2026-12-30",
+          "price": 3100
+        }
+      ]
     }
   ],
-  "report_markdown": "# Rental Market Report\n\n> **Updated Date:** `2026-12-31`\n> **Source:** `auto-generated`\n> **Tags:** #type/report_analysis #topic/home_living #seattle #rentals\n\nAuto-generated snapshot of active rental screenings and cumulative\nhistory from launch forward. Trend depth grows automatically with each\nscheduled run.\n\n## Snapshot Metrics\n\n| Metric | Value |\n| :--- | :---: |\n| Active qualified listings | `28` |\n| Qualified by source | `zillow: 18, redfin: 7, craigslist: 3` |\n| Scanned this run | `221` |\n| Unique listings archived | `256` |\n| Recorded runs | `5` |\n| Top listing score | `72/100` |\n| Median base rent (USD) | `3,495` |\n| Median all-in estimate (USD) | `3,745` |\n| Target all-in band (USD) | `2,800 to 3,500` |\n| Stretch ceiling (USD) | `3,800` |\n\n## Trend Plots\n\n![Screening Volume](data/plots/run_history.svg)\n\n![All-In Cost Versus Score](data/plots/price_vs_score.svg)\n\n![Active Listings by Area](data/plots/neighborhood_counts.svg)\n\n## Active Shortlist\n\n| Score | Tier | Noise | Rent USD | All-In USD | Beds/Baths | Sqft | Neighborhood | Title |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |\n| `72/100` | `A` | `low` | 3,275 | 3,525 | 1/1 | 620 | Fremont (up to N 50th St) | [Sweet house along the canal in Fremont](https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y) |\n| `67/100` | `B` | `moderate (I-5 189m)` | 3,495 | 3,745 | 3/2.5 | 1,509 | Eastlake (West of I-5) | [Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck](https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM) |\n| `66/100` | `B` | `moderate (SR-99 158m)` | 2,250 | 2,500 | 1/1 | 524 | Westlake / Queen Anne (East Slope) | [655 Crockett St](https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079) |\n| `65/100` | `B` | `low` | 3,750 | 4,000 | 2/2 | 1,360 | Fremont (up to N 50th St) | [315 NW 47th St](https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/) |\n| `65/100` | `B` | `high (I-5 195m)` | 2,995 | 3,245 | 2/2 | 1,140 | Eastlake (West of I-5) | [New Construction / Contemporary Townhome in Eastlake](https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N) |\n| `63/100` | `B` | `low` | 3,495 | 3,745 | 3/1 | 1,200 | Volunteer Park (Capitol Hill North) | [1806 E Prospect St](https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/) |\n| `63/100` | `B` | `low` | 3,300 | 3,550 | 2/2 | 1,210 | Fremont (up to N 50th St) | [1918A N 46th St #1](https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/) |\n| `58/100` | `B` | `moderate (SR-99 149m)` | 2,450 | 2,700 | 2/1 | 800 | Fremont (up to N 50th St) | [710 N 41st St](https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723) |\n| `56/100` | `C` | `moderate (I-5 332m)` | 2,495 | 2,745 | 1/1 | 990 | Eastlake (West of I-5) | [126 E Edgar St](https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/) |\n| `55/100` | `C` | `high (SR-99 436m)` | 3,050 | 3,300 | 2/2 | 1,550 | Fremont (up to N 50th St) | [4848 Green Lake Way N #4848](https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/) |\n| `54/100` | `C` | `low` | 3,100 | 3,350 | 1/1 | 1,000 | Queen Anne Proper (Lower / Upper) | [214 W Lee St](https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/) |\n| `53/100` | `C` | `moderate` | 3,500 | 3,750 | 3/2 | 1,420 | Fremont (up to N 50th St) | [4604 Phinney Ave N](https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/) |\n| `52/100` | `C` | `low` | 3,400 | 3,650 | 1/1 | 1,260 | Wallingford (South of 40th) | [3911 Corliss Ave N](https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468) |\n| `52/100` | `C` | `high (SR-99 184m)` | 3,295 | 3,545 | 2/2 | 1,023 | Westlake / Queen Anne (East Slope) | [704 McGraw St](https://www.zillow.com/homedetails/704-McGraw-St-Seattle-WA-98109/337597445_zpid/) |\n| `52/100` | `C` | `high (I-5 161m)` | 3,400 | 3,650 | 3/2 | 1,440 | Eastlake (West of I-5) | [2344 Franklin Ave E](https://www.zillow.com/homedetails/2344-Franklin-Ave-E-Seattle-WA-98102/454066098_zpid/) |\n\n## Neighborhood Benchmarks\n\n| Tier | Neighborhood | Bike Min | Bus Min | Routes | Light Rail |\n| :---: | :--- | :---: | :---: | :--- | :---: |\n| `1` | Eastlake (West of I-5) | `8` | `10` | `70` | No |\n| `1` | Westlake / Queen Anne (East Slope) | `7` | `10` | `8, 40, 62` | No |\n| `1` | Fremont (up to N 50th St) | `12` | `18` | `40, 62` | No |\n| `2` | Volunteer Park (Capitol Hill North) | `14` | `22` | `49, 8` | Yes |\n| `2` | Wallingford (South of 40th) | `15` | `20` | `62` | Yes |\n| `3` | Queen Anne Proper (Lower / Upper) | `16` | `25` | `3, 4, 13` | No |\n\n## Scoring Summary\n\n* **Scale:** Normalized 0 to 100 across Quiet (25), Commute (20), Budget (20), Outdoor (15), Space (10), and Practical (10).\n* **Tiers:** A (72+ top pick), B (58 to 71 worth a tour), C (below 58 borderline).\n* **Utilities:** `250` USD/mo added when utilities are excluded.\n* **Sources:** Craigslist direct scrape plus optional Gmail IMAP alerts for Zillow, Redfin, Rent.com, HotPads, and Trulia.\n"
+  "report_markdown": "# Rental Market Report\n\n> **Updated Date:** `2026-12-31`\n> **Source:** `auto-generated`\n> **Tags:** #type/report_analysis #topic/home_living #seattle #rentals\n\nAuto-generated snapshot of active rental screenings and cumulative\nhistory from launch forward. Trend depth grows automatically with each\nscheduled run.\n\n## Snapshot Metrics\n\n| Metric | Value |\n| :--- | :---: |\n| Active qualified listings | `28` |\n| Qualified by source | `zillow: 18, redfin: 7, craigslist: 3` |\n| Scanned this run | `219` |\n| Unique listings archived | `257` |\n| Recorded runs | `6` |\n| Top listing score | `72/100` |\n| Median base rent (USD) | `3,495` |\n| Median all-in estimate (USD) | `3,745` |\n| Target all-in band (USD) | `2,800 to 3,500` |\n| Stretch ceiling (USD) | `3,800` |\n\n## Trend Plots\n\n![Screening Volume](data/plots/run_history.svg)\n\n![All-In Cost Versus Score](data/plots/price_vs_score.svg)\n\n![Active Listings by Area](data/plots/neighborhood_counts.svg)\n\n## Active Shortlist\n\n| Score | Tier | Noise | Rent USD | All-In USD | Beds/Baths | Sqft | Neighborhood | Title |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |\n| `72/100` | `A` | `low` | 3,275 | 3,525 | 1/1 | 620 | Fremont (up to N 50th St) | [Sweet house along the canal in Fremont](https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y) |\n| `67/100` | `B` | `moderate (I-5 189m)` | 3,495 | 3,745 | 3/2.5 | 1,509 | Eastlake (West of I-5) | [Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck](https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM) |\n| `66/100` | `B` | `moderate (SR-99 158m)` | 2,250 | 2,500 | 1/1 | 524 | Westlake / Queen Anne (East Slope) | [655 Crockett St](https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079) |\n| `65/100` | `B` | `low` | 3,750 | 4,000 | 2/2 | 1,360 | Fremont (up to N 50th St) | [315 NW 47th St](https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/) |\n| `65/100` | `B` | `high (I-5 195m)` | 2,995 | 3,245 | 2/2 | 1,140 | Eastlake (West of I-5) | [New Construction / Contemporary Townhome in Eastlake](https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N) |\n| `63/100` | `B` | `low` | 3,495 | 3,745 | 3/1 | 1,200 | Volunteer Park (Capitol Hill North) | [1806 E Prospect St](https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/) |\n| `63/100` | `B` | `low` | 3,300 | 3,550 | 2/2 | 1,210 | Fremont (up to N 50th St) | [1918A N 46th St #1](https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/) |\n| `58/100` | `B` | `moderate (SR-99 149m)` | 2,450 | 2,700 | 2/1 | 800 | Fremont (up to N 50th St) | [710 N 41st St](https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723) |\n| `56/100` | `C` | `moderate (I-5 332m)` | 2,495 | 2,745 | 1/1 | 990 | Eastlake (West of I-5) | [126 E Edgar St](https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/) |\n| `55/100` | `C` | `high (SR-99 436m)` | 3,050 | 3,300 | 2/2 | 1,550 | Fremont (up to N 50th St) | [4848 Green Lake Way N #4848](https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/) |\n| `54/100` | `C` | `low` | 3,100 | 3,350 | 1/1 | 1,000 | Queen Anne Proper (Lower / Upper) | [214 W Lee St](https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/) |\n| `53/100` | `C` | `moderate` | 3,500 | 3,750 | 3/2 | 1,420 | Fremont (up to N 50th St) | [4604 Phinney Ave N](https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/) |\n| `52/100` | `C` | `low` | 3,400 | 3,650 | 1/1 | 1,260 | Wallingford (South of 40th) | [3911 Corliss Ave N](https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468) |\n| `52/100` | `C` | `high (SR-99 184m)` | 3,295 | 3,545 | 2/2 | 1,023 | Westlake / Queen Anne (East Slope) | [704 McGraw St](https://www.zillow.com/homedetails/704-McGraw-St-Seattle-WA-98109/337597445_zpid/) |\n| `52/100` | `C` | `high (I-5 161m)` | 3,400 | 3,650 | 3/2 | 1,440 | Eastlake (West of I-5) | [2344 Franklin Ave E](https://www.zillow.com/homedetails/2344-Franklin-Ave-E-Seattle-WA-98102/454066098_zpid/) |\n\n## Neighborhood Benchmarks\n\n| Tier | Neighborhood | Bike Min | Bus Min | Routes | Light Rail |\n| :---: | :--- | :---: | :---: | :--- | :---: |\n| `1` | Eastlake (West of I-5) | `8` | `10` | `70` | No |\n| `1` | Westlake / Queen Anne (East Slope) | `7` | `10` | `8, 40, 62` | No |\n| `1` | Fremont (up to N 50th St) | `12` | `18` | `40, 62` | No |\n| `2` | Volunteer Park (Capitol Hill North) | `14` | `22` | `49, 8` | Yes |\n| `2` | Wallingford (South of 40th) | `15` | `20` | `62` | Yes |\n| `3` | Queen Anne Proper (Lower / Upper) | `16` | `25` | `3, 4, 13` | No |\n\n## Scoring Summary\n\n* **Scale:** Normalized 0 to 100 across Quiet (25), Commute (20), Budget (20), Outdoor (15), Space (10), and Practical (10).\n* **Tiers:** A (72+ top pick), B (58 to 71 worth a tour), C (below 58 borderline).\n* **Utilities:** `250` USD/mo added when utilities are excluded.\n* **Sources:** Craigslist direct scrape plus optional Gmail IMAP alerts for Zillow, Redfin, Rent.com, HotPads, and Trulia.\n"
 }

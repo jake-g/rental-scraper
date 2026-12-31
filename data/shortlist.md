@@ -1,6 +1,6 @@
 # Daily Rental Shortlist (2026-12-31)
 
-* **Raw listings fetched:** `221`
+* **Raw listings fetched:** `219`
 * **Qualified listings:** `28`
 * **New qualified today:** `0`
 
