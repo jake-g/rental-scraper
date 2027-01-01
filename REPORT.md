@@ -12,14 +12,14 @@ scheduled run.
 
 | Metric | Value |
 | :--- | :---: |
-| Active qualified listings | `28` |
-| Qualified by source | `zillow: 18, redfin: 7, craigslist: 3` |
-| Scanned this run | `221` |
-| Unique listings archived | `261` |
-| Recorded runs | `8` |
+| Active qualified listings | `29` |
+| Qualified by source | `zillow: 15, redfin: 7, hotpads: 4, craigslist: 3` |
+| Scanned this run | `297` |
+| Unique listings archived | `346` |
+| Recorded runs | `9` |
 | Top listing score | `72/100` |
-| Median base rent (USD) | `3,495` |
-| Median all-in estimate (USD) | `3,745` |
+| Median base rent (USD) | `3,475` |
+| Median all-in estimate (USD) | `3,725` |
 | Target all-in band (USD) | `2,800 to 3,500` |
 | Stretch ceiling (USD) | `3,800` |
 
@@ -47,9 +47,9 @@ scheduled run.
 | `55/100` | `C` | `high (SR-99 436m)` | 3,050 | 3,300 | 2/2 | 1,550 | Fremont (up to N 50th St) | [4848 Green Lake Way N #4848](https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/) |
 | `54/100` | `C` | `low` | 3,100 | 3,350 | 1/1 | 1,000 | Queen Anne Proper (Lower / Upper) | [214 W Lee St](https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/) |
 | `53/100` | `C` | `moderate` | 3,500 | 3,750 | 3/2 | 1,420 | Fremont (up to N 50th St) | [4604 Phinney Ave N](https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/) |
+| `53/100` | `C` | `high (SR-99 98m)` | 2,395 | 2,645 | 2/1 | 731 | Westlake / Queen Anne (East Slope) | [1601 Taylor Ave N](https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad) |
+| `53/100` | `C` | `high (SR-99 121m)` | 3,475 | 3,725 | 2/2 | 1,114 | Fremont (up to N 50th St) | [720 N 43rd St](https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad) |
 | `52/100` | `C` | `low` | 3,400 | 3,650 | 1/1 | 1,260 | Wallingford (South of 40th) | [3911 Corliss Ave N](https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468) |
-| `52/100` | `C` | `high (SR-99 184m)` | 3,295 | 3,545 | 2/2 | 1,023 | Westlake / Queen Anne (East Slope) | [704 McGraw St](https://www.zillow.com/homedetails/704-McGraw-St-Seattle-WA-98109/337597445_zpid/) |
-| `52/100` | `C` | `high (I-5 161m)` | 3,400 | 3,650 | 3/2 | 1,440 | Eastlake (West of I-5) | [2344 Franklin Ave E](https://www.zillow.com/homedetails/2344-Franklin-Ave-E-Seattle-WA-98102/454066098_zpid/) |
 
 ## Neighborhood Benchmarks
 

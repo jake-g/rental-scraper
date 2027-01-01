@@ -579,9 +579,9 @@
     ],
     "posted_at": "2026-12-18T14:21:40-0800",
     "also_on": [
+      "hotpads",
       "zillow",
-      "trulia",
-      "hotpads"
+      "trulia"
     ],
     "score": 65,
     "triage_tier": "B",
@@ -1571,6 +1571,250 @@
     ]
   },
   {
+    "source": "hotpads",
+    "url": "https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad",
+    "title": "1601 Taylor Ave N",
+    "price": 2395,
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 731,
+    "address": "1601 Taylor Ave N",
+    "zip": "98109",
+    "location": "Seattle 98109",
+    "property_type": "house",
+    "description": "ABOUT THIS HOME Seattle, WA Rentals **Great News! 10-day free rent special offer** Bright 2-Bedroom Condo in Queen Anne with garage parking The home features a functional floor plan, an inviting living area, and an open kitchen with an... $2,395/mo 2 beds 1 bath 731 sq ft 1601 Taylor Ave N | 1601 Taylor Ave N #403, Seattle, WA 98109 Pets welcome \u2022 Laundry in unit \u2022 Parking (530) 968-8088 Send message",
+    "images": [
+      "https://hotpads.com/photo/stream/1817x5c8db0d4.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=d34daec2-04b2-11f2-80cc-9a99288198a6"
+    ],
+    "query_label": "email_hotpads",
+    "lat": 47.6332242,
+    "lon": -122.3461934,
+    "also_on": [
+      "redfin"
+    ],
+    "score": 53,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 7,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Listed as house (+5)",
+          "98m from SR-99 (-13)"
+        ]
+      },
+      "commute": {
+        "score": 19,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+          "7m bike to SLU (+3)",
+          "10m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 20,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$2,645 below target band (+20)"
+        ]
+      },
+      "outdoor": {
+        "score": 0,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "No outdoor space mentioned (0)"
+        ]
+      },
+      "space": {
+        "score": 6,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "1 bath (+1)"
+        ]
+      },
+      "practical": {
+        "score": 1,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Bike storage or garage (+1)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 98,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 2645,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "neighborhood_id": "westlake_qa_east",
+    "neighborhood_tier": 1,
+    "ebike_min": 7,
+    "bus_min": 10,
+    "bus_routes": [
+      "8",
+      "40",
+      "62"
+    ],
+    "distance_miles": 0.69,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=1601+Taylor+Ave+N%2C+Seattle%2C+WA+98109",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1601+Taylor+Ave+N%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1601+Taylor+Ave+N%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6332242,-122.3461934"
+    },
+    "breakdown": [
+      "Listed as house (+5)",
+      "98m from SR-99 (-13)",
+      "Westlake / Queen Anne (East Slope) tier 1 (+13)",
+      "7m bike to SLU (+3)",
+      "10m bus to SLU (+3)",
+      "$2,645 below target band (+20)",
+      "2 beds (2+ preferred, +5)",
+      "1 bath (+1)",
+      "Bike storage or garage (+1)"
+    ]
+  },
+  {
+    "source": "hotpads",
+    "url": "https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad",
+    "title": "720 N 43rd St",
+    "price": 3475,
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1114,
+    "address": "720 N 43rd St",
+    "zip": "98103",
+    "location": "Seattle 98103",
+    "property_type": "townhome",
+    "description": "720 N 43rd St, Seattle, WA 98103 | Townhouse for rent | Townhouse for rent 2026-11-30 00:00:00",
+    "images": [
+      "https://hotpads.com/photo/stream/1276g4cqkg7m3.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=2eb6a0b9-04bc-11f2-929e-b64e013443af",
+      "https://photos.zillowstatic.com/fp/b31e088999a1b76d321e4013670c711e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/1c716b514d1b7a29533b42d21e87ef2b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/807e699ba95ddfe0f01d5ca8d98d0239-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3df8866baab81d432385c089cb79b55c-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b734f4234bb4019a9a85ae317d489e2b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b3b2cc8c8dd6691a495cc274dc6550bf-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/7d2802c06c41687cb7f285696423f4ac-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/4203014d085434bf7e2e7ea6dc526dcf-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/8a6a5a7269427cf3222b2617f902d23d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6cb4c327e9b3355051bdae30be474702-p_e.jpg"
+    ],
+    "query_label": "email_hotpads",
+    "lat": 47.65949,
+    "lon": -122.349075,
+    "also_on": [
+      "zillow"
+    ],
+    "score": 53,
+    "triage_tier": "C",
+    "subscores": {
+      "quiet": {
+        "score": 4,
+        "max": 25,
+        "label": "Quiet",
+        "notes": [
+          "Interior townhome (-2)",
+          "121m from SR-99 (-9)"
+        ]
+      },
+      "commute": {
+        "score": 20,
+        "max": 20,
+        "label": "Commute",
+        "notes": [
+          "Fremont (up to N 50th St) tier 1 (+14)",
+          "12m bike to SLU (+3)",
+          "18m bus to SLU (+3)"
+        ]
+      },
+      "budget": {
+        "score": 10,
+        "max": 20,
+        "label": "Budget",
+        "notes": [
+          "$3,725 in +15-20% stretch band (+10)"
+        ]
+      },
+      "outdoor": {
+        "score": 5,
+        "max": 15,
+        "label": "Outdoor",
+        "notes": [
+          "Summary-only card (neutral +5; open listing to check rooftop)"
+        ]
+      },
+      "space": {
+        "score": 10,
+        "max": 10,
+        "label": "Space",
+        "notes": [
+          "2 beds (2+ preferred, +5)",
+          "2 baths (1.5+ preferred, +3)",
+          "1,114 sqft (+2)"
+        ]
+      },
+      "practical": {
+        "score": 4,
+        "max": 10,
+        "label": "Practical",
+        "notes": [
+          "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+        ]
+      }
+    },
+    "noise_risk": "high",
+    "nearest_highway": "SR-99",
+    "nearest_highway_m": 121,
+    "excluded": false,
+    "outside_target": false,
+    "exclude_reasons": [],
+    "effective_monthly": 3725,
+    "utilities_included": false,
+    "internet_included": false,
+    "neighborhood": "Fremont (up to N 50th St)",
+    "neighborhood_id": "fremont",
+    "neighborhood_tier": 1,
+    "ebike_min": 12,
+    "bus_min": 18,
+    "bus_routes": [
+      "40",
+      "62"
+    ],
+    "distance_miles": 2.39,
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=720+N+43rd+St%2C+Seattle%2C+WA+98103",
+      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=720+N+43rd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=720+N+43rd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
+      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.65949,-122.349075"
+    },
+    "breakdown": [
+      "Interior townhome (-2)",
+      "121m from SR-99 (-9)",
+      "Fremont (up to N 50th St) tier 1 (+14)",
+      "12m bike to SLU (+3)",
+      "18m bus to SLU (+3)",
+      "$3,725 in +15-20% stretch band (+10)",
+      "Summary-only card (neutral +5; open listing to check rooftop)",
+      "2 beds (2+ preferred, +5)",
+      "2 baths (1.5+ preferred, +3)",
+      "1,114 sqft (+2)",
+      "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+    ]
+  },
+  {
     "source": "redfin",
     "url": "https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468",
     "title": "3911 Corliss Ave N",
@@ -1684,8 +1928,8 @@
     ]
   },
   {
-    "source": "zillow",
-    "url": "https://www.zillow.com/homedetails/704-McGraw-St-Seattle-WA-98109/337597445_zpid/",
+    "source": "hotpads",
+    "url": "https://hotpads.com/704-mcgraw-st-seattle-wa-98109-1y6fc38/pad",
     "title": "704 McGraw St",
     "price": 3295,
     "beds": 2.0,
@@ -1694,11 +1938,10 @@
     "address": "704 McGraw St",
     "zip": "98109",
     "location": "Seattle 98109",
-    "lat": 47.63968,
-    "lon": -122.34383,
     "property_type": "house",
     "description": "ABOUT THIS HOME Seattle, WA Rentals Headline \"Spacious 2 Bedroom, 2 bathroom in Prime Seattle Location!\" Description Monthly Rent: $3,295.00 Resident Service Package (RSP): $36.50/month Total Monthly Cost: $3,331.50 (Excluding... $3,295 /mo 2 beds 2 baths 1,023 sq ft 704 McGraw St | 704 McGraw St, Seattle, WA 98109 Laundry in unit \u2022 Parking \u2022 Dishwasher (425) 472-4867 Send message",
     "images": [
+      "https://hotpads.com/photo/stream/4yc4suv3g80cn.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=7f611cb1-04e1-11f2-af46-5a567a134a66",
       "https://photos.zillowstatic.com/fp/544ae663e68258bcedb92d8a3bfd4afe-p_e.jpg",
       "https://photos.zillowstatic.com/fp/d3e53e62f89a3edd4f3b498a04371cac-p_e.jpg",
       "https://photos.zillowstatic.com/fp/d48f62e2aeea70134b96323c4d7d4950-p_e.jpg",
@@ -1710,9 +1953,11 @@
       "https://photos.zillowstatic.com/fp/bcce4fcb3cb14be70ff0496ce2c4e93e-p_e.jpg",
       "https://photos.zillowstatic.com/fp/a3177d743b586df7d3abb5cf7e0b5610-p_e.jpg"
     ],
-    "imported_at": "2026-12-30T22:57:52.500820+00:00",
-    "query_label": "import_zillow",
+    "query_label": "email_hotpads",
+    "lat": 47.63968,
+    "lon": -122.34383,
     "also_on": [
+      "zillow",
       "redfin"
     ],
     "score": 52,
@@ -1936,131 +2181,6 @@
       "3 beds (2+ preferred, +5)",
       "2 baths (1.5+ preferred, +3)",
       "1,440 sqft (+2)",
-      "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-    ]
-  },
-  {
-    "source": "zillow",
-    "url": "https://www.zillow.com/homedetails/720-N-43rd-St-Seattle-WA-98103/337597547_zpid/",
-    "title": "720 N 43rd St",
-    "price": 3550,
-    "beds": 2.0,
-    "baths": 2.0,
-    "sqft": 1114,
-    "address": "720 N 43rd St",
-    "zip": "98103",
-    "location": "Seattle 98103",
-    "lat": 47.65949,
-    "lon": -122.349075,
-    "property_type": "townhome",
-    "description": "720 N 43rd St, Seattle, WA 98103 | Townhouse for rent | Townhouse for rent 2026-11-30 00:00:00",
-    "images": [
-      "https://photos.zillowstatic.com/fp/b31e088999a1b76d321e4013670c711e-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/1c716b514d1b7a29533b42d21e87ef2b-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/807e699ba95ddfe0f01d5ca8d98d0239-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/3df8866baab81d432385c089cb79b55c-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/b734f4234bb4019a9a85ae317d489e2b-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/b3b2cc8c8dd6691a495cc274dc6550bf-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/7d2802c06c41687cb7f285696423f4ac-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/4203014d085434bf7e2e7ea6dc526dcf-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/8a6a5a7269427cf3222b2617f902d23d-p_e.jpg",
-      "https://photos.zillowstatic.com/fp/6cb4c327e9b3355051bdae30be474702-p_e.jpg"
-    ],
-    "imported_at": "2026-12-30T22:57:52.500820+00:00",
-    "query_label": "import_zillow",
-    "score": 52,
-    "triage_tier": "C",
-    "subscores": {
-      "quiet": {
-        "score": 4,
-        "max": 25,
-        "label": "Quiet",
-        "notes": [
-          "Interior townhome (-2)",
-          "121m from SR-99 (-9)"
-        ]
-      },
-      "commute": {
-        "score": 20,
-        "max": 20,
-        "label": "Commute",
-        "notes": [
-          "Fremont (up to N 50th St) tier 1 (+14)",
-          "12m bike to SLU (+3)",
-          "18m bus to SLU (+3)"
-        ]
-      },
-      "budget": {
-        "score": 9,
-        "max": 20,
-        "label": "Budget",
-        "notes": [
-          "$3,800 in +15-20% stretch band (+9)"
-        ]
-      },
-      "outdoor": {
-        "score": 5,
-        "max": 15,
-        "label": "Outdoor",
-        "notes": [
-          "Summary-only card (neutral +5; open listing to check rooftop)"
-        ]
-      },
-      "space": {
-        "score": 10,
-        "max": 10,
-        "label": "Space",
-        "notes": [
-          "2 beds (2+ preferred, +5)",
-          "2 baths (1.5+ preferred, +3)",
-          "1,114 sqft (+2)"
-        ]
-      },
-      "practical": {
-        "score": 4,
-        "max": 10,
-        "label": "Practical",
-        "notes": [
-          "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-        ]
-      }
-    },
-    "noise_risk": "high",
-    "nearest_highway": "SR-99",
-    "nearest_highway_m": 121,
-    "excluded": false,
-    "outside_target": false,
-    "exclude_reasons": [],
-    "effective_monthly": 3800,
-    "utilities_included": false,
-    "internet_included": false,
-    "neighborhood": "Fremont (up to N 50th St)",
-    "neighborhood_id": "fremont",
-    "neighborhood_tier": 1,
-    "ebike_min": 12,
-    "bus_min": 18,
-    "bus_routes": [
-      "40",
-      "62"
-    ],
-    "distance_miles": 2.39,
-    "links": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=720+N+43rd+St%2C+Seattle%2C+WA+98103",
-      "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=720+N+43rd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
-      "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=720+N+43rd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
-      "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.65949,-122.349075"
-    },
-    "breakdown": [
-      "Interior townhome (-2)",
-      "121m from SR-99 (-9)",
-      "Fremont (up to N 50th St) tier 1 (+14)",
-      "12m bike to SLU (+3)",
-      "18m bus to SLU (+3)",
-      "$3,800 in +15-20% stretch band (+9)",
-      "Summary-only card (neutral +5; open listing to check rooftop)",
-      "2 beds (2+ preferred, +5)",
-      "2 baths (1.5+ preferred, +3)",
-      "1,114 sqft (+2)",
       "Summary-only card (neutral +4; check packages, fiber, HVAC)"
     ]
   },
@@ -2307,8 +2427,8 @@
     ]
   },
   {
-    "source": "zillow",
-    "url": "https://www.zillow.com/homedetails/4028-5th-Ave-NE-Seattle-WA-98105/2052888063_zpid/",
+    "source": "hotpads",
+    "url": "https://hotpads.com/4028-5th-ave-ne-seattle-wa-98105-23kxpwr/pad",
     "title": "4028 5th Ave NE",
     "price": 2950,
     "beds": 2.0,
@@ -2317,11 +2437,10 @@
     "address": "4028 5th Ave NE",
     "zip": "98105",
     "location": "Seattle 98105",
-    "lat": 47.656334,
-    "lon": -122.323166,
     "property_type": "house",
     "description": "This single-family home is located at 4028 5th Ave  NE, Seattle, WA. 4028 5th Ave  NE is in Seattle, WA and in ZIP code 98105. This property has 2 bedrooms, 3 bathrooms and approximately 959 sqft of floor space. | 3D VIEW, PET FRIENDLY",
     "images": [
+      "https://hotpads.com/photo/stream/4nkpy07w9wbt6.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=0f801ba9-04a7-11f2-929e-b64e013443af",
       "https://photos.zillowstatic.com/fp/0161e77e35c2f23e7ec5a55418d4bcc6-p_e.jpg",
       "https://photos.zillowstatic.com/fp/a9fa15c1f41f3a9084f42385590f507e-p_e.jpg",
       "https://photos.zillowstatic.com/fp/672e2ad426d94e7412b655d7f8cfd5ab-p_e.jpg",
@@ -2332,14 +2451,14 @@
       "https://photos.zillowstatic.com/fp/8328ef772fbda2c7ec669ffcb70ee4b9-p_e.jpg",
       "https://photos.zillowstatic.com/fp/513c836b309a1a04908078e56dc8b573-p_e.jpg",
       "https://photos.zillowstatic.com/fp/8083c9ead623d13edede84ae7b6c6f06-p_e.jpg",
-      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/0161e77e35c2f23e7ec5a55418d4bcc6-full.jpg",
-      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/a9fa15c1f41f3a9084f42385590f507e-full.jpg"
+      "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/0161e77e35c2f23e7ec5a55418d4bcc6-full.jpg"
     ],
-    "imported_at": "2026-12-30T22:57:52.500820+00:00",
-    "query_label": "import_zillow",
+    "query_label": "email_hotpads",
+    "lat": 47.656334,
+    "lon": -122.323166,
     "also_on": [
-      "trulia",
-      "hotpads"
+      "zillow",
+      "trulia"
     ],
     "score": 47,
     "triage_tier": "C",

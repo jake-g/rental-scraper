@@ -2549,13 +2549,13 @@
     "neighborhood": "Wallingford (South of 40th)",
     "property_type": "house",
     "beds": 2.0,
-    "baths": 2.5,
+    "baths": 3.0,
     "sqft": 959,
     "score": 47,
     "excluded": false,
     "address": "4028 5th Ave NE",
     "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "price_history": [
       {
         "date": "2026-12-30",
@@ -2931,7 +2931,7 @@
     "beds": 3.0,
     "baths": 2.0,
     "sqft": 1136,
-    "score": 42,
+    "score": 43,
     "excluded": true,
     "address": "1422 24th Ave",
     "first_seen": "2026-12-30",
@@ -2940,6 +2940,10 @@
       {
         "date": "2026-12-30",
         "price": 3395
+      },
+      {
+        "date": "2027-01-01",
+        "price": 3295
       }
     ]
   },
@@ -5220,6 +5224,1706 @@
       {
         "date": "2027-01-01",
         "price": 2749
+      }
+    ]
+  },
+  "https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad": {
+    "title": "1601 Taylor Ave N",
+    "source": "hotpads",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 731,
+    "score": 53,
+    "excluded": false,
+    "address": "1601 Taylor Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2395
+      }
+    ]
+  },
+  "https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad": {
+    "title": "720 N 43rd St",
+    "source": "hotpads",
+    "neighborhood": "Fremont (up to N 50th St)",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1114,
+    "score": 53,
+    "excluded": false,
+    "address": "720 N 43rd St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3475
+      }
+    ]
+  },
+  "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=a85fc3bb76c14112bf3b952e7905f7db&_e=HtQi2XV8H9JjXC141yZx38UfaRDfgbJ4I_DE1iNoAEVz_s888WJIUvb-sFy8NYsXpq8X8W5Jqbov_-O5I3Gad2vo6DqjvuzslGJt8EWq1tBaw6jX2zVZQN2UIPAA3P9qIUD7bvEML_YP0D9RJ8d8BKDb6yOXxB1LNISYIUVSQdf1bm0aSGL1TwC4KU9413z1StConSwD69ki8MZ5XdcMJmCzWSY44OAT1nZHXPABW_4-vTa-AKX4Bq905qr0ShRHXn3QrkU1xJKk7aBfRLxPgWi5M56DzSt7q_PvJgbB1HU2penAqlmWAytU3p72ftB6WtdeD9rbQMEXelSTf9v8PDLpC_XxzARJwJ2Nu02XmpGg27a_9yaOrwj4RK0Pl0QINtmJjXDVqJEwZx9cP1Bi_3HZhg3kybLAZrpDqM6fsct8Hqz7DmTK-0XZwhR9HhdvHh5WO1dsiw-ZMph78_fijMaIIDIXGvRB3ZjiZSbelAswi9mT7b8nO1e8Raj3isc37a4RL4g3QIzsc8ivkIU10EMJ0IoCqvbGl1mX5mXV4jrWdkgM37HGtt5vsIZxjjCg_jceYFJgob9otvh_v5obU71Dov4WwtoQBwm2dkfs5hHYMyY-L2xKmBkrvBRunG-7xBKc5Tdww3ZSGbgr4wWDbc-Em06z-x5GsULLE3g0Y-Y%3D": {
+    "title": "6606 Corson Ave S",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": 790,
+    "score": 52,
+    "excluded": true,
+    "address": "6606 Corson Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3099
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/467016137_zpid/": {
+    "title": "10007 Greenwood Ave N",
+    "source": "zillow",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1320,
+    "score": 52,
+    "excluded": true,
+    "address": "10007 Greenwood Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2950
+      }
+    ]
+  },
+  "https://hotpads.com/5254-35th-ave-ne-seattle-wa-98105-1n4hj0x/pad": {
+    "title": "5254 35th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1075,
+    "score": 52,
+    "excluded": true,
+    "address": "5254 35th Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2590
+      }
+    ]
+  },
+  "https://hotpads.com/704-mcgraw-st-seattle-wa-98109-1y6fc38/pad": {
+    "title": "704 McGraw St",
+    "source": "hotpads",
+    "neighborhood": "Westlake / Queen Anne (East Slope)",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1023,
+    "score": 52,
+    "excluded": false,
+    "address": "704 McGraw St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3295
+      }
+    ]
+  },
+  "https://hotpads.com/914-nw-58th-st-seattle-wa-98107-1txdds8/2/pad": {
+    "title": "914 NW 58th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1542,
+    "score": 51,
+    "excluded": true,
+    "address": "914 NW 58th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3095
+      }
+    ]
+  },
+  "https://hotpads.com/4611-s-holden-st-seattle-wa-98118-1n4kt5w/pad": {
+    "title": "4611 S Holden St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 50,
+    "excluded": true,
+    "address": "4611 S Holden St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2550
+      }
+    ]
+  },
+  "https://hotpads.com/8849b-9th-ave-sw-seattle-wa-98106-1xtqzjm/b/pad": {
+    "title": "8849B 9th Ave SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "8849B 9th Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2370
+      }
+    ]
+  },
+  "https://hotpads.com/5319-s-leo-st-seattle-wa-98178-snud6z/pad": {
+    "title": "5319 S Leo St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "5319 S Leo St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2400
+      }
+    ]
+  },
+  "https://hotpads.com/3240-s-edmunds-st-seattle-wa-98118-1n4kpx9/pad": {
+    "title": "3240 S Edmunds St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "3240 S Edmunds St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2495
+      }
+    ]
+  },
+  "https://hotpads.com/7061-16th-ave-sw-seattle-wa-98106-sm904s/pad": {
+    "title": "7061 16th Ave SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "7061 16th Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2495
+      }
+    ]
+  },
+  "https://hotpads.com/7955-20th-ave-sw-seattle-wa-98106-1n4hqd6/pad": {
+    "title": "7955 20th Ave SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "7955 20th Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2350
+      }
+    ]
+  },
+  "https://hotpads.com/10311-stone-ave-n-seattle-wa-98133-23aapqe/pad": {
+    "title": "10311 Stone Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 49,
+    "excluded": true,
+    "address": "10311 Stone Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2500
+      }
+    ]
+  },
+  "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=d2bfbc41cb0446a1910b7c690c981853&_e=pWIOlGYTMovkRRAltGLSzVsf_bu7jdC5JhO9TIQDV1XhiEoY_-AoDSVY40w5SKwZ9IjSL8hDFPSTPXgmhAZ3_LhwG5WzGvT_8fb7qH7LCVAF9QIho3a-uq_jY4_ZErjuW0UlEauJwDjDzWl-q5U0uj6DtAY_m8h6kzVrZsU394Yv-MrV9CatnAutVaLICkdGlBTJZnUHyTTOXPKqFhdEf07NoboGEzBNlRBejvaHXmAFDXPXvbAnO5aQtCGUTP49_V1hoKzYcHWt-OCEIWMIkuSTCNG_TXfEKTtxUn69CNXjc-EoQq5iS-gCsh9HfB4GwXmuJ9ZjbFd5kB68jIiIu0Q7xAtK5YlugTBgAU96eSMD1fL24Ml1D4eIXWTjC-lriBfcj3-HKYEdwzFiPQD-I6ZBXhkRUcS7OTUJVEe7K2VqqnewAvghmhSwCF3danObKaUe3LHB0Ol50U4pvrOo5HGHlp6fDe4pfDj9t59qYtVd4loNQUuheKmUun7Vqmvp6J7w13pe_8EPn2xMOwgUCO4Z76fM4VRFY8EqZtqFq_7c6Bh0Ro_qF1BjD_uFopiah8k9hBvqAA0MpKoR9pp07Xzt9ETne7YyWzvItd7fzQxr6BajfeT3KQm9NuCiQYZ0y_NjzmZMRGtpJm3xJB_kFLs-Wxhr6mVdH1VjlR80cV8%3D": {
+    "title": "2832 S Walden St",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1200,
+    "score": 49,
+    "excluded": true,
+    "address": "2832 S Walden St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2995
+      }
+    ]
+  },
+  "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=0855b50ff7a7439d86c546f937e2c67b&_e=lGQQviu_CykLdFO32ZDzvQIXpT_y6G4c3-Bxc1eewkCin-Tqny7Um2bACx_qiO2WmrOhBDK24J4wzZlBCk1pUxIMdh6L7_ricXZNqHAq5OXR7uEMzsmfYgqjWJF741audpeI4DNBo1Orq00R1KnMLM59JNF6guaJ222O5ZQLqrT5SrYvQ7D3EkZR17546G8usrT3B_1FNI1q-Uf3yLnh17jaolJrA_-6aIHTPfj7vAtOOSDdz6C1TincpJxVlwe564BqXEsBbMgf-RAMgio-woVfuur6clh6dojKfoHB6ekrqQqN3RrsI9AN_LONaJD3nsWu0FsMP9MmjQ3Q2fkTXnn9W67Wjo1aRURicOY09EtcM1dU7sG_xRkxvHMz2ygEzYva-CS9elGlZx3vDzFwDXIi_rfDC8oRYtw4XeWvJTqdXQCU7AuMpPNLEW5XPLnRaa6X96pw-ZpJ8j-NgHfsNWtn6VsOT_pWo5Cvu276vVwLhqyjPNJREHz5JZuo8pafEIB3xXyxGjVV8ELdmnXtVyGsjRv2T-GHcE9aMVjwTO5E2zoXYRfjVEg6xrBBqKVJYD9Pt5BfDMem6c28lYXL3lvNnvQau8IndjFTTBXBw7wWVOvAM2jdP0aAUhThMvq-OC3gyYiqzPUwKhq66tEU76YsEWlIdBHKevI9mOiPulM%3D": {
+    "title": "9458 20th Ave SW",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.0,
+    "sqft": 1128,
+    "score": 49,
+    "excluded": true,
+    "address": "9458 20th Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3050
+      }
+    ]
+  },
+  "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=178fed2d24604f228ca622de5f00bad4&_e=5-Z2VOb2ybyvscGdMwlgPYAfmT4nZaggfvOch5Fe3j1kbA44WMIpcOe4QJ6DlV6Ilm8YCpGKMJ5sHGPOCxlCaBTfMCmKqDu3sdPne-299zI9JB-Tltw_UzRwMagFrPAsc-CLvKgfMHtwo0_UYXPmHyhZgjol-35dfsB7iV0_Z-1Q1ZFXFyti9IBa60k82CSk10TQYCZ3Publ-GcVuDhfzkVeTlYXAOboR2leR-z7W5xSlu0E_CVKo6WG1mAI7lctzULKtnWQYskGkRoc0UrpHtzV1J3P2Tcm7wM1-Tb835yF9EQxWyoMFjTgBVtRkheaBMZQlctZ-zEWRNpaiO_ZN1Su8Nne5y_V1MI1UNb46ZTnDrynKjRgEJ9hDszPK8EJJjvkC_QPCvhmsbXhw2OYbKsKROxLG2DEcR-dv48sx2reo2QVy4hL2P6vDpbCOsjAKnixbC5BiP_lY0Vt4Bm_ROJscqN2r58Y8y3JvXCffX8HEjF4jJI75xk7M-XoaBaJPJbG2V31gFxvRyvQkiXxVi5ddtLXUq186fVOaehfSmWFFAEoaIETK1uoxs3K_vtGSWNWZvNtv4RkpKRdMii4ym_sjTs2DazsCcp1fB-5qaqgpQX8RROU_oy7_B4Qu8LEUuWsAFer37dtHtPgFf4ZwPx7rHOJwQFy4_KH458LGuc%3D": {
+    "title": "3221 Beacon Ave S",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 750,
+    "score": 48,
+    "excluded": true,
+    "address": "3221 Beacon Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3350
+      }
+    ]
+  },
+  "https://hotpads.com/5514-11th-ave-nw-seattle-wa-98107-1z3tu8e/1/pad": {
+    "title": "5514 11th Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "5514 11th Ave NW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2800
+      }
+    ]
+  },
+  "https://hotpads.com/9845-60th-ave-s-seattle-wa-98118-1n4m07s/pad": {
+    "title": "9845 60th Ave S",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "9845 60th Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2750
+      }
+    ]
+  },
+  "https://hotpads.com/14061-24th-ave-ne-seattle-wa-98125-1n4mend/pad": {
+    "title": "14061 24th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "14061 24th Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2650
+      }
+    ]
+  },
+  "https://hotpads.com/9041-4th-ave-nw-seattle-wa-98117-sxqafs/pad": {
+    "title": "9041 4th Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "9041 4th Ave NW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2640
+      }
+    ]
+  },
+  "https://hotpads.com/9642-59th-ave-s-seattle-wa-98118-1n4kzwk/pad": {
+    "title": "9642 59th Ave S",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "9642 59th Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2650
+      }
+    ]
+  },
+  "https://hotpads.com/12723-greenwood-ave-n-seattle-wa-98133-tutcze/b/pad": {
+    "title": "12723 Greenwood Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "12723 Greenwood Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2650
+      }
+    ]
+  },
+  "https://hotpads.com/8449-delridge-way-sw-seattle-wa-98106-1z12ymt/b/pad": {
+    "title": "8449 Delridge Way SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "8449 Delridge Way SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2700
+      }
+    ]
+  },
+  "https://hotpads.com/2110-sw-104th-st-seattle-wa-98146-1n4nm7u/pad": {
+    "title": "2110 SW 104th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "2110 SW 104th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2700
+      }
+    ]
+  },
+  "https://hotpads.com/5563-17th-ave-s-seattle-wa-98108-ssj65b/pad": {
+    "title": "5563 17th Ave S",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 48,
+    "excluded": true,
+    "address": "5563 17th Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2800
+      }
+    ]
+  },
+  "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=d2bfbc41cb0446a1910b7c690c981853&_e=pWIOlGYTMovkRRAltGLSzVsf_bu7jdC5JhO9TIQDV1UBYWEHue2W4YlKWqUQ55TnTqFw8mTpPhaRSQlpw7SoqnCJ84-AYW58bMDqzuxpjo252y2PkPMYV9Y_O24TvOw33kZOXlG-zpxzo-dMb9DSmQLRMP0zUkADLx8Wbz5aDdaLBnG2A5j8_9vXzYJmhxhPCD-BGaz1mjkIEPh_dUAJAZq5636NLRMBrQL_ocVp1Zr2YKiAOg9lDm0Y-7HpzTbtBGQ57g6XRpAOHDEpE4Luh1_Bwzb0B3GZU9QPzZwCK469SYC1gmqJRJoVE4CpbyPb2K2wtbTNcJJL2rtthv-kBQoB4cQJEpTHFLkP1v9tyR-RCDTcyl5gBs4oddHtrnwSNb6PPhTCTAX_LpmGIqwx1226WhZbllzjhAIw3PomCEtuDjy48kopOli7oVNNht-s-tkBy8JmUa-LnlkhrHUlJTaydCwlpuaN0-Ikn65yuBY6wjtTruUW1v9uQ5XDvmjtdQvqwnDULsx4XZAaaOuhbnBvStyhjLBHE8-zGlAPw1NbnxUfjT4FogzV3MmKBBDhq08b_-C_oX4U9yQwYKiB9otJEDkqLJPyU9uR8xlG7_EdXFi22vySlTcSkTJxB09obTtM5I_o5kFFjIUL_cjKkJRsI_vgEiRw6eg2lGZ-qOU%3D": {
+    "title": "501 S Cloverdale St",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.5,
+    "sqft": 750,
+    "score": 48,
+    "excluded": true,
+    "address": "501 S Cloverdale St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2195
+      }
+    ]
+  },
+  "https://hotpads.com/1044-s-donovan-st-seattle-wa-98108-22yjqj0/pad": {
+    "title": "1044 S Donovan St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "1044 S Donovan St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2900
+      }
+    ]
+  },
+  "https://hotpads.com/823-nw-54th-st-seattle-wa-98107-1n4hyn5/d/pad": {
+    "title": "823 NW 54th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1187,
+    "score": 47,
+    "excluded": true,
+    "address": "823 NW 54th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3300
+      }
+    ]
+  },
+  "https://hotpads.com/9053-17th-ave-sw-seattle-wa-98106-ss8kuh/pad": {
+    "title": "9053 17th Ave SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "9053 17th Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2900
+      }
+    ]
+  },
+  "https://hotpads.com/2638-sw-106th-st-seattle-wa-98146-1n4nmjm/pad": {
+    "title": "2638 SW 106th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "2638 SW 106th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2900
+      }
+    ]
+  },
+  "https://hotpads.com/2319-n-113th-pl-seattle-wa-98133-1n4mz22/2319/pad": {
+    "title": "2319 N 113th Pl",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "2319 N 113th Pl",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2950
+      }
+    ]
+  },
+  "https://hotpads.com/11219-greenwood-ave-n-seattle-wa-98133-vy9hp3/c/pad": {
+    "title": "11219 Greenwood Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "11219 Greenwood Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2900
+      }
+    ]
+  },
+  "https://hotpads.com/6727-a-carleton-ave-s-seattle-wa-98108-25khsu9/c/pad": {
+    "title": "11227 Greenwood Ave N #B + more new rentals just dropped in Seattle\r\n (from $2.35K)",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 47,
+    "excluded": true,
+    "address": "",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2850
+      }
+    ]
+  },
+  "https://hotpads.com/4534-33rd-ave-s-seattle-wa-98118-1n4ksz8/pad": {
+    "title": "4534 33rd Ave S",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "4534 33rd Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3150
+      }
+    ]
+  },
+  "https://hotpads.com/713-23rd-ave-seattle-wa-98122-tmz9th/pad": {
+    "title": "713 23rd Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "713 23rd Ave",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3000
+      }
+    ]
+  },
+  "https://hotpads.com/1042-s-donovan-st-seattle-wa-98108-2301chg/1/pad": {
+    "title": "1042 S Donovan St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "1042 S Donovan St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2295
+      }
+    ]
+  },
+  "https://hotpads.com/seattle-wa-98103-2531wvd/pad": {
+    "title": "NW 86th St + more new rentals just dropped in Seattle (from $2.95K)",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3073
+      }
+    ]
+  },
+  "https://hotpads.com/529-ne-100th-st-seattle-wa-98115-2345j45/pad": {
+    "title": "529 NE 100th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 4.0,
+    "baths": 2.0,
+    "sqft": 1600,
+    "score": 46,
+    "excluded": true,
+    "address": "529 NE 100th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3400
+      }
+    ]
+  },
+  "https://hotpads.com/416-nw-65th-st-seattle-wa-98117-1umunrb/pad": {
+    "title": "416 NW 65th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 1.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "416 NW 65th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2295
+      }
+    ]
+  },
+  "https://hotpads.com/2441-nw-61st-st-seattle-wa-98107-1zapnqf/b/pad": {
+    "title": "2441 NW 61st St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "2441 NW 61st St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3095
+      }
+    ]
+  },
+  "https://hotpads.com/4415-42nd-ave-sw-seattle-wa-98116-1z1n8zu/pad": {
+    "title": "4415 42nd Ave SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "4415 42nd Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3099
+      }
+    ]
+  },
+  "https://hotpads.com/533-n-104th-st-seattle-wa-98133-1n4n037/pad": {
+    "title": "533 N 104th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 1.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "533 N 104th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2000
+      }
+    ]
+  },
+  "https://hotpads.com/13056-1st-ave-ne-seattle-wa-98125-1n4mdeu/pad": {
+    "title": "13056 1st Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "13056 1st Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3095
+      }
+    ]
+  },
+  "https://hotpads.com/107-16th-ave-seattle-wa-98122-1mb2xkg/pad": {
+    "title": "107 16th Ave",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 1.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "107 16th Ave",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2400
+      }
+    ]
+  },
+  "https://hotpads.com/3532-ne-125th-st-seattle-wa-98125-szcxv5/pad": {
+    "title": "3532 NE 125th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 46,
+    "excluded": true,
+    "address": "3532 NE 125th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3100
+      }
+    ]
+  },
+  "https://hotpads.com/4032-s-holly-st-seattle-wa-98118-1n4krf8/pad": {
+    "title": "4032 S Holly St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": "4032 S Holly St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3200
+      }
+    ]
+  },
+  "https://hotpads.com/5939-delridge-way-sw-seattle-wa-98106-1n4hnx8/pad": {
+    "title": "5939 Delridge Way SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": "5939 Delridge Way SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3175
+      }
+    ]
+  },
+  "https://www.zillow.com/homedetails/2068090305_zpid/": {
+    "title": "4410 Meridian Ave N",
+    "source": "zillow",
+    "neighborhood": "Outside Target",
+    "property_type": "apartment",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1110,
+    "score": 45,
+    "excluded": true,
+    "address": "4410 Meridian Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3450
+      }
+    ]
+  },
+  "https://hotpads.com/1015-sturgus-ave-s-seattle-wa-98144-23tfaru/a/pad": {
+    "title": "1015 Sturgus Ave S",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": "1015 Sturgus Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3200
+      }
+    ]
+  },
+  "https://hotpads.com/1819-sw-96th-ln-seattle-wa-98106-1wmfjz8/1819/pad": {
+    "title": "1819 SW 96th Ln",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 45,
+    "excluded": true,
+    "address": "1819 SW 96th Ln",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3200
+      }
+    ]
+  },
+  "https://hotpads.com/724-n-89th-st-seattle-wa-98103-25b8pry/pad": {
+    "title": "724 N 89th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1070,
+    "score": 44,
+    "excluded": true,
+    "address": "724 N 89th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/9169-23rd-ave-ne-seattle-wa-98115-1n4k482/pad": {
+    "title": "9169 23rd Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 1.5,
+    "sqft": 840,
+    "score": 44,
+    "excluded": true,
+    "address": "9169 23rd Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2050
+      }
+    ]
+  },
+  "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=be2ae61ce99947648ca47f2fe5c2a60e&_e=6nTmWQR1VCpHaTrT3lkcAxelll9m8-gR-pE_O2P86BVZfwcW93Wp9kLAv8bTQU6COk3XJ1kwkw4wUYsIF1a9NBqalwQLDiJhZzNdvXAQpnUvG7qaNuliv-Sk5QMmP8HLHmqUf9krjqFD1tY6scZSGRi4EnE6S54Z7UT-JjJcY3vzkE-ufi1N6JOWLHK_S1FQgtLlzCpyu9H-ODagHz6kr1qNPhzq9zQ6qn9mlTxGLA3cyw3442DPtvu7ym8kbTWYl3ofx8r3zfOtvhNGX6a5Xcj3lP-4sxF1pPsucsieZe_3n8908yoGFBZwnDXID9bFIvc9UFdj4TuWXz5EF75254ymKi6YsdYmRqZvwbDs7_95JAg0EbFHGu3lktl2-7oQ_Hw5bbUnwCZ9_mbDGHMNJkFFP8mAiaMfCkTuuWjciONk8iozBtWmxg0_qr5nCfz1UZEcN4WdxuVDF50zSeRoWSG-UGe8h6b8fE3VAVriZTdAjbYLeep081XGqio96n5HLYd6qPpXnOLlxM39ZnIfpfqMw8jPBGUdW7_CqdAi84I6FEru_uLKl2aY1fiKTy4b_gL9xzADwrqw4cPCAfwkTLlc62GwDocND-WoewIsfh2DarmqtRBoy7nD2wBmxAiN83i5Afdz1xRg7AkmmHqDsLPvVrZ1Ty9pUvYafFimP9I%3D": {
+    "title": "723 N 100th St",
+    "source": "redfin",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": 1162,
+    "score": 43,
+    "excluded": true,
+    "address": "723 N 100th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3750
+      }
+    ]
+  },
+  "https://hotpads.com/seattle-wa-98107-1n4hxwv/pad": {
+    "title": "NW 86th St + more new rentals just dropped in Seattle (from $2.95K)",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 1.0,
+    "baths": null,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": "",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3112
+      }
+    ]
+  },
+  "https://hotpads.com/9019-stone-ave-n-seattle-wa-98103-w0jgkx/pad": {
+    "title": "9019 Stone Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.5,
+    "sqft": 1250,
+    "score": 43,
+    "excluded": true,
+    "address": "9019 Stone Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2950
+      }
+    ]
+  },
+  "https://hotpads.com/209-nw-56th-st-seattle-wa-98107-1n4hueu/pad": {
+    "title": "209 NW 56th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 1370,
+    "score": 42,
+    "excluded": true,
+    "address": "209 NW 56th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/1515-s-atlantic-st-seattle-wa-98144-sr8pxd/1542/pad": {
+    "title": "1515 S Atlantic St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": "1515 S Atlantic St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3350
+      }
+    ]
+  },
+  "https://hotpads.com/9204-mary-ave-nw-seattle-wa-98117-1z9zsnw/pad": {
+    "title": "9204 Mary Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 2.0,
+    "baths": 2.0,
+    "sqft": 1164,
+    "score": 41,
+    "excluded": true,
+    "address": "9204 Mary Ave NW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3225
+      }
+    ]
+  },
+  "https://hotpads.com/726-n-89th-st-seattle-wa-98103-t7bsff/b/pad": {
+    "title": "726 N 89th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": 3.0,
+    "sqft": 1186,
+    "score": 41,
+    "excluded": true,
+    "address": "726 N 89th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3600
+      }
+    ]
+  },
+  "https://hotpads.com/624-w-emerson-st-seattle-wa-98119-smkwqq/b/pad": {
+    "title": "624 W Emerson St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": "624 W Emerson St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3399
+      }
+    ]
+  },
+  "https://hotpads.com/2010-24th-ave-s-seattle-wa-98144-25h4m2c/seattle-2010/pad": {
+    "title": "2010 24th Ave S",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": "2010 24th Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3349
+      }
+    ]
+  },
+  "https://hotpads.com/11227-greenwood-ave-n-seattle-wa-98133-tutcya/b/pad": {
+    "title": "11227 Greenwood Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 41,
+    "excluded": true,
+    "address": "11227 Greenwood Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3395
+      }
+    ]
+  },
+  "https://hotpads.com/14301-30th-ave-ne-seattle-wa-98125-1n4mer8/pad": {
+    "title": "14301 30th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 4.0,
+    "baths": 3.0,
+    "sqft": null,
+    "score": 40,
+    "excluded": true,
+    "address": "14301 30th Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3750
+      }
+    ]
+  },
+  "https://hotpads.com/12352b-38th-ave-ne-seattle-wa-98125-25k42hv/pad": {
+    "title": "12352B 38th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 40,
+    "excluded": true,
+    "address": "12352B 38th Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3420
+      }
+    ]
+  },
+  "https://hotpads.com/2311-a-48th-ave-sw-seattle-wa-98116-23wg431/pad": {
+    "title": "2311 A 48th Ave SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 40,
+    "excluded": true,
+    "address": "2311 A 48th Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3450
+      }
+    ]
+  },
+  "https://hotpads.com/5042-puget-blvd-sw-seattle-wa-98106-sstupp/pad": {
+    "title": "5042 Puget Blvd SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "5042 Puget Blvd SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3495
+      }
+    ]
+  },
+  "https://hotpads.com/9439-11th-ave-sw-seattle-wa-98106-1n4hsh9/pad": {
+    "title": "9439 11th Ave SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 4.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "9439 11th Ave SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/10041-38th-ave-ne-seattle-wa-98125-252cnvt/pad": {
+    "title": "10041 38th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "10041 38th Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3490
+      }
+    ]
+  },
+  "https://hotpads.com/seattle-wa-98118-smdh57/pad": {
+    "title": "NW 86th St + more new rentals just dropped in Seattle (from $2.95K)",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3469
+      }
+    ]
+  },
+  "https://hotpads.com/seattle-wa-98199-1n4qcwg/pad": {
+    "title": "NW 86th St + more new rentals just dropped in Seattle (from $2.95K)",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3469
+      }
+    ]
+  },
+  "https://hotpads.com/12018-15th-ave-ne-seattle-wa-98125-1n4mbes/pad": {
+    "title": "12018 15th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 4.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "12018 15th Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3500
+      }
+    ]
+  },
+  "https://hotpads.com/2409-s-holgate-st-seattle-wa-98144-wdtrqg/pad": {
+    "title": "2409 S Holgate St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "2409 S Holgate St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3495
+      }
+    ]
+  },
+  "https://hotpads.com/3819-s-cloverdale-st-seattle-wa-98118-1xxmhce/pad": {
+    "title": "3819 S Cloverdale St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "3819 S Cloverdale St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3495
+      }
+    ]
+  },
+  "https://hotpads.com/7902-delridge-way-sw-seattle-wa-98106-ssdbvm/pad": {
+    "title": "7902 Delridge Way SW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 4.0,
+    "baths": null,
+    "sqft": null,
+    "score": 39,
+    "excluded": true,
+    "address": "7902 Delridge Way SW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3465
+      }
+    ]
+  },
+  "https://hotpads.com/723b-n-100th-st-seattle-wa-98133-25kyn1n/pad": {
+    "title": "723B N 100th St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": 3.0,
+    "sqft": 1162,
+    "score": 38,
+    "excluded": true,
+    "address": "723B N 100th St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3750
+      }
+    ]
+  },
+  "https://hotpads.com/5513-20th-ave-ne-seattle-wa-98105-1n4hjc7/pad": {
+    "title": "5513 20th Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": 1.0,
+    "sqft": 2500,
+    "score": 37,
+    "excluded": true,
+    "address": "5513 20th Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3725
+      }
+    ]
+  },
+  "https://hotpads.com/4311a-linden-ave-n-seattle-wa-98103-25cw65t/pad": {
+    "title": "4311A Linden Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "4311A Linden Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3650
+      }
+    ]
+  },
+  "https://hotpads.com/8374-loyal-way-nw-seattle-wa-98199-23u8355/pad": {
+    "title": "8374 Loyal Way NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 36,
+    "excluded": true,
+    "address": "8374 Loyal Way NW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3595
+      }
+    ]
+  },
+  "https://hotpads.com/seattle-wa-98122-238c04v/pad": {
+    "title": "NW 86th St + more new rentals just dropped in Seattle (from $2.95K)",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 2.0,
+    "baths": null,
+    "sqft": null,
+    "score": 35,
+    "excluded": true,
+    "address": "",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3660
+      }
+    ]
+  },
+  "https://hotpads.com/10056-interlake-ave-n-seattle-wa-98133-1n4mqbt/pad": {
+    "title": "10056 Interlake Ave N",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 4.0,
+    "baths": null,
+    "sqft": null,
+    "score": 34,
+    "excluded": true,
+    "address": "10056 Interlake Ave N",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3700
+      }
+    ]
+  },
+  "https://hotpads.com/5213-ravenna-ave-ne-seattle-wa-98105-1n4hhrb/pad": {
+    "title": "5213 Ravenna Ave NE",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 4.0,
+    "baths": null,
+    "sqft": null,
+    "score": 32,
+    "excluded": true,
+    "address": "5213 Ravenna Ave NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3795
+      }
+    ]
+  },
+  "https://hotpads.com/11041-2nd-ave-nw-seattle-wa-98177-skk7x1/pad": {
+    "title": "11041 2nd Ave NW",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 3.0,
+    "baths": null,
+    "sqft": null,
+    "score": 32,
+    "excluded": true,
+    "address": "11041 2nd Ave NW",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3795
+      }
+    ]
+  },
+  "https://hotpads.com/4521-s-mead-st-seattle-wa-98118-1n4kswh/pad": {
+    "title": "4521 S Mead St",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": 5.0,
+    "baths": null,
+    "sqft": null,
+    "score": 32,
+    "excluded": true,
+    "address": "4521 S Mead St",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3800
+      }
+    ]
+  },
+  "https://hotpads.com/408-bellevue-ave-e-seattle-wa-98102-tutbwm/302/pad": {
+    "title": "408 Bellevue Ave E",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 1.0,
+    "baths": 1.0,
+    "sqft": 700,
+    "score": 27,
+    "excluded": true,
+    "address": "408 Bellevue Ave E",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2350
       }
     ]
   }
