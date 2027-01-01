@@ -6926,5 +6926,25 @@
         "price": 2350
       }
     ]
+  },
+  "https://hotpads.com/3221-beacon-ave-s-seattle-wa-98144-1n4nctf/pad": {
+    "title": "3221 Beacon Ave S",
+    "source": "hotpads",
+    "neighborhood": "Outside Target",
+    "property_type": "house",
+    "beds": 2.0,
+    "baths": 1.0,
+    "sqft": 750,
+    "score": 48,
+    "excluded": true,
+    "address": "3221 Beacon Ave S",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 3350
+      }
+    ]
   }
 }

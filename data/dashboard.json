@@ -1,8 +1,8 @@
 {
   "profile": "",
   "profile_name": "seattle_slu_2027_move",
-  "updated_at": "2027-01-01T19:39:55.287840+00:00",
-  "last_attempted_at": "2027-01-01T19:39:55.287840+00:00",
+  "updated_at": "2027-01-01T21:18:58.000614+00:00",
+  "last_attempted_at": "2027-01-01T21:18:58.000614+00:00",
   "last_status": "ok",
   "run_date": "2027-01-01",
   "destination": {
@@ -117,27 +117,27 @@
   ],
   "stats": {
     "date": "2027-01-01",
-    "timestamp": "2027-01-01T19:39:55.287840+00:00",
+    "timestamp": "2027-01-01T21:18:58.000614+00:00",
     "status": "ok",
-    "raw_count": 297,
+    "raw_count": 298,
     "qualified_count": 29,
-    "excluded_count": 268,
-    "new_qualified_count": 3,
+    "excluded_count": 269,
+    "new_qualified_count": 0,
     "top_score": 72,
     "failures": 0,
     "requests": 7,
     "sources": {
-      "craigslist": 74,
-      "redfin": 21,
+      "craigslist": 75,
+      "redfin": 20,
       "zillow": 22,
       "rent_com": 57,
-      "hotpads": 96,
+      "hotpads": 97,
       "trulia": 27
     },
     "email_enabled": true,
     "email_mailbox": "For Rent",
-    "email_scanned": 46,
-    "email_listings": 104,
+    "email_scanned": 1,
+    "email_listings": 105,
     "email_error": null
   },
   "plots": [
@@ -322,6 +322,31 @@
       "email_mailbox": "For Rent",
       "email_scanned": 46,
       "email_listings": 104,
+      "email_error": null
+    },
+    {
+      "date": "2027-01-01",
+      "timestamp": "2027-01-01T21:18:58.000614+00:00",
+      "status": "ok",
+      "raw_count": 298,
+      "qualified_count": 29,
+      "excluded_count": 269,
+      "new_qualified_count": 0,
+      "top_score": 72,
+      "failures": 0,
+      "requests": 7,
+      "sources": {
+        "craigslist": 75,
+        "redfin": 20,
+        "zillow": 22,
+        "rent_com": 57,
+        "hotpads": 97,
+        "trulia": 27
+      },
+      "email_enabled": true,
+      "email_mailbox": "For Rent",
+      "email_scanned": 1,
+      "email_listings": 105,
       "email_error": null
     }
   ],
@@ -2808,7 +2833,7 @@
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1601+Taylor+Ave+N%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
         "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6332242,-122.3461934"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -2943,7 +2968,7 @@
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=720+N+43rd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit",
         "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.65949,-122.349075"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -3205,7 +3230,7 @@
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=704+McGraw+St%2C+Seattle%2C+WA+98109&destination=47.626%2C-122.336&travelmode=transit",
         "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.63968,-122.34383"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -8708,7 +8733,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=6606+Corson+Ave+S%2C+Seattle%2C+WA+98108&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=6606+Corson+Ave+S%2C+Seattle%2C+WA+98108&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -9165,7 +9190,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=10007+Greenwood+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=10007+Greenwood+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -9283,7 +9308,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=5254+35th+Ave+NE%2C+Seattle%2C+WA+98105&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=5254+35th+Ave+NE%2C+Seattle%2C+WA+98105&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -10098,7 +10123,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=914+NW+58th+St%2C+Seattle%2C+WA+98107&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=914+NW+58th+St%2C+Seattle%2C+WA+98107&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -10718,7 +10743,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4611+S+Holden+St%2C+Seattle%2C+WA+98118&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4611+S+Holden+St%2C+Seattle%2C+WA+98118&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -11651,7 +11676,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=8849B+9th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=8849B+9th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -11764,7 +11789,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=5319+S+Leo+St%2C+Seattle%2C+WA+98178&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=5319+S+Leo+St%2C+Seattle%2C+WA+98178&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -11877,7 +11902,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3240+S+Edmunds+St%2C+Seattle%2C+WA+98118&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3240+S+Edmunds+St%2C+Seattle%2C+WA+98118&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -11990,7 +12015,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7061+16th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7061+16th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -12103,7 +12128,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7955+20th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7955+20th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -12216,7 +12241,7 @@
         "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=10311+Stone+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=bicycling",
         "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=10311+Stone+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=transit"
       },
-      "is_new": true,
+      "is_new": false,
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "price_history": [
@@ -12740,5 +12765,5 @@
       ]
     }
   ],
-  "report_markdown": "# Rental Market Report\n\n> **Updated Date:** `2027-01-01`\n> **Source:** `auto-generated`\n> **Tags:** #type/report_analysis #topic/home_living #seattle #rentals\n\nAuto-generated snapshot of active rental screenings and cumulative\nhistory from launch forward. Trend depth grows automatically with each\nscheduled run.\n\n## Snapshot Metrics\n\n| Metric | Value |\n| :--- | :---: |\n| Active qualified listings | `29` |\n| Qualified by source | `zillow: 15, redfin: 7, hotpads: 4, craigslist: 3` |\n| Scanned this run | `297` |\n| Unique listings archived | `346` |\n| Recorded runs | `9` |\n| Top listing score | `72/100` |\n| Median base rent (USD) | `3,475` |\n| Median all-in estimate (USD) | `3,725` |\n| Target all-in band (USD) | `2,800 to 3,500` |\n| Stretch ceiling (USD) | `3,800` |\n\n## Trend Plots\n\n![Screening Volume](data/plots/run_history.svg)\n\n![All-In Cost Versus Score](data/plots/price_vs_score.svg)\n\n![Active Listings by Area](data/plots/neighborhood_counts.svg)\n\n## Active Shortlist\n\n| Score | Tier | Noise | Rent USD | All-In USD | Beds/Baths | Sqft | Neighborhood | Title |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |\n| `72/100` | `A` | `low` | 3,275 | 3,525 | 1/1 | 620 | Fremont (up to N 50th St) | [Sweet house along the canal in Fremont](https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y) |\n| `67/100` | `B` | `moderate (I-5 189m)` | 3,495 | 3,745 | 3/2.5 | 1,509 | Eastlake (West of I-5) | [Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck](https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM) |\n| `66/100` | `B` | `moderate (SR-99 158m)` | 2,250 | 2,500 | 1/1 | 524 | Westlake / Queen Anne (East Slope) | [655 Crockett St](https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079) |\n| `65/100` | `B` | `low` | 3,750 | 4,000 | 2/2 | 1,360 | Fremont (up to N 50th St) | [315 NW 47th St](https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/) |\n| `65/100` | `B` | `high (I-5 195m)` | 2,995 | 3,245 | 2/2 | 1,140 | Eastlake (West of I-5) | [New Construction / Contemporary Townhome in Eastlake](https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N) |\n| `63/100` | `B` | `low` | 3,495 | 3,745 | 3/1 | 1,200 | Volunteer Park (Capitol Hill North) | [1806 E Prospect St](https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/) |\n| `63/100` | `B` | `low` | 3,300 | 3,550 | 2/2 | 1,210 | Fremont (up to N 50th St) | [1918A N 46th St #1](https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/) |\n| `58/100` | `B` | `moderate (SR-99 149m)` | 2,450 | 2,700 | 2/1 | 800 | Fremont (up to N 50th St) | [710 N 41st St](https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723) |\n| `56/100` | `C` | `moderate (I-5 332m)` | 2,495 | 2,745 | 1/1 | 990 | Eastlake (West of I-5) | [126 E Edgar St](https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/) |\n| `55/100` | `C` | `high (SR-99 436m)` | 3,050 | 3,300 | 2/2 | 1,550 | Fremont (up to N 50th St) | [4848 Green Lake Way N #4848](https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/) |\n| `54/100` | `C` | `low` | 3,100 | 3,350 | 1/1 | 1,000 | Queen Anne Proper (Lower / Upper) | [214 W Lee St](https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/) |\n| `53/100` | `C` | `moderate` | 3,500 | 3,750 | 3/2 | 1,420 | Fremont (up to N 50th St) | [4604 Phinney Ave N](https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/) |\n| `53/100` | `C` | `high (SR-99 98m)` | 2,395 | 2,645 | 2/1 | 731 | Westlake / Queen Anne (East Slope) | [1601 Taylor Ave N](https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad) |\n| `53/100` | `C` | `high (SR-99 121m)` | 3,475 | 3,725 | 2/2 | 1,114 | Fremont (up to N 50th St) | [720 N 43rd St](https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad) |\n| `52/100` | `C` | `low` | 3,400 | 3,650 | 1/1 | 1,260 | Wallingford (South of 40th) | [3911 Corliss Ave N](https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468) |\n\n## Neighborhood Benchmarks\n\n| Tier | Neighborhood | Bike Min | Bus Min | Routes | Light Rail |\n| :---: | :--- | :---: | :---: | :--- | :---: |\n| `1` | Eastlake (West of I-5) | `8` | `10` | `70` | No |\n| `1` | Westlake / Queen Anne (East Slope) | `7` | `10` | `8, 40, 62` | No |\n| `1` | Fremont (up to N 50th St) | `12` | `18` | `40, 62` | No |\n| `2` | Volunteer Park (Capitol Hill North) | `14` | `22` | `49, 8` | Yes |\n| `2` | Wallingford (South of 40th) | `15` | `20` | `62` | Yes |\n| `3` | Queen Anne Proper (Lower / Upper) | `16` | `25` | `3, 4, 13` | No |\n\n## Scoring Summary\n\n* **Scale:** Normalized 0 to 100 across Quiet (25), Commute (20), Budget (20), Outdoor (15), Space (10), and Practical (10).\n* **Tiers:** A (72+ top pick), B (58 to 71 worth a tour), C (below 58 borderline).\n* **Utilities:** `250` USD/mo added when utilities are excluded.\n* **Sources:** Craigslist direct scrape plus optional Gmail IMAP alerts for Zillow, Redfin, Rent.com, HotPads, and Trulia.\n"
+  "report_markdown": "# Rental Market Report\n\n> **Updated Date:** `2027-01-01`\n> **Source:** `auto-generated`\n> **Tags:** #type/report_analysis #topic/home_living #seattle #rentals\n\nAuto-generated snapshot of active rental screenings and cumulative\nhistory from launch forward. Trend depth grows automatically with each\nscheduled run.\n\n## Snapshot Metrics\n\n| Metric | Value |\n| :--- | :---: |\n| Active qualified listings | `29` |\n| Qualified by source | `zillow: 15, redfin: 7, hotpads: 4, craigslist: 3` |\n| Scanned this run | `298` |\n| Unique listings archived | `347` |\n| Recorded runs | `10` |\n| Top listing score | `72/100` |\n| Median base rent (USD) | `3,475` |\n| Median all-in estimate (USD) | `3,725` |\n| Target all-in band (USD) | `2,800 to 3,500` |\n| Stretch ceiling (USD) | `3,800` |\n\n## Trend Plots\n\n![Screening Volume](data/plots/run_history.svg)\n\n![All-In Cost Versus Score](data/plots/price_vs_score.svg)\n\n![Active Listings by Area](data/plots/neighborhood_counts.svg)\n\n## Active Shortlist\n\n| Score | Tier | Noise | Rent USD | All-In USD | Beds/Baths | Sqft | Neighborhood | Title |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |\n| `72/100` | `A` | `low` | 3,275 | 3,525 | 1/1 | 620 | Fremont (up to N 50th St) | [Sweet house along the canal in Fremont](https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y) |\n| `67/100` | `B` | `moderate (I-5 189m)` | 3,495 | 3,745 | 3/2.5 | 1,509 | Eastlake (West of I-5) | [Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck](https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM) |\n| `66/100` | `B` | `moderate (SR-99 158m)` | 2,250 | 2,500 | 1/1 | 524 | Westlake / Queen Anne (East Slope) | [655 Crockett St](https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079) |\n| `65/100` | `B` | `low` | 3,750 | 4,000 | 2/2 | 1,360 | Fremont (up to N 50th St) | [315 NW 47th St](https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/) |\n| `65/100` | `B` | `high (I-5 195m)` | 2,995 | 3,245 | 2/2 | 1,140 | Eastlake (West of I-5) | [New Construction / Contemporary Townhome in Eastlake](https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N) |\n| `63/100` | `B` | `low` | 3,495 | 3,745 | 3/1 | 1,200 | Volunteer Park (Capitol Hill North) | [1806 E Prospect St](https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/) |\n| `63/100` | `B` | `low` | 3,300 | 3,550 | 2/2 | 1,210 | Fremont (up to N 50th St) | [1918A N 46th St #1](https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/) |\n| `58/100` | `B` | `moderate (SR-99 149m)` | 2,450 | 2,700 | 2/1 | 800 | Fremont (up to N 50th St) | [710 N 41st St](https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723) |\n| `56/100` | `C` | `moderate (I-5 332m)` | 2,495 | 2,745 | 1/1 | 990 | Eastlake (West of I-5) | [126 E Edgar St](https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/) |\n| `55/100` | `C` | `high (SR-99 436m)` | 3,050 | 3,300 | 2/2 | 1,550 | Fremont (up to N 50th St) | [4848 Green Lake Way N #4848](https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/) |\n| `54/100` | `C` | `low` | 3,100 | 3,350 | 1/1 | 1,000 | Queen Anne Proper (Lower / Upper) | [214 W Lee St](https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/) |\n| `53/100` | `C` | `moderate` | 3,500 | 3,750 | 3/2 | 1,420 | Fremont (up to N 50th St) | [4604 Phinney Ave N](https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/) |\n| `53/100` | `C` | `high (SR-99 98m)` | 2,395 | 2,645 | 2/1 | 731 | Westlake / Queen Anne (East Slope) | [1601 Taylor Ave N](https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad) |\n| `53/100` | `C` | `high (SR-99 121m)` | 3,475 | 3,725 | 2/2 | 1,114 | Fremont (up to N 50th St) | [720 N 43rd St](https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad) |\n| `52/100` | `C` | `low` | 3,400 | 3,650 | 1/1 | 1,260 | Wallingford (South of 40th) | [3911 Corliss Ave N](https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468) |\n\n## Neighborhood Benchmarks\n\n| Tier | Neighborhood | Bike Min | Bus Min | Routes | Light Rail |\n| :---: | :--- | :---: | :---: | :--- | :---: |\n| `1` | Eastlake (West of I-5) | `8` | `10` | `70` | No |\n| `1` | Westlake / Queen Anne (East Slope) | `7` | `10` | `8, 40, 62` | No |\n| `1` | Fremont (up to N 50th St) | `12` | `18` | `40, 62` | No |\n| `2` | Volunteer Park (Capitol Hill North) | `14` | `22` | `49, 8` | Yes |\n| `2` | Wallingford (South of 40th) | `15` | `20` | `62` | Yes |\n| `3` | Queen Anne Proper (Lower / Upper) | `16` | `25` | `3, 4, 13` | No |\n\n## Scoring Summary\n\n* **Scale:** Normalized 0 to 100 across Quiet (25), Commute (20), Budget (20), Outdoor (15), Space (10), and Practical (10).\n* **Tiers:** A (72+ top pick), B (58 to 71 worth a tour), C (below 58 borderline).\n* **Utilities:** `250` USD/mo added when utilities are excluded.\n* **Sources:** Craigslist direct scrape plus optional Gmail IMAP alerts for Zillow, Redfin, Rent.com, HotPads, and Trulia.\n"
 }

@@ -1,16 +1,12 @@
 # Daily Rental Shortlist (2027-01-01)
 
-* **Raw listings fetched:** `297`
+* **Raw listings fetched:** `298`
 * **Qualified listings:** `29`
-* **New qualified today:** `3`
+* **New qualified today:** `0`
 
 ## New Today
 
-| Score | Tier | Noise | Rent USD | All-In USD | Beds/Baths | Sqft | Neighborhood | Title |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| `53/100` | `C` | `high (SR-99 98m)` | 2,395 | 2,645 | 2/1 | 731 | Westlake / Queen Anne (East Slope) | [1601 Taylor Ave N](https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad) |
-| `53/100` | `C` | `high (SR-99 121m)` | 3,475 | 3,725 | 2/2 | 1,114 | Fremont (up to N 50th St) | [720 N 43rd St](https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad) |
-| `52/100` | `C` | `high (SR-99 184m)` | 3,295 | 3,545 | 2/2 | 1,023 | Westlake / Queen Anne (East Slope) | [704 McGraw St](https://hotpads.com/704-mcgraw-st-seattle-wa-98109-1y6fc38/pad) |
+No new qualified listings since the previous run.
 
 ## Active Qualified Listings
 
