@@ -5162,5 +5162,65 @@
         "price": 2250
       }
     ]
+  },
+  "https://www.craigslist.org/view/d/seattle-3bd-25ba-end-unit-townhome/588koW6DXBmWk4W84z5gr4": {
+    "title": "3BD/2.5BA End-Unit Townhome",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "townhome",
+    "beds": 3.0,
+    "baths": 2.5,
+    "sqft": 1450,
+    "score": 57,
+    "excluded": true,
+    "address": "12343 10th PL NE",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2500
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/kirkland-th-ave-ne-th-ave-ne-unit-4b/4WQiDbP4fiafckqE5rAGNY": {
+    "title": "6720 112th Ave NE-6720 112th Ave NE Unit 4B, Kirkland, WA 98033",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 44,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2200
+      }
+    ]
+  },
+  "https://www.craigslist.org/view/d/kirkland-9718-slater-ave-ne-9718-slater/hTqhLeX1XNCU7uavRupjRR": {
+    "title": "9718 Slater Ave NE-9718 Slater Ave NE, Kirkland, WA 98033",
+    "source": "craigslist",
+    "neighborhood": "Outside Target",
+    "property_type": "unknown",
+    "beds": null,
+    "baths": null,
+    "sqft": null,
+    "score": 43,
+    "excluded": true,
+    "address": null,
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "price_history": [
+      {
+        "date": "2027-01-01",
+        "price": 2749
+      }
+    ]
   }
 }

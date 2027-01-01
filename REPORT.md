@@ -14,9 +14,9 @@ scheduled run.
 | :--- | :---: |
 | Active qualified listings | `28` |
 | Qualified by source | `zillow: 18, redfin: 7, craigslist: 3` |
-| Scanned this run | `219` |
-| Unique listings archived | `258` |
-| Recorded runs | `7` |
+| Scanned this run | `221` |
+| Unique listings archived | `261` |
+| Recorded runs | `8` |
 | Top listing score | `72/100` |
 | Median base rent (USD) | `3,495` |
 | Median all-in estimate (USD) | `3,745` |
