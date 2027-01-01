@@ -1,4 +1,4 @@
-# Daily Rental Shortlist (2026-12-31)
+# Daily Rental Shortlist (2027-01-01)
 
 * **Raw listings fetched:** `219`
 * **Qualified listings:** `28`
