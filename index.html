@@ -534,6 +534,165 @@
         color: var(--muted);
       }
 
+      .summary-meta {
+        font-weight: normal;
+        color: var(--muted);
+        font-family: var(--mono);
+        font-size: 11px;
+        margin-left: 8px;
+      }
+
+      .hood-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 10px;
+      }
+
+      .hood-pill {
+        background: var(--card);
+        color: var(--ink);
+        border: 1px solid var(--rule);
+        border-radius: 999px;
+        padding: 4px 10px;
+        font-size: 12px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .hood-pill:hover {
+        background: var(--soft);
+        border-color: var(--rule-strong);
+      }
+
+      .hood-pill.active {
+        background: var(--pine);
+        color: var(--pine-ink);
+        border-color: var(--pine);
+      }
+
+      .hood-pill .count {
+        font-family: var(--mono);
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .hood-pill.active .count {
+        color: var(--pine-ink);
+        opacity: 0.85;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .stat-box {
+        background: var(--soft);
+        border: 1px solid var(--rule);
+        border-radius: 4px;
+        padding: 8px 10px;
+      }
+
+      .stat-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 4px;
+        font-size: 11px;
+      }
+
+      .stat-head strong {
+        color: var(--ink);
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+      }
+
+      .stat-head span {
+        font-family: var(--mono);
+        color: var(--muted);
+      }
+
+      .hist-svg {
+        width: 100%;
+        height: 92px;
+        display: block;
+      }
+
+      .mini-section {
+        margin-bottom: 6px;
+      }
+
+      .mini-section:last-child {
+        margin-bottom: 0;
+      }
+
+      .mini-row {
+        display: grid;
+        grid-template-columns: 62px 1fr 22px;
+        align-items: center;
+        gap: 6px;
+        font-size: 11px;
+        margin: 2px 0;
+        color: var(--muted);
+      }
+
+      .mini-row span:last-child {
+        text-align: right;
+        font-family: var(--mono);
+        color: var(--ink);
+      }
+
+      .mini-track {
+        height: 7px;
+        background: var(--bar);
+        border-radius: 2px;
+        overflow: hidden;
+      }
+
+      .mini-fill {
+        height: 100%;
+        border-radius: 2px;
+        background: var(--pine);
+      }
+
+      .map-wrap {
+        height: 360px;
+        margin-top: 8px;
+        border: 1px solid var(--rule);
+        border-radius: 4px;
+        background: var(--soft);
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .map-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 6px;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .map-legend i {
+        display: inline-block;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        margin-right: 4px;
+        vertical-align: -1px;
+      }
+
       .snippet {
         font-size: 12px;
         color: var(--muted);
@@ -753,6 +912,32 @@
             <label><input type="checkbox" id="showHidden" /> Hidden</label>
           </div>
         </div>
+        <div
+          id="hoodPills"
+          class="hood-pills"
+          aria-label="Quick neighborhood filter"
+        ></div>
+        <details class="guide" id="statsPanel">
+          <summary>
+            Stats<span id="statsSummary" class="summary-meta"></span>
+          </summary>
+          <div id="statsGrid" class="stats-grid"></div>
+        </details>
+        <details class="guide" id="mapPanel">
+          <summary>
+            Map<span id="mapSummary" class="summary-meta"></span>
+          </summary>
+          <div id="listingsMap" class="map-wrap">Open to load map...</div>
+          <div class="map-legend">
+            <span><i style="background: #185432"></i>Tier A (72+)</span>
+            <span><i style="background: #c99714"></i>Tier B (58-71)</span>
+            <span><i style="background: #4a78a8"></i>Tier C (&lt;58)</span>
+            <span
+              ><i style="background: #c0392b; border-radius: 2px"></i>SLU
+              destination</span
+            >
+          </div>
+        </details>
         <details class="guide">
           <summary>How the 0-100 triage score works (hover any pill on a card for details)</summary>
           <div class="guide-grid">

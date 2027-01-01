@@ -7,6 +7,11 @@
   const STORAGE_THEME = "rental_scraper_theme_v1";
 
   let dashboardData = null;
+  let lastFilteredItems = [];
+  let leafletPromise = null;
+  let leafletMap = null;
+  let leafletTileLayer = null;
+  let leafletMarkersLayer = null;
 
   function loadSet(key) {
     try {
@@ -95,6 +100,7 @@
         localStorage.setItem(STORAGE_THEME, "dark");
         btn.textContent = "Light mode";
       }
+      updateMapTiles();
     });
   }
 
@@ -324,12 +330,11 @@
     const onlyStarred = document.getElementById("onlyStarred").checked;
     const showHidden = document.getElementById("showHidden").checked;
 
-    let items = (dashboardData.listings || []).filter((item) => {
+    let baseItems = (dashboardData.listings || []).filter((item) => {
       if (!showHidden && hidden.has(item.url)) return false;
       if (onlyQuiet && item.noise_risk === "high") return false;
       if (onlyNew && !item.is_new) return false;
       if (onlyStarred && !starred.has(item.url)) return false;
-      if (hood && item.neighborhood !== hood) return false;
       if (sourceFilter && item.source !== sourceFilter) return false;
       if (minBeds > 0 && Number(item.beds || 0) < minBeds) return false;
       if (
@@ -355,6 +360,11 @@
       return true;
     });
 
+    renderHoodPills(baseItems, hood);
+    let items = hood
+      ? baseItems.filter((item) => item.neighborhood === hood)
+      : baseItems;
+
     items = items.slice().sort((a, b) => {
       if (sortBy === "quiet") {
         return (((b.subscores || {}).quiet || {}).score ?? -1) - (((a.subscores || {}).quiet || {}).score ?? -1);
@@ -378,6 +388,14 @@
       }
       return (b.score ?? -999) - (a.score ?? -999);
     });
+
+    lastFilteredItems = items;
+    renderStats(items);
+    updateMapSummary(items);
+    const mapPanel = document.getElementById("mapPanel");
+    if (mapPanel && mapPanel.open) {
+      renderMap(items);
+    }
 
     const container = document.getElementById("listingsContainer");
     if (!items.length) {
@@ -419,6 +437,423 @@
         renderListings();
       });
     });
+  }
+
+  function medianVal(values) {
+    if (!values.length) return null;
+    const sorted = values.slice().sort((a, b) => a - b);
+    const mid = Math.floor(sorted.length / 2);
+    return sorted.length % 2
+      ? sorted[mid]
+      : (sorted[mid - 1] + sorted[mid]) / 2;
+  }
+
+  function shortHoodName(name) {
+    return String(name || "")
+      .replace(/\s*\([^)]*\)\s*/g, "")
+      .replace("Westlake / Queen Anne", "Westlake / QA")
+      .replace("Queen Anne Proper", "Queen Anne")
+      .trim();
+  }
+
+  function renderHoodPills(baseItems, activeHood) {
+    const host = document.getElementById("hoodPills");
+    if (!host || !dashboardData) return;
+    const counts = new Map();
+    baseItems.forEach((item) => {
+      const key = item.neighborhood || "Other";
+      counts.set(key, (counts.get(key) || 0) + 1);
+    });
+
+    const buttons = [
+      { value: "", label: "All", count: baseItems.length },
+    ];
+    const seen = new Set();
+    (dashboardData.neighborhoods || []).forEach((h) => {
+      if (seen.has(h.name)) return;
+      seen.add(h.name);
+      buttons.push({
+        value: h.name,
+        label: shortHoodName(h.name),
+        count: counts.get(h.name) || 0,
+      });
+    });
+
+    host.innerHTML = buttons
+      .map(
+        (b) =>
+          `<button type="button" class="hood-pill${
+            b.value === activeHood ? " active" : ""
+          }" data-hood="${esc(b.value)}">${esc(
+            b.label
+          )} <span class="count">${b.count}</span></button>`
+      )
+      .join("");
+
+    host.querySelectorAll("button.hood-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sel = document.getElementById("filterHood");
+        sel.value = btn.dataset.hood === activeHood ? "" : btn.dataset.hood;
+        renderListings();
+      });
+    });
+  }
+
+  function buildHistogramSvg(bins) {
+    const w = 220;
+    const h = 92;
+    const padL = 6;
+    const padR = 6;
+    const padT = 16;
+    const padB = 20;
+    const plotW = w - padL - padR;
+    const plotH = h - padT - padB;
+    const maxCount = Math.max(1, ...bins.map((b) => b.count));
+    const slotW = plotW / Math.max(1, bins.length);
+    const barW = Math.max(8, slotW - 5);
+
+    const parts = [
+      `<line x1="${padL}" y1="${padT + plotH}" x2="${w - padR}" y2="${
+        padT + plotH
+      }" stroke="var(--rule-strong)" stroke-width="1"/>`,
+    ];
+
+    bins.forEach((b, idx) => {
+      const cx = padL + slotW * idx + slotW / 2;
+      const bh = b.count ? Math.max(3, (b.count / maxCount) * plotH) : 0;
+      const y = padT + plotH - bh;
+      const tip = `${b.rangeLabel}: ${b.count} listing${
+        b.count === 1 ? "" : "s"
+      }`;
+      parts.push(
+        `<rect x="${(cx - barW / 2).toFixed(1)}" y="${y.toFixed(
+          1
+        )}" width="${barW.toFixed(1)}" height="${bh.toFixed(
+          1
+        )}" rx="2" fill="${b.color}"><title>${esc(tip)}</title></rect>`
+      );
+      if (b.count > 0) {
+        parts.push(
+          `<text x="${cx.toFixed(1)}" y="${(y - 3).toFixed(
+            1
+          )}" text-anchor="middle" font-size="9" font-family="var(--mono)" fill="var(--ink)">${
+            b.count
+          }</text>`
+        );
+      }
+      parts.push(
+        `<text x="${cx.toFixed(1)}" y="${
+          h - 5
+        }" text-anchor="middle" font-size="8.5" font-family="var(--mono)" fill="var(--muted)">${esc(
+          b.label
+        )}</text>`
+      );
+    });
+
+    return `<svg class="hist-svg" viewBox="0 0 ${w} ${h}" role="img">${parts.join(
+      ""
+    )}</svg>`;
+  }
+
+  function renderStats(items) {
+    const summaryEl = document.getElementById("statsSummary");
+    const gridEl = document.getElementById("statsGrid");
+    const panel = document.getElementById("statsPanel");
+    if (!summaryEl || !gridEl || !panel) return;
+
+    const allIns = items
+      .map((i) => Number(i.effective_monthly))
+      .filter((v) => Number.isFinite(v) && v > 0);
+    const scores = items
+      .map((i) => Number(i.score))
+      .filter((v) => Number.isFinite(v));
+    const sqfts = items
+      .map((i) => Number(i.sqft))
+      .filter((v) => Number.isFinite(v) && v > 0);
+    const ppsf = items
+      .filter((i) => i.price > 0 && i.sqft > 0)
+      .map((i) => i.price / i.sqft);
+
+    const medAllIn = medianVal(allIns);
+    const medScore = medianVal(scores);
+    const medSqft = medianVal(sqfts);
+    const medPpsf = medianVal(ppsf);
+
+    if (!items.length) {
+      summaryEl.textContent = "0 shown";
+      if (panel.open) {
+        gridEl.innerHTML = `<div style="color:var(--muted);">No listings match the current filters.</div>`;
+      }
+      return;
+    }
+
+    summaryEl.textContent = [
+      `${items.length} shown`,
+      medAllIn !== null ? `med ${fmtMoney(Math.round(medAllIn))}/mo` : null,
+      medScore !== null ? `score ${Math.round(medScore)}` : null,
+      medSqft !== null ? `${Math.round(medSqft).toLocaleString()} sqft` : null,
+      medPpsf !== null ? `$${medPpsf.toFixed(2)}/sqft` : null,
+    ]
+      .filter(Boolean)
+      .join(" · ");
+
+    if (!panel.open) return;
+
+    const rentEdges = [0, 2750, 3000, 3250, 3500, 3750, 4000, Infinity];
+    const rentLabels = ["<2.75k", "2.75", "3.0", "3.25", "3.5", "3.75", "4k+"];
+    const rentRanges = [
+      "Under $2,750",
+      "$2,750-$2,999",
+      "$3,000-$3,249",
+      "$3,250-$3,499",
+      "$3,500-$3,749",
+      "$3,750-$3,999",
+      "$4,000+",
+    ];
+    const rentBins = rentLabels.map((label, idx) => {
+      const lo = rentEdges[idx];
+      const hi = rentEdges[idx + 1];
+      const color =
+        lo >= 3750
+          ? "var(--bad-fg)"
+          : lo >= 3500
+          ? "#c99714"
+          : "var(--pine)";
+      return {
+        label,
+        rangeLabel: rentRanges[idx],
+        color,
+        count: allIns.filter((v) => v >= lo && v < hi).length,
+      };
+    });
+
+    const scoreEdges = [0, 40, 50, 58, 65, 72, Infinity];
+    const scoreLabels = ["<40", "40s", "50-57", "58-64", "65-71", "72+"];
+    const scoreBins = scoreLabels.map((label, idx) => {
+      const lo = scoreEdges[idx];
+      const hi = scoreEdges[idx + 1];
+      const color =
+        lo >= 72 ? "var(--good-fg)" : lo >= 58 ? "#c99714" : "#4a78a8";
+      return {
+        label,
+        rangeLabel: `Score ${label}`,
+        color,
+        count: scores.filter((v) => v >= lo && v < hi).length,
+      };
+    });
+
+    const sqftEdges = [0, 800, 1000, 1200, 1400, 1600, Infinity];
+    const sqftLabels = ["<800", "800", "1.0k", "1.2k", "1.4k", "1.6k+"];
+    const sqftRanges = [
+      "Under 800 sqft",
+      "800-999 sqft",
+      "1,000-1,199 sqft",
+      "1,200-1,399 sqft",
+      "1,400-1,599 sqft",
+      "1,600+ sqft",
+    ];
+    const sqftBins = sqftLabels.map((label, idx) => {
+      const lo = sqftEdges[idx];
+      const hi = sqftEdges[idx + 1];
+      return {
+        label,
+        rangeLabel: sqftRanges[idx],
+        color: "var(--pine)",
+        count: sqfts.filter((v) => v >= lo && v < hi).length,
+      };
+    });
+
+    function miniBars(entries) {
+      const max = Math.max(1, ...entries.map((e) => e.count));
+      return entries
+        .map(
+          (e) =>
+            `<div class="mini-row"><span>${esc(
+              e.label
+            )}</span><div class="mini-track"><div class="mini-fill" style="width:${Math.round(
+              (e.count / max) * 100
+            )}%;background:${e.color || "var(--pine)"}"></div></div><span>${
+              e.count
+            }</span></div>`
+        )
+        .join("");
+    }
+
+    const bedCounts = [
+      { label: "1 bd", count: items.filter((i) => Number(i.beds) === 1).length },
+      { label: "2 bd", count: items.filter((i) => Number(i.beds) === 2).length },
+      { label: "3 bd", count: items.filter((i) => Number(i.beds) === 3).length },
+      { label: "4+ bd", count: items.filter((i) => Number(i.beds) >= 4).length },
+    ];
+    const noiseCounts = [
+      {
+        label: "Quiet",
+        count: items.filter((i) => i.noise_risk === "low").length,
+        color: "var(--good-fg)",
+      },
+      {
+        label: "Moderate",
+        count: items.filter((i) => i.noise_risk === "moderate").length,
+        color: "#c99714",
+      },
+      {
+        label: "High",
+        count: items.filter((i) => i.noise_risk === "high").length,
+        color: "var(--bad-fg)",
+      },
+    ];
+
+    gridEl.innerHTML = `
+      <div class="stat-box">
+        <div class="stat-head"><strong>All-In Rent</strong><span>med ${
+          medAllIn !== null ? fmtMoney(Math.round(medAllIn)) : "n/a"
+        }</span></div>
+        ${buildHistogramSvg(rentBins)}
+      </div>
+      <div class="stat-box">
+        <div class="stat-head"><strong>Score (0-100)</strong><span>med ${
+          medScore !== null ? Math.round(medScore) : "n/a"
+        }</span></div>
+        ${buildHistogramSvg(scoreBins)}
+      </div>
+      <div class="stat-box">
+        <div class="stat-head"><strong>Size (sqft)</strong><span>med ${
+          medSqft !== null ? Math.round(medSqft).toLocaleString() : "n/a"
+        }</span></div>
+        ${buildHistogramSvg(sqftBins)}
+      </div>
+      <div class="stat-box">
+        <div class="stat-head"><strong>Beds / Noise</strong><span>${
+          medPpsf !== null ? `$${medPpsf.toFixed(2)}/sf` : ""
+        }</span></div>
+        <div class="mini-section">${miniBars(bedCounts)}</div>
+        <div class="mini-section">${miniBars(noiseCounts)}</div>
+      </div>`;
+  }
+
+  function updateMapSummary(items) {
+    const el = document.getElementById("mapSummary");
+    if (!el) return;
+    const plotted = items.filter(
+      (i) => i.lat !== null && i.lat !== undefined && i.lon !== null && i.lon !== undefined
+    ).length;
+    el.textContent = `${plotted} of ${items.length} plotted`;
+  }
+
+  function ensureLeaflet() {
+    if (window.L) return Promise.resolve(window.L);
+    if (leafletPromise) return leafletPromise;
+    leafletPromise = new Promise((resolve, reject) => {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+      document.head.appendChild(link);
+
+      const script = document.createElement("script");
+      script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+      script.async = true;
+      script.onload = () => resolve(window.L);
+      script.onerror = () => reject(new Error("Could not load Leaflet map library"));
+      document.head.appendChild(script);
+    });
+    return leafletPromise;
+  }
+
+  function updateMapTiles() {
+    if (!leafletMap || !window.L) return;
+    const isDark =
+      document.documentElement.getAttribute("data-theme") === "dark";
+    const url = isDark
+      ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+      : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
+    if (leafletTileLayer) {
+      leafletMap.removeLayer(leafletTileLayer);
+    }
+    leafletTileLayer = window.L.tileLayer(url, {
+      attribution: "&copy; OpenStreetMap &copy; CARTO",
+      maxZoom: 19,
+    }).addTo(leafletMap);
+  }
+
+  async function renderMap(items) {
+    const host = document.getElementById("listingsMap");
+    if (!host) return;
+    let L;
+    try {
+      L = await ensureLeaflet();
+    } catch (err) {
+      host.textContent = err.message;
+      return;
+    }
+
+    if (!leafletMap) {
+      host.textContent = "";
+      host.style.display = "block";
+      leafletMap = L.map(host, { scrollWheelZoom: false }).setView(
+        [47.648, -122.345],
+        13
+      );
+      updateMapTiles();
+      leafletMarkersLayer = L.layerGroup().addTo(leafletMap);
+    }
+
+    leafletMarkersLayer.clearLayers();
+    const bounds = [];
+
+    const dest = dashboardData && dashboardData.destination;
+    if (dest && dest.lat !== undefined && dest.lon !== undefined) {
+      const destIcon = L.divIcon({
+        className: "dest-pin",
+        html: `<div style="width:12px;height:12px;background:#c0392b;border:2px solid #fff;border-radius:2px;box-shadow:0 1px 3px rgba(0,0,0,.4);"></div>`,
+        iconSize: [12, 12],
+        iconAnchor: [6, 6],
+      });
+      L.marker([dest.lat, dest.lon], { icon: destIcon })
+        .bindPopup(`<strong>${esc(dest.name || "Destination")}</strong>`)
+        .addTo(leafletMarkersLayer);
+      bounds.push([dest.lat, dest.lon]);
+    }
+
+    items.forEach((item) => {
+      if (
+        item.lat === null ||
+        item.lat === undefined ||
+        item.lon === null ||
+        item.lon === undefined
+      ) {
+        return;
+      }
+      const score = Number(item.score ?? 0);
+      const color =
+        score >= 72 ? "#185432" : score >= 58 ? "#c99714" : "#4a78a8";
+      const beds = item.beds !== null && item.beds !== undefined ? `${item.beds}bd` : "?bd";
+      const baths = item.baths !== null && item.baths !== undefined ? `${item.baths}ba` : "?ba";
+      const popup = `
+        <div style="font-size:12px;line-height:1.35;min-width:170px;">
+          <strong>${esc(item.title)}</strong><br/>
+          Score <strong>${esc(score)}</strong> · ${esc(fmtMoney(item.price))}/mo (all-in ${esc(fmtMoney(item.effective_monthly))})<br/>
+          ${esc(beds)} / ${esc(baths)} · ${esc(shortHoodName(item.neighborhood))}<br/>
+          <a href="${esc(item.url)}" target="_blank" rel="noopener">Open listing</a>
+        </div>`;
+      L.circleMarker([item.lat, item.lon], {
+        radius: 7,
+        fillColor: color,
+        color: "#ffffff",
+        weight: 1.5,
+        fillOpacity: 0.92,
+      })
+        .bindPopup(popup)
+        .addTo(leafletMarkersLayer);
+      bounds.push([item.lat, item.lon]);
+    });
+
+    setTimeout(() => {
+      if (!leafletMap) return;
+      leafletMap.invalidateSize();
+      if (bounds.length) {
+        leafletMap.fitBounds(bounds, { padding: [24, 24], maxZoom: 15 });
+      }
+    }, 50);
   }
 
   function renderSimpleMarkdown(md) {
@@ -685,6 +1120,15 @@
       banner.textContent = `Last scrape attempt (${dashboardData.last_attempted_at}) returned status: ${dashboardData.last_status}. Showing prior preserved listings.`;
       banner.classList.add("show");
     }
+
+    document.getElementById("statsPanel").addEventListener("toggle", () => {
+      renderStats(lastFilteredItems);
+    });
+    document.getElementById("mapPanel").addEventListener("toggle", () => {
+      if (document.getElementById("mapPanel").open) {
+        renderMap(lastFilteredItems);
+      }
+    });
 
     renderKpis(dashboardData);
     populateNeighborhoodFilter(dashboardData);
