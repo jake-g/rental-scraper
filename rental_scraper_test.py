@@ -261,6 +261,85 @@ def test_email_scraper_parses_rentals_and_skips_for_sale() -> None:
   assert len(items[0]["images"]) == 1
 
 
+def test_email_scraper_handles_zillow_digest_hotpads_and_tracking() -> None:
+  zillow_digest = """
+  <div>
+    <a href="https://click.mail.zillow.com/f/a/x?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fview-all_target%2Fabc">
+      See all matching results
+    </a>
+    <a href="https://click.mail.zillow.com/f/a/y?target=https%3A%2F%2Fwww.zillow.com%2Fattr%2Femail%2Fproperty-notifications%2Fzpid_target%2F123456789_zpid%2Fabc">
+      $3,400/mo 2 bd | 2 ba | 1,075 sqft 100 Pine St, Seattle, WA
+    </a>
+  </div>
+  """
+  z_items = email_scraper.parse_alert_email_html(
+      zillow_digest,
+      sender='"Zillow" <instant-updates@mail.zillow.com>',
+      min_rent=1800,
+      max_rent=4200,
+  )
+  assert len(z_items) == 1
+  assert z_items[0]["address"] == "100 Pine St"
+  assert (
+      z_items[0]["url"]
+      == "https://www.zillow.com/homedetails/123456789_zpid/"
+  )
+
+  hotpads_html = """
+  <div>
+    <a href="https://hotpads.com/user/searches?nid=1">saved search</a>
+    <span>$2000-$3800 1 Bed+</span>
+    <a href="https://hotpads.com/200-oak-ave-seattle-wa-98103-abc/b/pad?nid=1">
+      $3,200/mo 2 beds 200 Oak Ave, Seattle, WA 98103
+    </a>
+    <a href="https://hotpads.com/200-oak-ave-seattle-wa-98103-abc/b/pad?nid=2">
+      View listing
+    </a>
+    <a href="https://hotpads.com/mobile-apps/ios?nid=1">iPhone</a>
+  </div>
+  """
+  h_items = email_scraper.parse_alert_email_html(
+      hotpads_html,
+      sender='"HotPads" <searches@alerts.hotpads.com>',
+      min_rent=1800,
+      max_rent=4200,
+  )
+  assert len(h_items) == 1
+  assert h_items[0]["price"] == 3200
+  assert h_items[0]["url"] == (
+      "https://hotpads.com/200-oak-ave-seattle-wa-98103-abc/b/pad"
+  )
+
+  redfin_html = """
+  <table><tr><td>
+    <img src="https://ssl.cdn-redfin.com/photo/rent/sample/genRu.0_2.jpg" />
+    <table>
+      <tr><td>$3,100/mo 3 Beds 2 Baths 1,200 Sq. Ft. Townhouse</td></tr>
+      <tr><td>
+        <a href="https://redmail3.redfin.com/a/click?_t=1&_e=abc">
+          300 Cedar Way N, Seattle, WA 98103
+        </a>
+        <a href="https://redmail3.redfin.com/a/click?_t=1&_e=def">
+          View Details
+        </a>
+      </td></tr>
+    </table>
+  </td></tr></table>
+  """
+  r_items = email_scraper.parse_alert_email_html(
+      redfin_html,
+      sender="Redfin <listings@rentals.redfin.com>",
+      min_rent=1800,
+      max_rent=4200,
+  )
+  assert len(r_items) == 1
+  assert r_items[0]["source"] == "redfin"
+  assert r_items[0]["price"] == 3100
+  assert r_items[0]["address"] == "300 Cedar Way N"
+  assert r_items[0]["property_type"] == "townhome"
+  assert len(r_items[0]["images"]) == 1
+
+
 def test_import_html_zillow_and_redfin_parsers() -> None:
   z_html = """
   <html><script id="__NEXT_DATA__">

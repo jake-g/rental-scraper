@@ -45,7 +45,7 @@ jobs:
           NTFY_MIN_SCORE: ${{ secrets.NTFY_MIN_SCORE }}
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          GMAIL_MAILBOX: ${{ secrets.GMAIL_MAILBOX }}
+          GMAIL_MAILBOX: ${{ secrets.GMAIL_MAILBOX || 'For Rent' }}
         run: python run_daily.py --delay 1.5 --max-details 60
 
       - name: Commit updated data artifacts

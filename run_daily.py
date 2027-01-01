@@ -503,6 +503,10 @@ def main() -> None:
         "failures": req_stats["failures"],
         "requests": req_stats["requests"],
         "email_enabled": email_stats.get("enabled", False),
+        "email_mailbox": email_stats.get("mailbox"),
+        "email_scanned": email_stats.get("emails_scanned", 0),
+        "email_listings": email_stats.get("listings_found", 0),
+        "email_error": email_stats.get("error"),
     }
     with history_path.open("a", encoding="utf-8") as handle:
       handle.write(json.dumps(summary) + "\n")
@@ -550,6 +554,10 @@ def main() -> None:
       "requests": req_stats["requests"],
       "sources": source_counts,
       "email_enabled": email_stats.get("enabled", False),
+      "email_mailbox": email_stats.get("mailbox"),
+      "email_scanned": email_stats.get("emails_scanned", 0),
+      "email_listings": email_stats.get("listings_found", 0),
+      "email_error": email_stats.get("error"),
   }
   if not args.regenerate_only or not history_path.exists():
     with history_path.open("a", encoding="utf-8") as handle:
