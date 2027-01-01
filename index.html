@@ -661,27 +661,120 @@
       }
 
       .map-wrap {
-        height: 360px;
         margin-top: 8px;
         border: 1px solid var(--rule);
         border-radius: 4px;
         background: var(--soft);
+        padding: 8px;
+      }
+
+      .map-stage {
         position: relative;
-        z-index: 1;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--muted);
+        width: 100%;
+        max-width: 680px;
+        aspect-ratio: 1037 / 908;
+        margin: 0 auto;
+        overflow: hidden;
+        border-radius: 3px;
+        border: 1px solid var(--rule);
+        background: var(--bar);
+      }
+
+      .map-img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        user-select: none;
+        pointer-events: none;
+      }
+
+      html[data-theme="dark"] .map-img {
+        filter: invert(0.92) hue-rotate(180deg) brightness(0.86) contrast(0.95);
+      }
+
+      .map-pins {
+        position: absolute;
+        inset: 0;
+      }
+
+      .map-pin {
+        position: absolute;
+        width: 15px;
+        height: 15px;
+        padding: 0;
+        border-radius: 50%;
+        border: 2px solid #ffffff;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+        transform: translate(-50%, -50%);
+        cursor: pointer;
+        transition: transform 0.12s ease;
+        z-index: 2;
+      }
+
+      .map-pin:hover,
+      .map-pin.is-active {
+        transform: translate(-50%, -50%) scale(1.4);
+        z-index: 4;
+      }
+
+      .map-pin.is-dest {
+        width: 13px;
+        height: 13px;
+        border-radius: 2px;
+        background: #c0392b;
+        z-index: 3;
+      }
+
+      .map-popup {
+        position: absolute;
+        left: 10px;
+        bottom: 10px;
+        right: 10px;
+        max-width: 340px;
+        background: var(--card);
+        color: var(--ink);
+        border: 1px solid var(--rule-strong);
+        border-radius: 4px;
+        padding: 8px 10px;
         font-size: 12px;
+        line-height: 1.35;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+        z-index: 10;
+      }
+
+      .map-popup-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 2px;
+      }
+
+      .map-popup-close {
+        background: transparent;
+        border: none;
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1;
+        cursor: pointer;
+        padding: 0 2px;
       }
 
       .map-legend {
         display: flex;
         flex-wrap: wrap;
-        gap: 12px;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px 12px;
         margin-top: 6px;
         font-size: 11px;
         color: var(--muted);
+      }
+
+      .map-legend-items {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
       }
 
       .map-legend i {
@@ -927,15 +1020,29 @@
           <summary>
             Map<span id="mapSummary" class="summary-meta"></span>
           </summary>
-          <div id="listingsMap" class="map-wrap">Open to load map...</div>
+          <div id="listingsMap" class="map-wrap">
+            <div class="map-stage" id="mapStage">
+              <img
+                src="data/seattle_map.png"
+                alt="Static map of central Seattle around Lake Union"
+                class="map-img"
+                loading="lazy"
+              />
+              <div id="mapPins" class="map-pins"></div>
+              <div id="mapPopup" class="map-popup" hidden></div>
+            </div>
+          </div>
           <div class="map-legend">
-            <span><i style="background: #185432"></i>Tier A (72+)</span>
-            <span><i style="background: #c99714"></i>Tier B (58-71)</span>
-            <span><i style="background: #4a78a8"></i>Tier C (&lt;58)</span>
-            <span
-              ><i style="background: #c0392b; border-radius: 2px"></i>SLU
-              destination</span
-            >
+            <div class="map-legend-items">
+              <span><i style="background: #185432"></i>Tier A (72+)</span>
+              <span><i style="background: #c99714"></i>Tier B (58-71)</span>
+              <span><i style="background: #4a78a8"></i>Tier C (&lt;58)</span>
+              <span
+                ><i style="background: #c0392b; border-radius: 2px"></i>SLU
+                destination</span
+              >
+            </div>
+            <span>Static map &copy; OpenStreetMap contributors</span>
           </div>
         </details>
         <details class="guide">

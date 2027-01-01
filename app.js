@@ -8,10 +8,15 @@
 
   let dashboardData = null;
   let lastFilteredItems = [];
-  let leafletPromise = null;
-  let leafletMap = null;
-  let leafletTileLayer = null;
-  let leafletMarkersLayer = null;
+
+  // Exact Web Mercator pixel bounds for data/seattle_map.png (zoom 14).
+  const MAP_BOUNDS = {
+    z: 14,
+    wx1: 671287,
+    wy1: 1463711,
+    width: 1037,
+    height: 908,
+  };
 
   function loadSet(key) {
     try {
@@ -100,7 +105,6 @@
         localStorage.setItem(STORAGE_THEME, "dark");
         btn.textContent = "Light mode";
       }
-      updateMapTiles();
     });
   }
 
@@ -731,87 +735,87 @@
       </div>`;
   }
 
+  function projectLatLon(lat, lon) {
+    const scale = Math.pow(2, MAP_BOUNDS.z) * 256;
+    const wx = ((lon + 180) / 360) * scale;
+    const latRad = (lat * Math.PI) / 180;
+    const wy =
+      ((1 - Math.log(Math.tan(latRad) + 1 / Math.cos(latRad)) / Math.PI) / 2) *
+      scale;
+    return {
+      xPct: ((wx - MAP_BOUNDS.wx1) / MAP_BOUNDS.width) * 100,
+      yPct: ((wy - MAP_BOUNDS.wy1) / MAP_BOUNDS.height) * 100,
+    };
+  }
+
   function updateMapSummary(items) {
     const el = document.getElementById("mapSummary");
     if (!el) return;
-    const plotted = items.filter(
-      (i) => i.lat !== null && i.lat !== undefined && i.lon !== null && i.lon !== undefined
-    ).length;
-    el.textContent = `${plotted} of ${items.length} plotted`;
+    const plotted = items.filter((i) => {
+      if (
+        i.lat === null ||
+        i.lat === undefined ||
+        i.lon === null ||
+        i.lon === undefined
+      ) {
+        return false;
+      }
+      const p = projectLatLon(Number(i.lat), Number(i.lon));
+      return p.xPct >= 0 && p.xPct <= 100 && p.yPct >= 0 && p.yPct <= 100;
+    }).length;
+    el.textContent = `${plotted} of ${items.length} plotted · click a pin`;
   }
 
-  function ensureLeaflet() {
-    if (window.L) return Promise.resolve(window.L);
-    if (leafletPromise) return leafletPromise;
-    leafletPromise = new Promise((resolve, reject) => {
-      const link = document.createElement("link");
-      link.rel = "stylesheet";
-      link.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
-      document.head.appendChild(link);
-
-      const script = document.createElement("script");
-      script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
-      script.async = true;
-      script.onload = () => resolve(window.L);
-      script.onerror = () => reject(new Error("Could not load Leaflet map library"));
-      document.head.appendChild(script);
-    });
-    return leafletPromise;
+  function showMapPopup(html) {
+    const popup = document.getElementById("mapPopup");
+    if (!popup) return;
+    popup.innerHTML = html;
+    popup.hidden = false;
+    const closeBtn = popup.querySelector(".map-popup-close");
+    if (closeBtn) {
+      closeBtn.addEventListener("click", () => {
+        popup.hidden = true;
+        document
+          .querySelectorAll(".map-pin.is-active")
+          .forEach((p) => p.classList.remove("is-active"));
+      });
+    }
   }
 
-  function updateMapTiles() {
-    if (!leafletMap || !window.L) return;
-    const isDark =
-      document.documentElement.getAttribute("data-theme") === "dark";
-    const url = isDark
-      ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-      : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
-    if (leafletTileLayer) {
-      leafletMap.removeLayer(leafletTileLayer);
-    }
-    leafletTileLayer = window.L.tileLayer(url, {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      maxZoom: 19,
-    }).addTo(leafletMap);
-  }
-
-  async function renderMap(items) {
-    const host = document.getElementById("listingsMap");
-    if (!host) return;
-    let L;
-    try {
-      L = await ensureLeaflet();
-    } catch (err) {
-      host.textContent = err.message;
-      return;
-    }
-
-    if (!leafletMap) {
-      host.textContent = "";
-      host.style.display = "block";
-      leafletMap = L.map(host, { scrollWheelZoom: false }).setView(
-        [47.648, -122.345],
-        13
-      );
-      updateMapTiles();
-      leafletMarkersLayer = L.layerGroup().addTo(leafletMap);
-    }
-
-    leafletMarkersLayer.clearLayers();
-    const bounds = [];
+  function renderMap(items) {
+    const pinsHost = document.getElementById("mapPins");
+    const popup = document.getElementById("mapPopup");
+    if (!pinsHost) return;
+    pinsHost.innerHTML = "";
+    if (popup) popup.hidden = true;
 
     const dest = dashboardData && dashboardData.destination;
     if (dest && dest.lat !== undefined && dest.lon !== undefined) {
-      const destIcon = L.divIcon({
-        className: "dest-pin",
-        html: `<div style="width:12px;height:12px;background:#c0392b;border:2px solid #fff;border-radius:2px;box-shadow:0 1px 3px rgba(0,0,0,.4);"></div>`,
-        iconSize: [12, 12],
-        iconAnchor: [6, 6],
-      });
-      L.marker([dest.lat, dest.lon], { icon: destIcon })
-        .bindPopup(`<strong>${esc(dest.name || "Destination")}</strong>`)
-        .addTo(leafletMarkersLayer);
-      bounds.push([dest.lat, dest.lon]);
+      const p = projectLatLon(Number(dest.lat), Number(dest.lon));
+      if (p.xPct >= 0 && p.xPct <= 100 && p.yPct >= 0 && p.yPct <= 100) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "map-pin is-dest";
+        btn.style.left = `${p.xPct.toFixed(2)}%`;
+        btn.style.top = `${p.yPct.toFixed(2)}%`;
+        btn.title = dest.name || "Destination";
+        btn.setAttribute("aria-label", dest.name || "Destination");
+        btn.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          pinsHost
+            .querySelectorAll(".map-pin.is-active")
+            .forEach((el) => el.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          showMapPopup(
+            `<div class="map-popup-head"><strong>${esc(
+              dest.name || "Destination"
+            )}</strong><button type="button" class="map-popup-close" aria-label="Close">&times;</button></div><div>${esc(
+              dest.address || ""
+            )}</div>`
+          );
+        });
+        pinsHost.appendChild(btn);
+      }
     }
 
     items.forEach((item) => {
@@ -823,37 +827,58 @@
       ) {
         return;
       }
+      const p = projectLatLon(Number(item.lat), Number(item.lon));
+      if (p.xPct < 0 || p.xPct > 100 || p.yPct < 0 || p.yPct > 100) return;
+
       const score = Number(item.score ?? 0);
       const color =
         score >= 72 ? "#185432" : score >= 58 ? "#c99714" : "#4a78a8";
-      const beds = item.beds !== null && item.beds !== undefined ? `${item.beds}bd` : "?bd";
-      const baths = item.baths !== null && item.baths !== undefined ? `${item.baths}ba` : "?ba";
-      const popup = `
-        <div style="font-size:12px;line-height:1.35;min-width:170px;">
-          <strong>${esc(item.title)}</strong><br/>
-          Score <strong>${esc(score)}</strong> · ${esc(fmtMoney(item.price))}/mo (all-in ${esc(fmtMoney(item.effective_monthly))})<br/>
-          ${esc(beds)} / ${esc(baths)} · ${esc(shortHoodName(item.neighborhood))}<br/>
-          <a href="${esc(item.url)}" target="_blank" rel="noopener">Open listing</a>
-        </div>`;
-      L.circleMarker([item.lat, item.lon], {
-        radius: 7,
-        fillColor: color,
-        color: "#ffffff",
-        weight: 1.5,
-        fillOpacity: 0.92,
-      })
-        .bindPopup(popup)
-        .addTo(leafletMarkersLayer);
-      bounds.push([item.lat, item.lon]);
-    });
+      const beds =
+        item.beds !== null && item.beds !== undefined
+          ? `${item.beds}bd`
+          : "?bd";
+      const baths =
+        item.baths !== null && item.baths !== undefined
+          ? `${item.baths}ba`
+          : "?ba";
 
-    setTimeout(() => {
-      if (!leafletMap) return;
-      leafletMap.invalidateSize();
-      if (bounds.length) {
-        leafletMap.fitBounds(bounds, { padding: [24, 24], maxZoom: 15 });
-      }
-    }, 50);
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "map-pin";
+      btn.style.left = `${p.xPct.toFixed(2)}%`;
+      btn.style.top = `${p.yPct.toFixed(2)}%`;
+      btn.style.background = color;
+      const tip = `[${score}] ${fmtMoney(item.price)}/mo · ${beds}/${baths} · ${shortHoodName(
+        item.neighborhood
+      )} · ${item.title}`;
+      btn.title = tip;
+      btn.setAttribute("aria-label", tip);
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        pinsHost
+          .querySelectorAll(".map-pin.is-active")
+          .forEach((el) => el.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        showMapPopup(`
+          <div class="map-popup-head">
+            <strong>${esc(item.title)}</strong>
+            <button type="button" class="map-popup-close" aria-label="Close">&times;</button>
+          </div>
+          <div>Score <strong>${esc(score)}</strong> · ${esc(
+          fmtMoney(item.price)
+        )}/mo (all-in ${esc(fmtMoney(item.effective_monthly))})</div>
+          <div style="color:var(--muted);">${esc(beds)} / ${esc(
+          baths
+        )} · ${esc(shortHoodName(item.neighborhood))} · ${esc(
+          item.source
+        )}</div>
+          <div style="margin-top:4px;"><a href="${esc(
+            item.url
+          )}" target="_blank" rel="noopener">Open listing</a></div>
+        `);
+      });
+      pinsHost.appendChild(btn);
+    });
   }
 
   function renderSimpleMarkdown(md) {
@@ -1128,6 +1153,13 @@
       if (document.getElementById("mapPanel").open) {
         renderMap(lastFilteredItems);
       }
+    });
+    document.getElementById("mapStage").addEventListener("click", () => {
+      const popup = document.getElementById("mapPopup");
+      if (popup) popup.hidden = true;
+      document
+        .querySelectorAll(".map-pin.is-active")
+        .forEach((p) => p.classList.remove("is-active"));
     });
 
     renderKpis(dashboardData);
