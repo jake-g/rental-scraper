@@ -1,6 +1,6 @@
 # Rental Market Report
 
-> **Updated Date:** `2027-01-01`
+> **Updated Date:** `2027-01-02`
 > **Source:** `auto-generated`
 > **Tags:** #type/report_analysis #topic/home_living #seattle #rentals
 
@@ -14,9 +14,9 @@ scheduled run.
 | :--- | :---: |
 | Active qualified listings | `29` |
 | Qualified by source | `zillow: 15, redfin: 7, hotpads: 4, craigslist: 3` |
-| Scanned this run | `298` |
-| Unique listings archived | `347` |
-| Recorded runs | `10` |
+| Scanned this run | `318` |
+| Unique listings archived | `372` |
+| Recorded runs | `11` |
 | Top listing score | `72/100` |
 | Median base rent (USD) | `3,475` |
 | Median all-in estimate (USD) | `3,725` |

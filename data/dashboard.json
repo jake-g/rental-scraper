@@ -1,10 +1,10 @@
 {
   "profile": "",
   "profile_name": "seattle_slu_2027_move",
-  "updated_at": "2027-01-01T21:18:58.000614+00:00",
-  "last_attempted_at": "2027-01-01T21:18:58.000614+00:00",
+  "updated_at": "2027-01-02T09:02:08.283860+00:00",
+  "last_attempted_at": "2027-01-02T09:02:08.283860+00:00",
   "last_status": "ok",
-  "run_date": "2027-01-01",
+  "run_date": "2027-01-02",
   "destination": {
     "name": "South Lake Union",
     "address": "South Lake Union, Seattle, WA 98109",
@@ -116,28 +116,28 @@
     }
   ],
   "stats": {
-    "date": "2027-01-01",
-    "timestamp": "2027-01-01T21:18:58.000614+00:00",
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T09:02:08.283860+00:00",
     "status": "ok",
-    "raw_count": 298,
+    "raw_count": 318,
     "qualified_count": 29,
-    "excluded_count": 269,
+    "excluded_count": 289,
     "new_qualified_count": 0,
     "top_score": 72,
     "failures": 0,
     "requests": 7,
     "sources": {
-      "craigslist": 75,
-      "redfin": 20,
-      "zillow": 22,
+      "craigslist": 74,
+      "redfin": 23,
+      "zillow": 23,
       "rent_com": 57,
-      "hotpads": 97,
-      "trulia": 27
+      "hotpads": 110,
+      "trulia": 31
     },
     "email_enabled": true,
     "email_mailbox": "For Rent",
-    "email_scanned": 1,
-    "email_listings": 105,
+    "email_scanned": 18,
+    "email_listings": 129,
     "email_error": null
   },
   "plots": [
@@ -348,6 +348,31 @@
       "email_scanned": 1,
       "email_listings": 105,
       "email_error": null
+    },
+    {
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T09:02:08.283860+00:00",
+      "status": "ok",
+      "raw_count": 318,
+      "qualified_count": 29,
+      "excluded_count": 289,
+      "new_qualified_count": 0,
+      "top_score": 72,
+      "failures": 0,
+      "requests": 7,
+      "sources": {
+        "craigslist": 74,
+        "redfin": 23,
+        "zillow": 23,
+        "rent_com": 57,
+        "hotpads": 110,
+        "trulia": 31
+      },
+      "email_enabled": true,
+      "email_mailbox": "For Rent",
+      "email_scanned": 18,
+      "email_listings": 129,
+      "email_error": null
     }
   ],
   "archive": [
@@ -360,7 +385,7 @@
       "baths": 1.0,
       "score": 72,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3275,
       "price_delta": 0,
@@ -375,7 +400,7 @@
       "baths": 2.5,
       "score": 67,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3495,
       "price_delta": 0,
@@ -390,7 +415,7 @@
       "baths": 1.0,
       "score": 66,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 2250,
       "price_delta": 0,
@@ -405,7 +430,7 @@
       "baths": 2.0,
       "score": 65,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 2995,
       "price_delta": 0,
@@ -420,7 +445,7 @@
       "baths": 2.0,
       "score": 65,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3750,
       "price_delta": 0,
@@ -435,7 +460,7 @@
       "baths": 2.0,
       "score": 63,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3300,
       "price_delta": 0,
@@ -450,7 +475,7 @@
       "baths": 1.0,
       "score": 63,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3495,
       "price_delta": 0,
@@ -465,7 +490,7 @@
       "baths": 1.0,
       "score": 58,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 2450,
       "price_delta": 0,
@@ -480,7 +505,7 @@
       "baths": 1.0,
       "score": 56,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 2495,
       "price_delta": 0,
@@ -495,7 +520,7 @@
       "baths": 2.0,
       "score": 55,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3050,
       "price_delta": 0,
@@ -510,7 +535,7 @@
       "baths": 1.0,
       "score": 54,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3100,
       "price_delta": 0,
@@ -525,7 +550,7 @@
       "baths": 2.0,
       "score": 53,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3500,
       "price_delta": 0,
@@ -540,7 +565,7 @@
       "baths": 1.0,
       "score": 53,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 2395,
       "price_delta": 0,
@@ -555,7 +580,7 @@
       "baths": 2.0,
       "score": 53,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3475,
       "price_delta": 0,
@@ -570,7 +595,7 @@
       "baths": 1.0,
       "score": 52,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3400,
       "price_delta": 0,
@@ -585,9 +610,204 @@
       "baths": 2.0,
       "score": 52,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "active": true,
       "price": 3400,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://hotpads.com/704-mcgraw-st-seattle-wa-98109-1y6fc38/pad",
+      "title": "704 McGraw St",
+      "source": "hotpads",
+      "neighborhood": "Westlake / Queen Anne (East Slope)",
+      "beds": 2.0,
+      "baths": 2.0,
+      "score": 52,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3295,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/1317-N-44th-St-B-Seattle-WA-98103/2067249125_zpid/",
+      "title": "1317 N 44th St #B",
+      "source": "zillow",
+      "neighborhood": "Fremont (up to N 50th St)",
+      "beds": 2.0,
+      "baths": 2.0,
+      "score": 50,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3550,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.redfin.com/WA/Seattle/2109-Aurora-Ave-N-98109/home/131961",
+      "title": "2109 Aurora Ave N",
+      "source": "redfin",
+      "neighborhood": "Westlake / Queen Anne (East Slope)",
+      "beds": 4.0,
+      "baths": 2.0,
+      "score": 49,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3650,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/2325-Franklin-Ave-E-A-Seattle-WA-98102/61766228_zpid/",
+      "title": "2325 Franklin Ave E #A",
+      "source": "zillow",
+      "neighborhood": "Eastlake (West of I-5)",
+      "beds": 2.0,
+      "baths": 2.0,
+      "score": 47,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 2500,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/2617-Franklin-Ave-E-D-Seattle-WA-98102/2067580605_zpid/",
+      "title": "2617 Franklin Ave E #D",
+      "source": "zillow",
+      "neighborhood": "Eastlake (West of I-5)",
+      "beds": 2.0,
+      "baths": 2.0,
+      "score": 47,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3500,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://hotpads.com/4028-5th-ave-ne-seattle-wa-98105-23kxpwr/pad",
+      "title": "4028 5th Ave NE",
+      "source": "hotpads",
+      "neighborhood": "Wallingford (South of 40th)",
+      "beds": 2.0,
+      "baths": 3.0,
+      "score": 47,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 2950,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.redfin.com/WA/Seattle/4507A-Linden-Ave-N-98103/home/207272519",
+      "title": "4507A Linden Ave N",
+      "source": "redfin",
+      "neighborhood": "Fremont (up to N 50th St)",
+      "beds": 3.0,
+      "baths": 3.5,
+      "score": 46,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3795,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.redfin.com/WA/Seattle/722-N-Allen-Pl-98103/home/188720694",
+      "title": "722 N Allen Pl",
+      "source": "redfin",
+      "neighborhood": "Fremont (up to N 50th St)",
+      "beds": 2.0,
+      "baths": 2.0,
+      "score": 44,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3800,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/921-10th-Ave-E-B-Seattle-WA-98102/2068039118_zpid/",
+      "title": "921 10th Ave E #B",
+      "source": "zillow",
+      "neighborhood": "Volunteer Park (Capitol Hill North)",
+      "beds": 2.0,
+      "baths": 2.0,
+      "score": 43,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3600,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/166-Florentia-St-A-Seattle-WA-98109/2087673074_zpid/",
+      "title": "166 Florentia St #A",
+      "source": "zillow",
+      "neighborhood": "Queen Anne Proper (Lower / Upper)",
+      "beds": 3.0,
+      "baths": 2.0,
+      "score": 38,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3595,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.redfin.com/WA/Seattle/4311-Linden-Ave-N-98103/home/205080607",
+      "title": "4311 Linden Ave N",
+      "source": "redfin",
+      "neighborhood": "Fremont (up to N 50th St)",
+      "beds": 3.0,
+      "baths": 2.5,
+      "score": 37,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3650,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/2908-5th-Ave-W-Seattle-WA-98119/48698239_zpid/",
+      "title": "2908 5th Ave W",
+      "source": "zillow",
+      "neighborhood": "Queen Anne Proper (Lower / Upper)",
+      "beds": 2.0,
+      "baths": 2.0,
+      "score": 36,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3650,
+      "price_delta": 0,
+      "price_changes": 0
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/728-3rd-Ave-N-Seattle-WA-98109/247770206_zpid/",
+      "title": "728 3rd Ave N",
+      "source": "zillow",
+      "neighborhood": "Queen Anne Proper (Lower / Upper)",
+      "beds": 2.0,
+      "baths": 3.0,
+      "score": 32,
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "active": true,
+      "price": 3750,
       "price_delta": 0,
       "price_changes": 0
     },
@@ -622,66 +842,6 @@
       "price_changes": 0
     },
     {
-      "url": "https://hotpads.com/704-mcgraw-st-seattle-wa-98109-1y6fc38/pad",
-      "title": "704 McGraw St",
-      "source": "hotpads",
-      "neighborhood": "Westlake / Queen Anne (East Slope)",
-      "beds": 2.0,
-      "baths": 2.0,
-      "score": 52,
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3295,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/1317-N-44th-St-B-Seattle-WA-98103/2067249125_zpid/",
-      "title": "1317 N 44th St #B",
-      "source": "zillow",
-      "neighborhood": "Fremont (up to N 50th St)",
-      "beds": 2.0,
-      "baths": 2.0,
-      "score": 50,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3550,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.redfin.com/WA/Seattle/2109-Aurora-Ave-N-98109/home/131961",
-      "title": "2109 Aurora Ave N",
-      "source": "redfin",
-      "neighborhood": "Westlake / Queen Anne (East Slope)",
-      "beds": 4.0,
-      "baths": 2.0,
-      "score": 49,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3650,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/2325-Franklin-Ave-E-A-Seattle-WA-98102/61766228_zpid/",
-      "title": "2325 Franklin Ave E #A",
-      "source": "zillow",
-      "neighborhood": "Eastlake (West of I-5)",
-      "beds": 2.0,
-      "baths": 2.0,
-      "score": 47,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 2500,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
       "url": "https://www.zillow.com/homedetails/4028-5th-Ave-NE-Seattle-WA-98105/2052888063_zpid/",
       "title": "4028 5th Ave NE",
       "source": "zillow",
@@ -693,141 +853,6 @@
       "last_seen": "2027-01-01",
       "active": false,
       "price": 2950,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/2617-Franklin-Ave-E-D-Seattle-WA-98102/2067580605_zpid/",
-      "title": "2617 Franklin Ave E #D",
-      "source": "zillow",
-      "neighborhood": "Eastlake (West of I-5)",
-      "beds": 2.0,
-      "baths": 2.0,
-      "score": 47,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3500,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://hotpads.com/4028-5th-ave-ne-seattle-wa-98105-23kxpwr/pad",
-      "title": "4028 5th Ave NE",
-      "source": "hotpads",
-      "neighborhood": "Wallingford (South of 40th)",
-      "beds": 2.0,
-      "baths": 3.0,
-      "score": 47,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 2950,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.redfin.com/WA/Seattle/4507A-Linden-Ave-N-98103/home/207272519",
-      "title": "4507A Linden Ave N",
-      "source": "redfin",
-      "neighborhood": "Fremont (up to N 50th St)",
-      "beds": 3.0,
-      "baths": 3.5,
-      "score": 46,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3795,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.redfin.com/WA/Seattle/722-N-Allen-Pl-98103/home/188720694",
-      "title": "722 N Allen Pl",
-      "source": "redfin",
-      "neighborhood": "Fremont (up to N 50th St)",
-      "beds": 2.0,
-      "baths": 2.0,
-      "score": 44,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3800,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/921-10th-Ave-E-B-Seattle-WA-98102/2068039118_zpid/",
-      "title": "921 10th Ave E #B",
-      "source": "zillow",
-      "neighborhood": "Volunteer Park (Capitol Hill North)",
-      "beds": 2.0,
-      "baths": 2.0,
-      "score": 43,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3600,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/166-Florentia-St-A-Seattle-WA-98109/2087673074_zpid/",
-      "title": "166 Florentia St #A",
-      "source": "zillow",
-      "neighborhood": "Queen Anne Proper (Lower / Upper)",
-      "beds": 3.0,
-      "baths": 2.0,
-      "score": 38,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3595,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.redfin.com/WA/Seattle/4311-Linden-Ave-N-98103/home/205080607",
-      "title": "4311 Linden Ave N",
-      "source": "redfin",
-      "neighborhood": "Fremont (up to N 50th St)",
-      "beds": 3.0,
-      "baths": 2.5,
-      "score": 37,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3650,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/2908-5th-Ave-W-Seattle-WA-98119/48698239_zpid/",
-      "title": "2908 5th Ave W",
-      "source": "zillow",
-      "neighborhood": "Queen Anne Proper (Lower / Upper)",
-      "beds": 2.0,
-      "baths": 2.0,
-      "score": 36,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3650,
-      "price_delta": 0,
-      "price_changes": 0
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/728-3rd-Ave-N-Seattle-WA-98109/247770206_zpid/",
-      "title": "728 3rd Ave N",
-      "source": "zillow",
-      "neighborhood": "Queen Anne Proper (Lower / Upper)",
-      "beds": 2.0,
-      "baths": 3.0,
-      "score": 32,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "active": true,
-      "price": 3750,
       "price_delta": 0,
       "price_changes": 0
     },
@@ -1220,7 +1245,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -1375,7 +1400,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -1499,7 +1524,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -1634,7 +1659,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -1787,7 +1812,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -1926,7 +1951,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -2057,7 +2082,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -2179,7 +2204,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -2314,7 +2339,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -2447,7 +2472,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -2584,7 +2609,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -2711,7 +2736,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -2835,7 +2860,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -2970,7 +2995,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -3093,7 +3118,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -3232,7 +3257,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -3366,7 +3391,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -3499,7 +3524,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -3624,7 +3649,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -3758,7 +3783,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -3894,7 +3919,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4026,7 +4051,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4151,7 +4176,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4273,7 +4298,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4413,7 +4438,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4547,7 +4572,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4672,7 +4697,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4806,7 +4831,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -4938,7 +4963,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -5088,7 +5113,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -5237,7 +5262,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -5389,7 +5414,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -5535,7 +5560,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -5678,7 +5703,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -5821,7 +5846,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -5973,7 +5998,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -6117,7 +6142,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -6269,7 +6294,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -6415,7 +6440,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -6563,7 +6588,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -6706,7 +6731,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -6855,7 +6880,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -6995,7 +7020,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -7119,7 +7144,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -7254,7 +7279,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -7263,39 +7288,39 @@
       ]
     },
     {
-      "url": "https://www.craigslist.org/view/d/seattle-elegant-3br-225ba-townhome-in/ojD4fH9UMNTSbMJb7Zo1pg",
+      "url": "https://www.craigslist.org/view/d/seattle-first-hill-house-fp-hardwood/prdwneccGy82M7QUWWRowf",
       "source": "craigslist",
-      "title": "Elegant 3BR/2.25BA Townhome in a Great Location!",
-      "price": 2795,
-      "effective_monthly": 2795,
-      "utilities_included": true,
+      "title": "First Hill House, FP, Hardwood, Decks",
+      "price": 2595,
+      "effective_monthly": 2845,
+      "utilities_included": false,
       "internet_included": false,
-      "beds": 3.0,
-      "baths": 2.5,
-      "sqft": 1385,
-      "property_type": "townhome",
+      "beds": 2.0,
+      "baths": 1.0,
+      "sqft": 955,
+      "property_type": "house",
       "neighborhood": "Outside Target",
       "neighborhood_id": null,
       "neighborhood_tier": null,
       "location": "Seattle",
-      "address": "11318 8th Ave NE #C",
-      "zip": "98125",
-      "lat": 47.711019,
-      "lon": -122.320502,
-      "distance_miles": 5.92,
+      "address": null,
+      "zip": "98122",
+      "lat": 47.6116,
+      "lon": -122.3056,
+      "distance_miles": 1.73,
       "ebike_min": null,
       "bus_min": null,
       "bus_routes": [],
-      "score": 57,
+      "score": 56,
       "triage_tier": "C",
       "subscores": {
         "quiet": {
-          "score": 15,
+          "score": 22,
           "max": 25,
           "label": "Quiet",
           "notes": [
-            "Interior townhome (-2)",
-            "4784m from I-5 (+2)"
+            "Listed as house (+5)",
+            "2086m from I-5 (+2)"
           ]
         },
         "commute": {
@@ -7311,8 +7336,7 @@
           "max": 20,
           "label": "Budget",
           "notes": [
-            "$2,795 below target band (+20)",
-            "Utilities included (+1)"
+            "$2,845 inside target band (+20)"
           ]
         },
         "outdoor": {
@@ -7324,91 +7348,76 @@
           ]
         },
         "space": {
-          "score": 10,
+          "score": 7,
           "max": 10,
           "label": "Space",
           "notes": [
-            "3 beds (2+ preferred, +5)",
-            "2.5 baths (1.5+ preferred, +3)",
-            "1,385 sqft (+2)",
-            "Bonus or utility room (+1)"
+            "2 beds (2+ preferred, +5)",
+            "1 bath (+1)",
+            "955 sqft (+1)"
           ]
         },
         "practical": {
-          "score": 6,
+          "score": 1,
           "max": 10,
           "label": "Practical",
           "notes": [
-            "Package-safe entry or fence (+4)",
-            "In-unit laundry (+1)",
-            "Bike storage or garage (+1)"
+            "In-unit laundry (+1)"
           ]
         }
       },
-      "noise_risk": "moderate",
+      "noise_risk": "low",
       "nearest_highway": "I-5",
-      "nearest_highway_m": 4784,
+      "nearest_highway_m": 2086,
       "excluded": true,
       "outside_target": true,
       "exclude_reasons": [
-        "too_far:5.92mi"
+        "outside_target_bounds"
       ],
       "breakdown": [
-        "Interior townhome (-2)",
-        "4784m from I-5 (+2)",
-        "$2,795 below target band (+20)",
-        "Utilities included (+1)",
+        "Listed as house (+5)",
+        "2086m from I-5 (+2)",
+        "$2,845 inside target band (+20)",
         "Yard, patio, or deck (+6)",
-        "3 beds (2+ preferred, +5)",
-        "2.5 baths (1.5+ preferred, +3)",
-        "1,385 sqft (+2)",
-        "Bonus or utility room (+1)",
-        "Package-safe entry or fence (+4)",
-        "In-unit laundry (+1)",
-        "Bike storage or garage (+1)"
+        "2 beds (2+ preferred, +5)",
+        "1 bath (+1)",
+        "955 sqft (+1)",
+        "In-unit laundry (+1)"
       ],
       "images": [
-        "https://images.craigslist.org/01313_285PmsMSrSw_0lM0t2_600x450.jpg",
-        "https://images.craigslist.org/01212_l2agMMff40D_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00808_3c8TSBo6Nx7_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00N0N_eXQrTIQbeiw_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00K0K_j8dYtuq80mj_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00404_kX9Ywkt2uhZ_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00g0g_78xRw5vEVg3_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00V0V_4QMXIpWTOhA_0lM0t2_600x450.jpg",
-        "https://images.craigslist.org/00g0g_lwxbD0UAhxG_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00L0L_hi1kxJ0BAiL_0CI0t2_600x450.jpg"
+        "https://images.craigslist.org/00m0m_jELIv68tvN9_1761u8_600x450.jpg",
+        "https://images.craigslist.org/00s0s_l8rcU84S8ot_1761u8_600x450.jpg",
+        "https://images.craigslist.org/00G0G_esvToThEqQY_1761u8_600x450.jpg",
+        "https://images.craigslist.org/00n0n_fA6zypUAsZ7_0ak07K_600x450.jpg",
+        "https://images.craigslist.org/00505_PddC8rEWps_07K0ak_600x450.jpg"
       ],
       "attributes": [
-        "3BR / 2.5Ba",
-        "1385ft 2",
-        "application fee details: 48ea",
-        "application fee details:",
-        "48ea",
+        "2BR / 1Ba",
+        "955ft 2",
         "rent period: monthly",
         "rent period:",
         "monthly",
         "cats are OK - purrr",
         "house",
-        "dogs are OK - wooof",
-        "w/d in unit"
+        "w/d in unit",
+        "no parking"
       ],
       "available_on": null,
-      "posted_at": "2026-12-02T15:16:46-0800",
-      "snippet": "Elegant 3BR/2.25BA Townhome in a Great Location! Property Address 11318 8th Ave NE #C | Seattle, WA 98125 Available: Now Offered By Brink Property Management, Inc | show contact info Description To schedule a tour, follow this link: https://showdigs.co/5TKUSp Alternatively, please fill out a Contact Form and we will reach out with sche...",
+      "posted_at": "2027-01-01T17:32:45-0800",
+      "snippet": "Cute two bedroom house. Hardwood Floors. Wood burning fireplace. Two story. Each bedroom upstairs has a small deck. Kitchen features a gas range, refer, dishwasher and is open to living room. Full sized washer/dryer. Corner lot. Small yard. Available February 1st. Take a video tour: https://youtu.be/I5yqTM1gDP0 Showing: Saturday and Su...",
       "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=11318+8th+Ave+NE+%23C%2C+Seattle%2C+WA+98125",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=11318+8th+Ave+NE+%23C%2C+Seattle%2C+WA+98125&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=11318+8th+Ave+NE+%23C%2C+Seattle%2C+WA+98125&destination=47.626%2C-122.336&travelmode=transit",
-        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.711019,-122.320502"
+        "maps": "https://www.google.com/maps/search/?api=1&query=47.6116%2C-122.3056",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=47.6116%2C-122.3056&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=47.6116%2C-122.3056&destination=47.626%2C-122.336&travelmode=transit",
+        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.6116,-122.3056"
       },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
-          "date": "2026-12-30",
-          "price": 2795
+          "date": "2027-01-02",
+          "price": 2595
         }
       ]
     },
@@ -7551,7 +7560,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -7679,7 +7688,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -7806,7 +7815,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -7936,7 +7945,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-31",
@@ -8063,7 +8072,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -8190,7 +8199,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -8314,7 +8323,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -8469,7 +8478,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -8616,11 +8625,130 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
           "price": 3200
+        }
+      ]
+    },
+    {
+      "url": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=e8ba121a18784ff9abb515014a0480dc&_e=F1FTeyNNVJYGUrhN5_k-qVrCHAeS-bZHYikEsCBoPkiMHinSIq13Jg9FvSdk9cvGpr2eIjTcZVT1pB5kpjB-YqMfGHC2o3meyQOgnleXYvdcgQKhGE6MHv1YtwLXC8hlWrz-4yPk6Ns-2D8LqHZ1PlXrszCjq4EaM3imyIq36UEZ_Za4NK8moHaGefdyl0zi95P3YFHAECX3vD1Eiba24xJBivbksVSlDfVcoXjzy8v-p5jc0JGgnx2bOfA2grodysDEjw77tGTaogaCbwvopI0KBwWqvNKaDmMB_40vnf3OnEsTdHKtsJDxKrpzPLub1mhy5eM_mC0rkf5IB6LfJZFZBl9g4gMXPrTBU1yFEig0vyh73naH8GHqnCUzV590equnj0Q0DSfew5fysAfIMsC7d1z8gZ-7DuOkpgpuoklrRThKLqzr_NrtuADZfRIFUkq-DqQ7qDC0glcJn29Ia5Ih48SksMKH4GJ9sVF4wxNPXnRUMQgM5P4OJjZ5AqwiVg2OeTjfgx_BHcyL2KTFk20RftVspNtuN5Vm2ABvHlvE1ZS66eDtnWTe9-kNJqdI-CVFPwGkFeHtS_p3ZLJYqE2bHF4OCvcqD3t2IJ9msqdQ8WMRo0Jgk8_8GpzU1oiObJFhJLmy4TR-78oX2_E0KHi8ZII0aTwqBUTMOyWVk_4%3D",
+      "source": "redfin",
+      "title": "4512 40th Ave SW",
+      "price": 3295,
+      "effective_monthly": 3545,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 2.0,
+      "sqft": 1317,
+      "property_type": "house",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle 98116",
+      "address": "4512 40th Ave SW",
+      "zip": "98116",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 52,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 20,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Listed as house (+5)",
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 13,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$3,545 in +15-20% stretch band (+13)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 10,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "2 baths (1.5+ preferred, +3)",
+            "1,317 sqft (+2)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "low",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Listed as house (+5)",
+        "Coordinates missing (distance not checked)",
+        "$3,545 in +15-20% stretch band (+13)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "2 baths (1.5+ preferred, +3)",
+        "1,317 sqft (+2)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://ssl.cdn-redfin.com/photo/rent/5d1ac3cf-5245-4bf6-9ed7-4b12b8bdbcb5/ruphoto/genRu.0_2.jpg"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "NEW $3,295/mo 2 Beds \u00b7 2 Baths \u00b7 1,317 Sq. Ft. 4512 40th Ave SW, Seattle, WA 98116 House View Details Contact",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=4512+40th+Ave+SW%2C+Seattle%2C+WA+98116",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4512+40th+Ave+SW%2C+Seattle%2C+WA+98116&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=4512+40th+Ave+SW%2C+Seattle%2C+WA+98116&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 3295
         }
       ]
     },
@@ -8735,11 +8863,125 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
           "price": 3099
+        }
+      ]
+    },
+    {
+      "url": "https://www.craigslist.org/view/d/kent-modern-bed-bath-condo-in-kent/3cFuD2Uvp9duJ9naEeyEd6",
+      "source": "craigslist",
+      "title": "Modern 2 Bed/2 Bath Condo in Kent | Available 07/10 | $2100/mo",
+      "price": 2100,
+      "effective_monthly": 2350,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 2.0,
+      "sqft": null,
+      "property_type": "condo",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "seattle",
+      "address": null,
+      "zip": null,
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 52,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 20,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$2,350 below target band (+20)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 8,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "2 baths (1.5+ preferred, +3)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "excluded_type:condo",
+        "excluded_neighborhood:kent"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$2,350 below target band (+20)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "2 baths (1.5+ preferred, +3)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "Modern 2 Bed/2 Bath Condo in Kent | Available 07/10 | $2100/mo",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=seattle%2C+Seattle%2C+WA",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 2100
         }
       ]
     },
@@ -8848,121 +9090,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2026-12-30",
-          "price": 2100
-        }
-      ]
-    },
-    {
-      "url": "https://www.craigslist.org/view/d/kent-modern-bed-bath-condo-in-kent/efrzQDhPWFoky9WD8w8svQ",
-      "source": "craigslist",
-      "title": "Modern 2 Bed/2 Bath Condo in Kent | Available 07/10 | $2100/mo",
-      "price": 2100,
-      "effective_monthly": 2350,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 2.0,
-      "baths": 2.0,
-      "sqft": null,
-      "property_type": "condo",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "seattle",
-      "address": null,
-      "zip": null,
-      "lat": null,
-      "lon": null,
-      "distance_miles": null,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 52,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Coordinates missing (distance not checked)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,350 below target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 5,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Summary-only card (neutral +5; open listing to check rooftop)"
-          ]
-        },
-        "space": {
-          "score": 8,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "2 beds (2+ preferred, +5)",
-            "2 baths (1.5+ preferred, +3)"
-          ]
-        },
-        "practical": {
-          "score": 4,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": null,
-      "nearest_highway_m": null,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "excluded_type:condo",
-        "excluded_neighborhood:kent"
-      ],
-      "breakdown": [
-        "Coordinates missing (distance not checked)",
-        "$2,350 below target band (+20)",
-        "Summary-only card (neutral +5; open listing to check rooftop)",
-        "2 beds (2+ preferred, +5)",
-        "2 baths (1.5+ preferred, +3)",
-        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-      ],
-      "images": [],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "Modern 2 Bed/2 Bath Condo in Kent | Available 07/10 | $2100/mo",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=seattle%2C+Seattle%2C+WA",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
-      },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -9075,11 +9203,246 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
           "price": 2235
+        }
+      ]
+    },
+    {
+      "url": "https://hotpads.com/1155-n-92nd-st-seattle-wa-98103-swszqq/a/pad",
+      "source": "hotpads",
+      "title": "1155 N 92nd St",
+      "price": 2900,
+      "effective_monthly": 3150,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 3.0,
+      "sqft": 1100,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle 98103",
+      "address": "1155 N 92nd St",
+      "zip": "98103",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 52,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 18,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$3,150 inside target band (+18)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 10,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "3 baths (1.5+ preferred, +3)",
+            "1,100 sqft (+2)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$3,150 inside target band (+18)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "3 baths (1.5+ preferred, +3)",
+        "1,100 sqft (+2)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://hotpads.com/photo/stream/ewynruq95zkx.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=b5702a24-064a-11f2-8e86-42476578e73a"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "\u25cf For rent New $2,900/mo 2 bd | 3 ba | 1,100 sqft 1155 N 92nd St #A, Seattle, WA",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=1155+N+92nd+St%2C+Seattle%2C+WA+98103",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1155+N+92nd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=1155+N+92nd+St%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 2900
+        }
+      ]
+    },
+    {
+      "url": "https://www.trulia.com/handshake/?alat=81698f736379184dacfc6da85d3ce5b0076a2f905ee2ea3ae842e012a786218b&alrt=81cda8b4c27ebb98cbab1d96db2db46fb3b60eeadfa4ee4155bbb869293a1fa6&ecampaign=eml|frb|con_day_newlistingforrent_instant|ss_only&return=https://www.trulia.com/email/eml|frb|con_day_newlistingforrent_instant|ss_only/www.trulia.com/home/1155-n-92nd-st-a-seattle-wa-98103-96677339?alat=81698f736379184dacfc6da85d3ce5b0076a2f905ee2ea3ae842e012a786218b&alrt=81cda8b4c27ebb98cbab1d96db2db46fb3b60eeadfa4ee4155bbb869293a1fa6&guid=05e177582954ff6d17c7bed19264fcf31798849228556",
+      "source": "trulia",
+      "title": "1155 N  92nd St #A just listed in Seattle",
+      "price": 2900,
+      "effective_monthly": 3150,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 2.5,
+      "sqft": 1100,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle",
+      "address": "",
+      "zip": "",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 52,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 18,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$3,150 inside target band (+18)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 10,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "2.5 baths (1.5+ preferred, +3)",
+            "1,100 sqft (+2)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$3,150 inside target band (+18)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "2.5 baths (1.5+ preferred, +3)",
+        "1,100 sqft (+2)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/188c81ecacef2551a521a04606039f52-full.jpg",
+        "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/5424fb60f36a21c6014b510ac2c3f493-full.jpg"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "JUST LISTED +2 photos $2,900/mo For Rent 2bd 2.5ba 1,100 sqft 1155\u200b N\u200b \u200b 92nd\u200b St\u200b #A\u200b, Seattle,\u200b WA\u200b HARDWOOD FLOORS MODERN INTERIOR LOTS OF STORAGE",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=Seattle%2C+Seattle%2C+WA",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 2900
         }
       ]
     },
@@ -9192,7 +9555,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -9310,7 +9673,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -9439,7 +9802,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -9588,7 +9951,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -9733,7 +10096,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -9860,7 +10223,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -10008,11 +10371,242 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
           "price": 2900
+        }
+      ]
+    },
+    {
+      "url": "https://hotpads.com/3807-interlake-ave-n-seattle-wa-98103-vzn1hy/b/pad",
+      "source": "hotpads",
+      "title": "3807 Interlake Ave N",
+      "price": 2650,
+      "effective_monthly": 2900,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 2.0,
+      "sqft": 740,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle 98103",
+      "address": "3807 Interlake Ave N",
+      "zip": "98103",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 51,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 19,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$2,900 inside target band (+19)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 8,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "2 baths (1.5+ preferred, +3)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$2,900 inside target band (+19)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "2 baths (1.5+ preferred, +3)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://hotpads.com/photo/stream/wq6bgs24ays0.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=fcadf298-0638-11f2-93bb-e289f928584f"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "$2,650/mo New! 2 beds 3807 Interlake Ave N #B Seattle, WA 98103 Contact View listing",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=3807+Interlake+Ave+N%2C+Seattle%2C+WA+98103",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3807+Interlake+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3807+Interlake+Ave+N%2C+Seattle%2C+WA+98103&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 2650
+        }
+      ]
+    },
+    {
+      "url": "https://www.trulia.com/handshake/?alat=81698f736379184dacfc6da85d3ce5b0076a2f905ee2ea3ae842e012a786218b&alrt=81cda8b4c27ebb98cbab1d96db2db46fb3b60eeadfa4ee4155bbb869293a1fa6&ecampaign=eml|frb|con_day_newlistingforrent_instant|ss_only&return=https://www.trulia.com/email/eml|frb|con_day_newlistingforrent_instant|ss_only/www.trulia.com/home/3807-interlake-ave-n-b-seattle-wa-98103-2080491656?alat=81698f736379184dacfc6da85d3ce5b0076a2f905ee2ea3ae842e012a786218b&alrt=81cda8b4c27ebb98cbab1d96db2db46fb3b60eeadfa4ee4155bbb869293a1fa6&guid=05e177582954ff6d17c7bed19264fcf31798844035393",
+      "source": "trulia",
+      "title": "3807 Interlake Ave  N #B just listed in Seattle",
+      "price": 2650,
+      "effective_monthly": 2900,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 1.5,
+      "sqft": 740,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle",
+      "address": "",
+      "zip": "",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 51,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 19,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$2,900 inside target band (+19)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 8,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "1.5 baths (1.5+ preferred, +3)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$2,900 inside target band (+19)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "1.5 baths (1.5+ preferred, +3)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/101835e87fbe741c63b6c443dc404516-full.jpg",
+        "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/71131c4903ae94e6ce1b19eb82c23f1d-full.jpg"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "JUST LISTED +8 photos $2,650/mo For Rent 2bd 1.5ba 740 sqft 3807\u200b Interlake\u200b Ave\u200b \u200b N\u200b #B\u200b, Seattle,\u200b WA\u200b GLEAMING HARDWOODS GRANITE COUNTERS LAKE UNION",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=Seattle%2C+Seattle%2C+WA",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 2650
         }
       ]
     },
@@ -10125,7 +10719,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -10255,7 +10849,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -10382,7 +10976,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -10513,7 +11107,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -10630,7 +11224,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -10745,7 +11339,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -10860,7 +11454,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -10987,7 +11581,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -11114,7 +11708,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -11229,11 +11823,131 @@
       },
       "is_new": false,
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-31",
           "price": 3400
+        }
+      ]
+    },
+    {
+      "url": "https://redmail3.redfin.com/a/click?_t=fcc64fedd8df4942bfaf90eb9988112a&_m=e618eb3d555b4bd08b0e02db562fdab0&_e=U0zyX3ejc58Qa0inWh7STsFDV5CLcoY-kKIbcu3PsTuuU_bOA9Rn24J7S9DS0_q-1MZvA7YKxMHPPnQ4dlGabitSeH_F_6Ga9i12WPYEBU27JTjjATrOv4uvuBNs5qcsixeuU8s1zAA6oX3USnFYtExj5Uzyc7BiHR3WY4uPOrSlSNe8wb-lpB-u6ml71KpTOwldVel4HaTydqGPq2p1aF5gOLCQDlWWAH_dEACtVaLVY1urU8mgIfBecoSxNgsdm4ODhYlcAl2ee_QIILu6-N6ZXrw8_BYh8aYU-TTuu9CPgq5m3ZebLAt1X-PHDd38I9AutHGY563fcDYBvxHWetsGa17hedjoeZYuHX3kUFp7GpsJSGYTdQfTyPancJ_Qr7I-8PQnS_HmPeD_FmCaRE8hGCpPExPmUBkeKqxuxFnWsb_3zn5dRdxirYCtbuY7ruayaXCWdr5vZvDzkYUkge5-ja7Cl5s2eojYL1oDfT9Vi5uDka9E_j8Qme0iej9CsKxUJOyddZRSxjcDxwvEelbd8D-FvZ7E-gt8l65mW3MeNMqMGwk77VqTg6jZdV7V08bEFvOTMb-s0MpHbok5gRdOu-8RktUiz3eFRvgK7-_Xan3FsfxZIGO-yC0BieuAIKzmJGxZ8onfGXMf9mG5S5tC21c9PdS9KJltrw6drt4%3D",
+      "source": "redfin",
+      "title": "9439 11th Ave SW",
+      "price": 3500,
+      "effective_monthly": 3750,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 4.0,
+      "baths": 2.0,
+      "sqft": 2060,
+      "property_type": "house",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle 98106",
+      "address": "9439 11th Ave SW",
+      "zip": "98106",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 49,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 20,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Listed as house (+5)",
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 10,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$3,750 in +15-20% stretch band (+10)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 10,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "4 beds (2+ preferred, +5)",
+            "2 baths (1.5+ preferred, +3)",
+            "2,060 sqft (+2)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "low",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Listed as house (+5)",
+        "Coordinates missing (distance not checked)",
+        "$3,750 in +15-20% stretch band (+10)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "4 beds (2+ preferred, +5)",
+        "2 baths (1.5+ preferred, +3)",
+        "2,060 sqft (+2)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://ssl.cdn-redfin.com/photo/rent/f7f2a83f-a41b-4935-b4db-b24537c06a1b/ruphoto/genRu.0_2.jpg",
+        "https://hotpads.com/photo/stream/1wb6c6bddszzp.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=c0afabcb-0613-11f2-8e86-42476578e73a"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "NEW $3,500/mo 4 Beds \u00b7 2 Baths \u00b7 2,060 Sq. Ft. 9439 11th Ave SW, Seattle, WA 98106 House View Details Contact",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=9439+11th+Ave+SW%2C+Seattle%2C+WA+98106",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=9439+11th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=9439+11th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 3500
         }
       ]
     },
@@ -11340,7 +12054,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -11453,7 +12167,7 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
@@ -11565,11 +12279,242 @@
       },
       "is_new": false,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2026-12-30",
           "price": 2295
+        }
+      ]
+    },
+    {
+      "url": "https://www.trulia.com/handshake/?alat=81698f736379184dacfc6da85d3ce5b0076a2f905ee2ea3ae842e012a786218b&alrt=81cda8b4c27ebb98cbab1d96db2db46fb3b60eeadfa4ee4155bbb869293a1fa6&ecampaign=eml|frb|con_day_newlistingforrent_instant|ss_only&return=https://www.trulia.com/email/eml|frb|con_day_newlistingforrent_instant|ss_only/www.trulia.com/home/9209-b-densmore-ave-n-seattle-wa-98103-457679871?alat=81698f736379184dacfc6da85d3ce5b0076a2f905ee2ea3ae842e012a786218b&alrt=81cda8b4c27ebb98cbab1d96db2db46fb3b60eeadfa4ee4155bbb869293a1fa6&guid=05e177582954ff6d17c7bed19264fcf31798879763612",
+      "source": "trulia",
+      "title": "9209 B Densmore Ave N just listed in Seattle",
+      "price": 3000,
+      "effective_monthly": 3250,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": 1.0,
+      "sqft": 685,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle",
+      "address": "",
+      "zip": "",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 49,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 17,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$3,250 inside target band (+17)"
+          ]
+        },
+        "outdoor": {
+          "score": 6,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Yard, patio, or deck (+6)"
+          ]
+        },
+        "space": {
+          "score": 7,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)",
+            "1 bath (+1)",
+            "Bonus or utility room (+1)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$3,250 inside target band (+17)",
+        "Yard, patio, or deck (+6)",
+        "2 beds (2+ preferred, +5)",
+        "1 bath (+1)",
+        "Bonus or utility room (+1)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/ea5361f4a2a6f60471c25be377c426ee-full.jpg",
+        "https://www.trulia.com/pictures/thumbs_4/zillowstatic/fp/cddf3a1c4d83cb68f0b8f6b8242ac39d-full.jpg"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "JUST LISTED +15 photos $3,000/mo For Rent 2bd 1ba 685 sqft 9209\u200b B\u200b Densmore\u200b Ave\u200b N\u200b, Seattle,\u200b WA\u200b MODERN KITCHEN LARGE YARD SLEEK CABINETRY",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=Seattle%2C+Seattle%2C+WA",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=Seattle%2C+Seattle%2C+WA&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 3000
+        }
+      ]
+    },
+    {
+      "url": "https://hotpads.com/2301-w-dravus-st-seattle-wa-98199-sz3444/pad",
+      "source": "hotpads",
+      "title": "2301 W Dravus St",
+      "price": 2095,
+      "effective_monthly": 2345,
+      "utilities_included": false,
+      "internet_included": false,
+      "beds": 2.0,
+      "baths": null,
+      "sqft": null,
+      "property_type": "unknown",
+      "neighborhood": "Outside Target",
+      "neighborhood_id": null,
+      "neighborhood_tier": null,
+      "location": "Seattle 98199",
+      "address": "2301 W Dravus St",
+      "zip": "98199",
+      "lat": null,
+      "lon": null,
+      "distance_miles": null,
+      "ebike_min": null,
+      "bus_min": null,
+      "bus_routes": [],
+      "score": 49,
+      "triage_tier": "C",
+      "subscores": {
+        "quiet": {
+          "score": 15,
+          "max": 25,
+          "label": "Quiet",
+          "notes": [
+            "Coordinates missing (distance not checked)"
+          ]
+        },
+        "commute": {
+          "score": 0,
+          "max": 20,
+          "label": "Commute",
+          "notes": [
+            "Outside target neighborhoods (0)"
+          ]
+        },
+        "budget": {
+          "score": 20,
+          "max": 20,
+          "label": "Budget",
+          "notes": [
+            "$2,345 below target band (+20)"
+          ]
+        },
+        "outdoor": {
+          "score": 5,
+          "max": 15,
+          "label": "Outdoor",
+          "notes": [
+            "Summary-only card (neutral +5; open listing to check rooftop)"
+          ]
+        },
+        "space": {
+          "score": 5,
+          "max": 10,
+          "label": "Space",
+          "notes": [
+            "2 beds (2+ preferred, +5)"
+          ]
+        },
+        "practical": {
+          "score": 4,
+          "max": 10,
+          "label": "Practical",
+          "notes": [
+            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+          ]
+        }
+      },
+      "noise_risk": "moderate",
+      "nearest_highway": null,
+      "nearest_highway_m": null,
+      "excluded": true,
+      "outside_target": true,
+      "exclude_reasons": [
+        "outside_target_bounds"
+      ],
+      "breakdown": [
+        "Coordinates missing (distance not checked)",
+        "$2,345 below target band (+20)",
+        "Summary-only card (neutral +5; open listing to check rooftop)",
+        "2 beds (2+ preferred, +5)",
+        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
+      ],
+      "images": [
+        "https://hotpads.com/photo/stream/306h1sk5mturp.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=b5702a24-064a-11f2-8e86-42476578e73a"
+      ],
+      "attributes": [],
+      "available_on": null,
+      "posted_at": null,
+      "snippet": "$2,095/mo New! 2 beds 2301 W Dravus St Seattle, WA 98199 Contact View listing",
+      "links": {
+        "maps": "https://www.google.com/maps/search/?api=1&query=2301+W+Dravus+St%2C+Seattle%2C+WA+98199",
+        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2301+W+Dravus+St%2C+Seattle%2C+WA+98199&destination=47.626%2C-122.336&travelmode=bicycling",
+        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=2301+W+Dravus+St%2C+Seattle%2C+WA+98199&destination=47.626%2C-122.336&travelmode=transit"
+      },
+      "is_new": true,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "price_history": [
+        {
+          "date": "2027-01-02",
+          "price": 2095
         }
       ]
     },
@@ -11678,7 +12623,7 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
@@ -11791,979 +12736,14 @@
       },
       "is_new": false,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "price_history": [
         {
           "date": "2027-01-01",
           "price": 2400
         }
       ]
-    },
-    {
-      "url": "https://hotpads.com/3240-s-edmunds-st-seattle-wa-98118-1n4kpx9/pad",
-      "source": "hotpads",
-      "title": "3240 S Edmunds St",
-      "price": 2495,
-      "effective_monthly": 2745,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 2.0,
-      "baths": null,
-      "sqft": null,
-      "property_type": "unknown",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98118",
-      "address": "3240 S Edmunds St",
-      "zip": "98118",
-      "lat": null,
-      "lon": null,
-      "distance_miles": null,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Coordinates missing (distance not checked)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,745 below target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 5,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Summary-only card (neutral +5; open listing to check rooftop)"
-          ]
-        },
-        "space": {
-          "score": 5,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "2 beds (2+ preferred, +5)"
-          ]
-        },
-        "practical": {
-          "score": 4,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": null,
-      "nearest_highway_m": null,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "outside_target_bounds"
-      ],
-      "breakdown": [
-        "Coordinates missing (distance not checked)",
-        "$2,745 below target band (+20)",
-        "Summary-only card (neutral +5; open listing to check rooftop)",
-        "2 beds (2+ preferred, +5)",
-        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-      ],
-      "images": [
-        "https://hotpads.com/photo/stream/3qguejpxyv604.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=548584c2-04fd-11f2-af46-5a567a134a66"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "$2,495/mo 2 beds 3240 S Edmunds St Seattle, WA 98118 Contact View listing",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=3240+S+Edmunds+St%2C+Seattle%2C+WA+98118",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3240+S+Edmunds+St%2C+Seattle%2C+WA+98118&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=3240+S+Edmunds+St%2C+Seattle%2C+WA+98118&destination=47.626%2C-122.336&travelmode=transit"
-      },
-      "is_new": false,
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2027-01-01",
-          "price": 2495
-        }
-      ]
-    },
-    {
-      "url": "https://hotpads.com/7061-16th-ave-sw-seattle-wa-98106-sm904s/pad",
-      "source": "hotpads",
-      "title": "7061 16th Ave SW",
-      "price": 2495,
-      "effective_monthly": 2745,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 3.0,
-      "baths": null,
-      "sqft": null,
-      "property_type": "unknown",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98106",
-      "address": "7061 16th Ave SW",
-      "zip": "98106",
-      "lat": null,
-      "lon": null,
-      "distance_miles": null,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Coordinates missing (distance not checked)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,745 below target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 5,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Summary-only card (neutral +5; open listing to check rooftop)"
-          ]
-        },
-        "space": {
-          "score": 5,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "3 beds (2+ preferred, +5)"
-          ]
-        },
-        "practical": {
-          "score": 4,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": null,
-      "nearest_highway_m": null,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "outside_target_bounds"
-      ],
-      "breakdown": [
-        "Coordinates missing (distance not checked)",
-        "$2,745 below target band (+20)",
-        "Summary-only card (neutral +5; open listing to check rooftop)",
-        "3 beds (2+ preferred, +5)",
-        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-      ],
-      "images": [
-        "https://hotpads.com/photo/stream/21cry6ngbw7h5.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=7f611cb1-04e1-11f2-af46-5a567a134a66"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "$2,495/mo New! 3 beds 7061 16th Ave SW Seattle, WA 98106 Contact View listing",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=7061+16th+Ave+SW%2C+Seattle%2C+WA+98106",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7061+16th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7061+16th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=transit"
-      },
-      "is_new": false,
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2027-01-01",
-          "price": 2495
-        }
-      ]
-    },
-    {
-      "url": "https://hotpads.com/7955-20th-ave-sw-seattle-wa-98106-1n4hqd6/pad",
-      "source": "hotpads",
-      "title": "7955 20th Ave SW",
-      "price": 2350,
-      "effective_monthly": 2600,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 2.0,
-      "baths": null,
-      "sqft": null,
-      "property_type": "unknown",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98106",
-      "address": "7955 20th Ave SW",
-      "zip": "98106",
-      "lat": null,
-      "lon": null,
-      "distance_miles": null,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Coordinates missing (distance not checked)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,600 below target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 5,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Summary-only card (neutral +5; open listing to check rooftop)"
-          ]
-        },
-        "space": {
-          "score": 5,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "2 beds (2+ preferred, +5)"
-          ]
-        },
-        "practical": {
-          "score": 4,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": null,
-      "nearest_highway_m": null,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "outside_target_bounds"
-      ],
-      "breakdown": [
-        "Coordinates missing (distance not checked)",
-        "$2,600 below target band (+20)",
-        "Summary-only card (neutral +5; open listing to check rooftop)",
-        "2 beds (2+ preferred, +5)",
-        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-      ],
-      "images": [
-        "https://hotpads.com/photo/stream/aqfczkexsj4z.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=d34daec2-04b2-11f2-80cc-9a99288198a6"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "$2,350/mo New! 2 beds 7955 20th Ave SW Seattle, WA 98106 Contact View listing",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=7955+20th+Ave+SW%2C+Seattle%2C+WA+98106",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7955+20th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=7955+20th+Ave+SW%2C+Seattle%2C+WA+98106&destination=47.626%2C-122.336&travelmode=transit"
-      },
-      "is_new": false,
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2027-01-01",
-          "price": 2350
-        }
-      ]
-    },
-    {
-      "url": "https://hotpads.com/10311-stone-ave-n-seattle-wa-98133-23aapqe/pad",
-      "source": "hotpads",
-      "title": "10311 Stone Ave N",
-      "price": 2500,
-      "effective_monthly": 2750,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 2.0,
-      "baths": null,
-      "sqft": null,
-      "property_type": "unknown",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98133",
-      "address": "10311 Stone Ave N",
-      "zip": "98133",
-      "lat": null,
-      "lon": null,
-      "distance_miles": null,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Coordinates missing (distance not checked)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,750 below target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 5,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Summary-only card (neutral +5; open listing to check rooftop)"
-          ]
-        },
-        "space": {
-          "score": 5,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "2 beds (2+ preferred, +5)"
-          ]
-        },
-        "practical": {
-          "score": 4,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": null,
-      "nearest_highway_m": null,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "outside_target_bounds"
-      ],
-      "breakdown": [
-        "Coordinates missing (distance not checked)",
-        "$2,750 below target band (+20)",
-        "Summary-only card (neutral +5; open listing to check rooftop)",
-        "2 beds (2+ preferred, +5)",
-        "Summary-only card (neutral +4; check packages, fiber, HVAC)"
-      ],
-      "images": [
-        "https://hotpads.com/photo/stream/45yg86mer7rg.thumb?ref=savedSearch&utm_source=savedsearch&utm_medium=email&utm_campaign=savedsearch&nid=d34daec2-04b2-11f2-80cc-9a99288198a6"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "$2,500/mo 2 beds 10311 Stone Ave N Seattle, WA 98133 Contact View listing",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=10311+Stone+Ave+N%2C+Seattle%2C+WA+98133",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=10311+Stone+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=10311+Stone+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=transit"
-      },
-      "is_new": false,
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2027-01-01",
-          "price": 2500
-        }
-      ]
-    },
-    {
-      "url": "https://www.rent.com/apartment/skyridge-townhouses-seattle-wa-lc6768049",
-      "source": "rent_com",
-      "title": "Skyridge Townhouses",
-      "price": 3100,
-      "effective_monthly": 3350,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 2.0,
-      "baths": 2.5,
-      "sqft": null,
-      "property_type": "townhome",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98178",
-      "address": "13250 65th Ave S",
-      "zip": "98178",
-      "lat": 47.4846134,
-      "lon": -122.2527803,
-      "distance_miles": 10.51,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Interior townhome (-2)",
-            "16445m from I-5 (+2)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 17,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$3,350 inside target band (+17)"
-          ]
-        },
-        "outdoor": {
-          "score": 6,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Yard, patio, or deck (+6)"
-          ]
-        },
-        "space": {
-          "score": 8,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "2 beds (2+ preferred, +5)",
-            "2.5 baths (1.5+ preferred, +3)"
-          ]
-        },
-        "practical": {
-          "score": 3,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Heat pump or A/C (+2)",
-            "In-unit laundry (+1)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": "I-5",
-      "nearest_highway_m": 16445,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "too_far:10.51mi"
-      ],
-      "breakdown": [
-        "Interior townhome (-2)",
-        "16445m from I-5 (+2)",
-        "$3,350 inside target band (+17)",
-        "Yard, patio, or deck (+6)",
-        "2 beds (2+ preferred, +5)",
-        "2.5 baths (1.5+ preferred, +3)",
-        "Heat pump or A/C (+2)",
-        "In-unit laundry (+1)"
-      ],
-      "images": [
-        "https://i.rent.com/t_3x2_fixed_webp_md/5f3b57d7da5af084351618e66ca434bf",
-        "https://i.rent.com/t_3x2_fixed_webp_md/d54c2f11e1bccdbadeadc031157c3c5f",
-        "https://i.rent.com/t_3x2_fixed_webp_md/38c682bf1b302ae623489907c44ac117",
-        "https://i.rent.com/t_3x2_fixed_webp_md/536be8a5e093558331f5d83ed1337e40",
-        "https://i.rent.com/t_3x2_fixed_webp_md/a65a03021633c2374ea008167e3ada01",
-        "https://i.rent.com/t_3x2_fixed_webp_md/f0c121f6bc7ea3093afcea60bdcf091e",
-        "https://i.rent.com/t_3x2_fixed_webp_md/f397de0be3eb9d591260937fdf61bf87",
-        "https://i.rent.com/t_3x2_fixed_webp_md/6b9ef302c9dbf74d05defa4e922faeea",
-        "https://i.rent.com/t_3x2_fixed_webp_md/964da4fdc24aa77a002876f252de305f",
-        "https://i.rent.com/t_3x2_fixed_webp_md/74a181d13d8511699640136058787c8d"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "Skyridge Townhouses | 13250 65th Ave S | Pet Friendly, Air Conditioning, Dishwasher, Balcony, Patio, Deck",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=13250+65th+Ave+S%2C+Seattle%2C+WA+98178",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=13250+65th+Ave+S%2C+Seattle%2C+WA+98178&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=13250+65th+Ave+S%2C+Seattle%2C+WA+98178&destination=47.626%2C-122.336&travelmode=transit",
-        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.4846134,-122.2527803"
-      },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2026-12-30",
-          "price": 3100
-        }
-      ]
-    },
-    {
-      "url": "https://www.rent.com/r/14025-35th-ave-ne-seattle-wa-lv206851613",
-      "source": "rent_com",
-      "title": "14025 35th Ave NE",
-      "price": 2495,
-      "effective_monthly": 2745,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 3.0,
-      "baths": 3.5,
-      "sqft": null,
-      "property_type": "townhome",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98125",
-      "address": "14025 35th Ave NE",
-      "zip": "98125",
-      "lat": 47.7308323,
-      "lon": -122.2915598,
-      "distance_miles": 7.53,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Interior townhome (-2)",
-            "7364m from I-5 (+2)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 20,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$2,745 below target band (+20)"
-          ]
-        },
-        "outdoor": {
-          "score": 5,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Summary-only card (neutral +5; open listing to check rooftop)"
-          ]
-        },
-        "space": {
-          "score": 8,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "3 beds (2+ preferred, +5)",
-            "3.5 baths (1.5+ preferred, +3)"
-          ]
-        },
-        "practical": {
-          "score": 1,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "In-unit laundry (+1)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": "I-5",
-      "nearest_highway_m": 7364,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "too_far:7.53mi"
-      ],
-      "breakdown": [
-        "Interior townhome (-2)",
-        "7364m from I-5 (+2)",
-        "$2,745 below target band (+20)",
-        "Summary-only card (neutral +5; open listing to check rooftop)",
-        "3 beds (2+ preferred, +5)",
-        "3.5 baths (1.5+ preferred, +3)",
-        "In-unit laundry (+1)"
-      ],
-      "images": [
-        "https://i.rent.com/t_3x2_fixed_webp_md/ad626c330f3795af949fcc33a19cde6a",
-        "https://i.rent.com/t_3x2_fixed_webp_md/eb45edf669c440ce54fbe5dbe55ad0c0",
-        "https://i.rent.com/t_3x2_fixed_webp_md/36173913c863f9bd5a515116ed59d89f",
-        "https://i.rent.com/t_3x2_fixed_webp_md/cf5924616983f76b4cb64b067f44a23d",
-        "https://i.rent.com/t_3x2_fixed_webp_md/1528f1812a86f97e599cfccb81cf2d55",
-        "https://i.rent.com/t_3x2_fixed_webp_md/bf2977b8cb5f2b9808bbc8206b27afb5",
-        "https://i.rent.com/t_3x2_fixed_webp_md/51cb1081dab23d2399b6ca610e043483",
-        "https://i.rent.com/t_3x2_fixed_webp_md/0cfa099b2cf2b0bc10f80b960303952f",
-        "https://i.rent.com/t_3x2_fixed_webp_md/7851120ae2c983a37015e9f8deba8bf9",
-        "https://i.rent.com/t_3x2_fixed_webp_md/fef9628eb85a63fb9228da4e105361a3"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "14025 35th Ave NE | 14025 35th Ave NE | Pet Friendly, Washer & Dryer In Unit, Dishwasher, Hardwood Flooring",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=14025+35th+Ave+NE%2C+Seattle%2C+WA+98125",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=14025+35th+Ave+NE%2C+Seattle%2C+WA+98125&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=14025+35th+Ave+NE%2C+Seattle%2C+WA+98125&destination=47.626%2C-122.336&travelmode=transit",
-        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.7308323,-122.2915598"
-      },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2026-12-30",
-          "price": 2495
-        }
-      ]
-    },
-    {
-      "url": "https://www.rent.com/r/11570-stone-ave-n-seattle-wa-lv2206769034",
-      "source": "rent_com",
-      "title": "11570 Stone Ave N",
-      "price": 2990,
-      "effective_monthly": 3240,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 2.0,
-      "baths": 2.5,
-      "sqft": null,
-      "property_type": "townhome",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98133",
-      "address": "11570 Stone Ave N unit 103",
-      "zip": "98133",
-      "lat": 47.7140181,
-      "lon": -122.3413613,
-      "distance_miles": 6.09,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Interior townhome (-2)",
-            "5299m from I-5 (+2)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 17,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$3,240 inside target band (+17)"
-          ]
-        },
-        "outdoor": {
-          "score": 6,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Yard, patio, or deck (+6)"
-          ]
-        },
-        "space": {
-          "score": 8,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "2 beds (2+ preferred, +5)",
-            "2.5 baths (1.5+ preferred, +3)"
-          ]
-        },
-        "practical": {
-          "score": 3,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "Heat pump or A/C (+2)",
-            "In-unit laundry (+1)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": "I-5",
-      "nearest_highway_m": 5299,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "likely_apartment_unit",
-        "too_far:6.09mi"
-      ],
-      "breakdown": [
-        "Interior townhome (-2)",
-        "5299m from I-5 (+2)",
-        "$3,240 inside target band (+17)",
-        "Yard, patio, or deck (+6)",
-        "2 beds (2+ preferred, +5)",
-        "2.5 baths (1.5+ preferred, +3)",
-        "Heat pump or A/C (+2)",
-        "In-unit laundry (+1)"
-      ],
-      "images": [
-        "https://i.rent.com/t_3x2_fixed_webp_md/ac55e3a623551e13bb06cad149d2b8a1",
-        "https://i.rent.com/t_3x2_fixed_webp_md/49f4564c7d8fdf9905cb9fdf56dc87aa",
-        "https://i.rent.com/t_3x2_fixed_webp_md/818f870b49659211dd47f1cdf5b2859e",
-        "https://i.rent.com/t_3x2_fixed_webp_md/19bcd2be4ede22c0d1fbe00b49988ef8",
-        "https://i.rent.com/t_3x2_fixed_webp_md/654f996373c7d42c982e0125aff6b7bc",
-        "https://i.rent.com/t_3x2_fixed_webp_md/3efc52ce2f1303e38c73ea4d7db53b8e",
-        "https://i.rent.com/t_3x2_fixed_webp_md/0f67d8b3d5fc01637722c40abe7cafc1",
-        "https://i.rent.com/t_3x2_fixed_webp_md/66d259e1db9cb6a4e8eedf038dce066f",
-        "https://i.rent.com/t_3x2_fixed_webp_md/33d91bd6bc84852e2a8720aa5b91c5b1",
-        "https://i.rent.com/t_3x2_fixed_webp_md/4cc2f1e4fae10c8bafc6af8bb23b640d"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "11570 Stone Ave N | 11570 Stone Ave N unit 103 | Pet Friendly, Washer & Dryer In Unit, Air Conditioning, Patio, Dishwasher, Hardwood Flooring, Extra Storage",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=11570+Stone+Ave+N+unit+103%2C+Seattle%2C+WA+98133",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=11570+Stone+Ave+N+unit+103%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=11570+Stone+Ave+N+unit+103%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=transit",
-        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.7140181,-122.3413613"
-      },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2026-12-30",
-          "price": 2990
-        }
-      ]
-    },
-    {
-      "url": "https://www.rent.com/r/13810-greenwood-ave-n-seattle-wa-lv2426937181",
-      "source": "rent_com",
-      "title": "13810 Greenwood Ave N",
-      "price": 2795,
-      "effective_monthly": 3045,
-      "utilities_included": false,
-      "internet_included": false,
-      "beds": 3.0,
-      "baths": 2.5,
-      "sqft": null,
-      "property_type": "townhome",
-      "neighborhood": "Outside Target",
-      "neighborhood_id": null,
-      "neighborhood_tier": null,
-      "location": "Seattle 98133",
-      "address": "13810 Greenwood Ave N",
-      "zip": "98133",
-      "lat": 47.7300147,
-      "lon": -122.3552579,
-      "distance_miles": 7.24,
-      "ebike_min": null,
-      "bus_min": null,
-      "bus_routes": [],
-      "score": 49,
-      "triage_tier": "C",
-      "subscores": {
-        "quiet": {
-          "score": 15,
-          "max": 25,
-          "label": "Quiet",
-          "notes": [
-            "Interior townhome (-2)",
-            "7138m from SR-99 (+2)"
-          ]
-        },
-        "commute": {
-          "score": 0,
-          "max": 20,
-          "label": "Commute",
-          "notes": [
-            "Outside target neighborhoods (0)"
-          ]
-        },
-        "budget": {
-          "score": 19,
-          "max": 20,
-          "label": "Budget",
-          "notes": [
-            "$3,045 inside target band (+19)"
-          ]
-        },
-        "outdoor": {
-          "score": 6,
-          "max": 15,
-          "label": "Outdoor",
-          "notes": [
-            "Yard, patio, or deck (+6)"
-          ]
-        },
-        "space": {
-          "score": 8,
-          "max": 10,
-          "label": "Space",
-          "notes": [
-            "3 beds (2+ preferred, +5)",
-            "2.5 baths (1.5+ preferred, +3)"
-          ]
-        },
-        "practical": {
-          "score": 1,
-          "max": 10,
-          "label": "Practical",
-          "notes": [
-            "In-unit laundry (+1)"
-          ]
-        }
-      },
-      "noise_risk": "moderate",
-      "nearest_highway": "SR-99",
-      "nearest_highway_m": 7138,
-      "excluded": true,
-      "outside_target": true,
-      "exclude_reasons": [
-        "excluded_neighborhood:greenwood"
-      ],
-      "breakdown": [
-        "Interior townhome (-2)",
-        "7138m from SR-99 (+2)",
-        "$3,045 inside target band (+19)",
-        "Yard, patio, or deck (+6)",
-        "3 beds (2+ preferred, +5)",
-        "2.5 baths (1.5+ preferred, +3)",
-        "In-unit laundry (+1)"
-      ],
-      "images": [
-        "https://i.rent.com/t_3x2_fixed_webp_md/a991569d95b8a80da862166663f01d17",
-        "https://i.rent.com/t_3x2_fixed_webp_md/b45eddf82ef973a88ed0eeeb6bb2db2c",
-        "https://i.rent.com/t_3x2_fixed_webp_md/4f0662fb54f5beda0171e8da3d3ed765",
-        "https://i.rent.com/t_3x2_fixed_webp_md/fe0c4600dc617aca90d1e7a887771dac",
-        "https://i.rent.com/t_3x2_fixed_webp_md/9c692e49955d0abf8ebdf262c1ea1d8c",
-        "https://i.rent.com/t_3x2_fixed_webp_md/0bb7ad63ead8f341b569b36ea28bf47b",
-        "https://i.rent.com/t_3x2_fixed_webp_md/ec4cc20a0e00760c3cd5a847ee55249f",
-        "https://i.rent.com/t_3x2_fixed_webp_md/c298efb19b02e5113a3b0d5e50c73584",
-        "https://i.rent.com/t_3x2_fixed_webp_md/34f4f6407734f6cf9121e8646ab3ddd0",
-        "https://i.rent.com/t_3x2_fixed_webp_md/c337468536adcda20cf49d7341dfa874"
-      ],
-      "attributes": [],
-      "available_on": null,
-      "posted_at": null,
-      "snippet": "13810 Greenwood Ave N | 13810 Greenwood Ave N | Patio, Dishwasher, Hardwood Flooring, Extra Storage",
-      "links": {
-        "maps": "https://www.google.com/maps/search/?api=1&query=13810+Greenwood+Ave+N%2C+Seattle%2C+WA+98133",
-        "bike_to_dest": "https://www.google.com/maps/dir/?api=1&origin=13810+Greenwood+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=bicycling",
-        "transit_to_dest": "https://www.google.com/maps/dir/?api=1&origin=13810+Greenwood+Ave+N%2C+Seattle%2C+WA+98133&destination=47.626%2C-122.336&travelmode=transit",
-        "street_view": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=47.7300147,-122.3552579"
-      },
-      "is_new": false,
-      "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
-      "price_history": [
-        {
-          "date": "2026-12-30",
-          "price": 2795
-        }
-      ]
     }
   ],
-  "report_markdown": "# Rental Market Report\n\n> **Updated Date:** `2027-01-01`\n> **Source:** `auto-generated`\n> **Tags:** #type/report_analysis #topic/home_living #seattle #rentals\n\nAuto-generated snapshot of active rental screenings and cumulative\nhistory from launch forward. Trend depth grows automatically with each\nscheduled run.\n\n## Snapshot Metrics\n\n| Metric | Value |\n| :--- | :---: |\n| Active qualified listings | `29` |\n| Qualified by source | `zillow: 15, redfin: 7, hotpads: 4, craigslist: 3` |\n| Scanned this run | `298` |\n| Unique listings archived | `347` |\n| Recorded runs | `10` |\n| Top listing score | `72/100` |\n| Median base rent (USD) | `3,475` |\n| Median all-in estimate (USD) | `3,725` |\n| Target all-in band (USD) | `2,800 to 3,500` |\n| Stretch ceiling (USD) | `3,800` |\n\n## Trend Plots\n\n![Screening Volume](data/plots/run_history.svg)\n\n![All-In Cost Versus Score](data/plots/price_vs_score.svg)\n\n![Active Listings by Area](data/plots/neighborhood_counts.svg)\n\n## Active Shortlist\n\n| Score | Tier | Noise | Rent USD | All-In USD | Beds/Baths | Sqft | Neighborhood | Title |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |\n| `72/100` | `A` | `low` | 3,275 | 3,525 | 1/1 | 620 | Fremont (up to N 50th St) | [Sweet house along the canal in Fremont](https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y) |\n| `67/100` | `B` | `moderate (I-5 189m)` | 3,495 | 3,745 | 3/2.5 | 1,509 | Eastlake (West of I-5) | [Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck](https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM) |\n| `66/100` | `B` | `moderate (SR-99 158m)` | 2,250 | 2,500 | 1/1 | 524 | Westlake / Queen Anne (East Slope) | [655 Crockett St](https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079) |\n| `65/100` | `B` | `low` | 3,750 | 4,000 | 2/2 | 1,360 | Fremont (up to N 50th St) | [315 NW 47th St](https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/) |\n| `65/100` | `B` | `high (I-5 195m)` | 2,995 | 3,245 | 2/2 | 1,140 | Eastlake (West of I-5) | [New Construction / Contemporary Townhome in Eastlake](https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N) |\n| `63/100` | `B` | `low` | 3,495 | 3,745 | 3/1 | 1,200 | Volunteer Park (Capitol Hill North) | [1806 E Prospect St](https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/) |\n| `63/100` | `B` | `low` | 3,300 | 3,550 | 2/2 | 1,210 | Fremont (up to N 50th St) | [1918A N 46th St #1](https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/) |\n| `58/100` | `B` | `moderate (SR-99 149m)` | 2,450 | 2,700 | 2/1 | 800 | Fremont (up to N 50th St) | [710 N 41st St](https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723) |\n| `56/100` | `C` | `moderate (I-5 332m)` | 2,495 | 2,745 | 1/1 | 990 | Eastlake (West of I-5) | [126 E Edgar St](https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/) |\n| `55/100` | `C` | `high (SR-99 436m)` | 3,050 | 3,300 | 2/2 | 1,550 | Fremont (up to N 50th St) | [4848 Green Lake Way N #4848](https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/) |\n| `54/100` | `C` | `low` | 3,100 | 3,350 | 1/1 | 1,000 | Queen Anne Proper (Lower / Upper) | [214 W Lee St](https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/) |\n| `53/100` | `C` | `moderate` | 3,500 | 3,750 | 3/2 | 1,420 | Fremont (up to N 50th St) | [4604 Phinney Ave N](https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/) |\n| `53/100` | `C` | `high (SR-99 98m)` | 2,395 | 2,645 | 2/1 | 731 | Westlake / Queen Anne (East Slope) | [1601 Taylor Ave N](https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad) |\n| `53/100` | `C` | `high (SR-99 121m)` | 3,475 | 3,725 | 2/2 | 1,114 | Fremont (up to N 50th St) | [720 N 43rd St](https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad) |\n| `52/100` | `C` | `low` | 3,400 | 3,650 | 1/1 | 1,260 | Wallingford (South of 40th) | [3911 Corliss Ave N](https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468) |\n\n## Neighborhood Benchmarks\n\n| Tier | Neighborhood | Bike Min | Bus Min | Routes | Light Rail |\n| :---: | :--- | :---: | :---: | :--- | :---: |\n| `1` | Eastlake (West of I-5) | `8` | `10` | `70` | No |\n| `1` | Westlake / Queen Anne (East Slope) | `7` | `10` | `8, 40, 62` | No |\n| `1` | Fremont (up to N 50th St) | `12` | `18` | `40, 62` | No |\n| `2` | Volunteer Park (Capitol Hill North) | `14` | `22` | `49, 8` | Yes |\n| `2` | Wallingford (South of 40th) | `15` | `20` | `62` | Yes |\n| `3` | Queen Anne Proper (Lower / Upper) | `16` | `25` | `3, 4, 13` | No |\n\n## Scoring Summary\n\n* **Scale:** Normalized 0 to 100 across Quiet (25), Commute (20), Budget (20), Outdoor (15), Space (10), and Practical (10).\n* **Tiers:** A (72+ top pick), B (58 to 71 worth a tour), C (below 58 borderline).\n* **Utilities:** `250` USD/mo added when utilities are excluded.\n* **Sources:** Craigslist direct scrape plus optional Gmail IMAP alerts for Zillow, Redfin, Rent.com, HotPads, and Trulia.\n"
+  "report_markdown": "# Rental Market Report\n\n> **Updated Date:** `2027-01-02`\n> **Source:** `auto-generated`\n> **Tags:** #type/report_analysis #topic/home_living #seattle #rentals\n\nAuto-generated snapshot of active rental screenings and cumulative\nhistory from launch forward. Trend depth grows automatically with each\nscheduled run.\n\n## Snapshot Metrics\n\n| Metric | Value |\n| :--- | :---: |\n| Active qualified listings | `29` |\n| Qualified by source | `zillow: 15, redfin: 7, hotpads: 4, craigslist: 3` |\n| Scanned this run | `318` |\n| Unique listings archived | `372` |\n| Recorded runs | `11` |\n| Top listing score | `72/100` |\n| Median base rent (USD) | `3,475` |\n| Median all-in estimate (USD) | `3,725` |\n| Target all-in band (USD) | `2,800 to 3,500` |\n| Stretch ceiling (USD) | `3,800` |\n\n## Trend Plots\n\n![Screening Volume](data/plots/run_history.svg)\n\n![All-In Cost Versus Score](data/plots/price_vs_score.svg)\n\n![Active Listings by Area](data/plots/neighborhood_counts.svg)\n\n## Active Shortlist\n\n| Score | Tier | Noise | Rent USD | All-In USD | Beds/Baths | Sqft | Neighborhood | Title |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |\n| `72/100` | `A` | `low` | 3,275 | 3,525 | 1/1 | 620 | Fremont (up to N 50th St) | [Sweet house along the canal in Fremont](https://www.craigslist.org/view/d/seattle-sweet-house-along-the-canal-in/mQJa4zgnY2CWqNUvmQL69Y) |\n| `67/100` | `B` | `moderate (I-5 189m)` | 3,495 | 3,745 | 3/2.5 | 1,509 | Eastlake (West of I-5) | [Brand-New Construction! Bright, Modern Corner Home w/ Rooftop Deck](https://www.craigslist.org/view/d/seattle-brand-new-construction-bright/rwC42CgrwcHDjeWgGUGBhM) |\n| `66/100` | `B` | `moderate (SR-99 158m)` | 2,250 | 2,500 | 1/1 | 524 | Westlake / Queen Anne (East Slope) | [655 Crockett St](https://www.redfin.com/WA/Seattle/655-Crockett-St-98109/home/2093079) |\n| `65/100` | `B` | `low` | 3,750 | 4,000 | 2/2 | 1,360 | Fremont (up to N 50th St) | [315 NW 47th St](https://www.zillow.com/homedetails/315-NW-47th-St-Seattle-WA-98107/48772101_zpid/) |\n| `65/100` | `B` | `high (I-5 195m)` | 2,995 | 3,245 | 2/2 | 1,140 | Eastlake (West of I-5) | [New Construction / Contemporary Townhome in Eastlake](https://www.craigslist.org/view/d/seattle-new-construction-contemporary/snNVoAn71UJJSBfzvhd56N) |\n| `63/100` | `B` | `low` | 3,495 | 3,745 | 3/1 | 1,200 | Volunteer Park (Capitol Hill North) | [1806 E Prospect St](https://www.zillow.com/homedetails/1806-E-Prospect-St-Seattle-WA-98112/48725192_zpid/) |\n| `63/100` | `B` | `low` | 3,300 | 3,550 | 2/2 | 1,210 | Fremont (up to N 50th St) | [1918A N 46th St #1](https://www.zillow.com/homedetails/1918A-N-46th-St-1-Seattle-WA-98103/458784857_zpid/) |\n| `58/100` | `B` | `moderate (SR-99 149m)` | 2,450 | 2,700 | 2/1 | 800 | Fremont (up to N 50th St) | [710 N 41st St](https://www.redfin.com/WA/Seattle/710-N-41st-St-98103/home/2078723) |\n| `56/100` | `C` | `moderate (I-5 332m)` | 2,495 | 2,745 | 1/1 | 990 | Eastlake (West of I-5) | [126 E Edgar St](https://www.zillow.com/homedetails/126-E-Edgar-St-Seattle-WA-98102/48771381_zpid/) |\n| `55/100` | `C` | `high (SR-99 436m)` | 3,050 | 3,300 | 2/2 | 1,550 | Fremont (up to N 50th St) | [4848 Green Lake Way N #4848](https://www.zillow.com/homedetails/4848-Green-Lake-Way-N-4848-Seattle-WA-98103/466937630_zpid/) |\n| `54/100` | `C` | `low` | 3,100 | 3,350 | 1/1 | 1,000 | Queen Anne Proper (Lower / Upper) | [214 W Lee St](https://www.zillow.com/homedetails/214-W-Lee-St-Seattle-WA-98119/48753323_zpid/) |\n| `53/100` | `C` | `moderate` | 3,500 | 3,750 | 3/2 | 1,420 | Fremont (up to N 50th St) | [4604 Phinney Ave N](https://www.zillow.com/homedetails/4604-Phinney-Ave-N-Seattle-WA-98103/305488793_zpid/) |\n| `53/100` | `C` | `high (SR-99 98m)` | 2,395 | 2,645 | 2/1 | 731 | Westlake / Queen Anne (East Slope) | [1601 Taylor Ave N](https://hotpads.com/1601-taylor-ave-n-seattle-wa-98109-249hzfa/403-1/pad) |\n| `53/100` | `C` | `high (SR-99 121m)` | 3,475 | 3,725 | 2/2 | 1,114 | Fremont (up to N 50th St) | [720 N 43rd St](https://hotpads.com/720-n-43rd-st-seattle-wa-98103-1yy4qxw/pad) |\n| `52/100` | `C` | `low` | 3,400 | 3,650 | 1/1 | 1,260 | Wallingford (South of 40th) | [3911 Corliss Ave N](https://www.redfin.com/WA/Seattle/3911-Corliss-Ave-N-98103/home/119468) |\n\n## Neighborhood Benchmarks\n\n| Tier | Neighborhood | Bike Min | Bus Min | Routes | Light Rail |\n| :---: | :--- | :---: | :---: | :--- | :---: |\n| `1` | Eastlake (West of I-5) | `8` | `10` | `70` | No |\n| `1` | Westlake / Queen Anne (East Slope) | `7` | `10` | `8, 40, 62` | No |\n| `1` | Fremont (up to N 50th St) | `12` | `18` | `40, 62` | No |\n| `2` | Volunteer Park (Capitol Hill North) | `14` | `22` | `49, 8` | Yes |\n| `2` | Wallingford (South of 40th) | `15` | `20` | `62` | Yes |\n| `3` | Queen Anne Proper (Lower / Upper) | `16` | `25` | `3, 4, 13` | No |\n\n## Scoring Summary\n\n* **Scale:** Normalized 0 to 100 across Quiet (25), Commute (20), Budget (20), Outdoor (15), Space (10), and Practical (10).\n* **Tiers:** A (72+ top pick), B (58 to 71 worth a tour), C (below 58 borderline).\n* **Utilities:** `250` USD/mo added when utilities are excluded.\n* **Sources:** Craigslist direct scrape plus optional Gmail IMAP alerts for Zillow, Redfin, Rent.com, HotPads, and Trulia.\n"
 }
